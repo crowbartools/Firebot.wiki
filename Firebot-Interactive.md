@@ -1,5 +1,3 @@
-#Firebot 
-
 ##Planned:
 These items are currently planned and listed in priority order.
 
