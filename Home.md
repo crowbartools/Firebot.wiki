@@ -5,6 +5,7 @@ These items are currently planned and listed in priority order.
 - Soundboard
 - API Buttons
 - Bot specific buttons (such as chat currency)
+- Button Logging
 - Custom Scripts
 - Game Macros
 - Fireworks and Confetti
