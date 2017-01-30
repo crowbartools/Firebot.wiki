@@ -2,12 +2,12 @@
 These items are currently planned and listed in priority order.
 
 - Game Controls (Released v1.0.0 - 1/24/2017)
-- Soundboard
+- Soundboard (Released v1.1.0) - 1/28/2017)
 - API Buttons
-- Bot specific buttons (such as chat currency)
-- Button Logging
-- Custom Scripts
-- Game Macros
+- Text Type Button
 - Fireworks and Confetti
 - Gifs and Image Popups
+- Game Macros
+- Custom Scripts
 - Clicker Bosses
+- Button Logging
