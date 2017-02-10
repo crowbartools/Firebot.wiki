@@ -9,7 +9,7 @@ The sounds button type will play whatever sound you select when someone clicks t
 **API Buttons**
 These buttons go to an API on the web, and then pull some information that will be posted into your chat. These do everything from give advice, to pull random pokemon.
 
-**Text Buttons - Soon**
+**Text Buttons**
 This button type will post a custom line of text into chat. You have the option to broadcast or whisper the line of text. This is useful for whispering commands to your bot. For example, when someone clicks a button give everyone 100 chat points.
 
 **Nothing**
