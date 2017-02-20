@@ -9,3 +9,6 @@ Since we are emulating keyboard and mouse movements the game controls might not 
 
 **Will I get banned from my game for using game controls?**
 I've gotten no reports of any bans. However, it is technically using outside scripts to run a game. This could be considered botting by some games. Use at your own risk.
+
+**How many buttons can I add?**
+I've tested this with 64 buttons, but at that many buttons I recommend increasing the reporting period from 50ms to something like 150ms, otherwise the app may lock up.
