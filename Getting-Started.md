@@ -51,9 +51,9 @@ Adding a button to your board is fairly straightforward. On the right side you'l
 
 ![](http://firebottle.tv/Firebot/tutorial/devlab-new-button.JPG)
 
-You have several options presented now. "Holding" means that this button can be held down. This is used for things like movement keys in games. "Press Frequency" means that this button will just be pressed like a key tap. 95% of your buttons will simply need Press Frequency checked. You'll never have both of these checked at the same time while using Firebot.
+You have several options presented now. "Holding" means that this button can be held down. This is used for things like movement keys in games. "Press Frequency" means that this button will just be pressed like a key tap. 95% of your buttons will simply need Press Frequency checked. **You'll never have both of these checked at the same time while using Firebot.**
 
-Now, with one of those checked, scroll down to the data area. "Keyboard Trigger" is the button that users can press on their keyboard to trigger this button. Useful for things like game controls. "Button Text" is what shows on the actual button to users. "Help Text" is what shows when someone hovers over the button. "Spark Cost" is how much this button will cost people to click. "Cooldown" is how long this button will cooldown"
+Now, with one of those checked, scroll down to the data area. "Keyboard Trigger" is the button that users can press on their keyboard to trigger this button. Useful for things like game controls. "Button Text" is what shows on the actual button to users. "Help Text" is what shows when someone hovers over the button. "Spark Cost" is how much this button will cost people to click. "Cooldown" can be ignored for the purpose of using Firebot, as cooldowns are set in the app itself.
 
 None of these fields are required, but I recommend Button Text at minimum so people know what they're clicking.
 
