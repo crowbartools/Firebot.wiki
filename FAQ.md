@@ -12,3 +12,6 @@ I've gotten no reports of any bans. However, it is technically using outside scr
 
 **How many buttons can I add?**
 I've tested this with 64 buttons, but at that many buttons I recommend increasing the reporting period from 50ms to something like 150ms, otherwise the app may lock up.
+
+**My buttons turn black when someone clicks them and never come back!**
+This is due to having both holding and press frequency checked in the dev lab. You need to select one or the other.
