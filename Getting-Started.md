@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Introduction
 Firebot is an app that is focused on providing Beam.pro users with a large variety of interactive options. While there are apps out there that focus on a specific area, this app is a jack-of-all-trades type of app. This means that it offers a bit of everything, but does not dive to deep into any one thing.
 
