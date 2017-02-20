@@ -3,8 +3,21 @@
 ## Introduction
 Firebot is an app that is focused on providing Beam.pro users with a large variety of interactive options. While there are apps out there that focus on a specific area, this app is a jack-of-all-trades type of app. This means that it offers a bit of everything, but does not dive to deep into any one thing.
 
-## Contents
+### Getting Started Steps
 1. [Opening The App](https://github.com/Firebottle/Firebot/wiki/Getting-Started/_edit#opening-the-app)
+2. [Logging In](https://github.com/Firebottle/Firebot/wiki/Getting-Started#logging-in)
+3. [Creating an Interactive Board in the Dev Lab](https://github.com/Firebottle/Firebot/wiki/Getting-Started#creating-a-new-interactive-board-in-the-dev-lab)
+4. [Editing an Interactive Board in the Dev Lab](https://github.com/Firebottle/Firebot/wiki/Getting-Started#editing-an-interactive-board-in-the-dev-lab)
+5. [Creating a New Board in Firebot](https://github.com/Firebottle/Firebot/wiki/Getting-Started#creating-a-new-board)
+6. [Importing Dev Lab Settings into Firebot](https://github.com/Firebottle/Firebot/wiki/Getting-Started#importing-dev-lab-settings)
+7. [Editing Buttons in Firebot](https://github.com/Firebottle/Firebot/wiki/Getting-Started#editing-buttons-in-firebot)
+8. [Launching Interactive](https://github.com/Firebottle/Firebot/wiki/Getting-Started#launching-interactive)
+
+### Other Instructions and Optional Settings
+* [Interactive Toggle Hotkey](https://github.com/Firebottle/Firebot/wiki/Getting-Started#global-interactive-toggle)
+* [Updating Firebot](https://github.com/Firebottle/Firebot/wiki/Getting-Started#updating-firebot)
+* [Image and Sound Attachments](https://github.com/Firebottle/Firebot/wiki/Getting-Started#optional-image-and-sound-attachment)
+* [Cooldown Groups](https://github.com/Firebottle/Firebot/wiki/Getting-Started#optional-cooldown-groups)
 
 ## Opening the App
 To get started, simply visit the [releases](https://github.com/Firebottle/Firebot/releases) page and download the zip file for the newest version. In general, Beta versions are still in testing and may have bugs, while full releases are stable releases.
