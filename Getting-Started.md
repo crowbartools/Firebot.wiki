@@ -4,7 +4,7 @@
 Firebot is an app that is focused on providing Beam.pro users with a large variety of interactive options. While there are apps out there that focus on a specific area, this app is a jack-of-all-trades type of app. This means that it offers a bit of everything, but does not dive to deep into any one thing.
 
 ### Getting Started Steps
-1. [Opening The App](https://github.com/Firebottle/Firebot/wiki/Getting-Started/opening-the-app)
+1. [Opening The App](https://github.com/Firebottle/Firebot/wiki/Getting-Started#opening-the-app)
 2. [Logging In](https://github.com/Firebottle/Firebot/wiki/Getting-Started#logging-in)
 3. [Creating an Interactive Board in the Dev Lab](https://github.com/Firebottle/Firebot/wiki/Getting-Started#creating-a-new-interactive-board-in-the-dev-lab)
 4. [Editing an Interactive Board in the Dev Lab](https://github.com/Firebottle/Firebot/wiki/Getting-Started#editing-an-interactive-board-in-the-dev-lab)
