@@ -33,7 +33,7 @@ Just click the login button to begin the process of logging into the app.
 
 ![](http://firebottle.tv/Firebot/tutorial/login-page.JPG)
 
-Please note that the app does not store or have access to your username, password, or 2factor code. None of that is stored. This app uses OAuth to safely log you into the app without revealing any type of personal information. What that said, never share your user-settings/auth.json file with other people. This will allow them to run interactive on your channel.
+Please note that the app does not store or have access to your username, password, or 2factor code. None of that is stored. This app uses OAuth to safely log you into the app without revealing any type of personal information. With that said, never share your user-settings/auth.json file with other people. This will allow them to run interactive on your channel.
 
 Once your profile picture shows and name shows up on the page, you're logged in and ready to go!
 
