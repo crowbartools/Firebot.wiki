@@ -4,6 +4,9 @@ Firebot is an app for Beam.pro streamers to allow for easy interactive setup on 
 ##Getting Started:
 Visit the [Getting Started](https://github.com/Firebottle/Firebot/wiki/Getting-Started) guide to get Firebot running on your channel!
 
+## Bugs and Feature Requests
+If you have found a bug or feature request, please visit the [issues page](https://github.com/Firebottle/Firebot/issues) and add your bug or request there. That lets me keep track of everything and ask you questions if needed.
+
 ##Planned:
 These items are currently planned to be added to Firebot.
 
