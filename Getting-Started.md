@@ -39,6 +39,8 @@ None of these fields are required, but I recommend Button Text at minimum so peo
 
 Once you have the button settings set, you can drag this button from the right side onto the left side grid. Just click and drag the entry from the right to the left. Congrats! The button is now on your board. Resize and arrange how you want, and then repeat this process until you're happy with your buttons.
 
+Hit the save button in the top right of the page to save your board.
+
 ## Loading Buttons into Firebot
 
 ### Creating a New Board
@@ -58,7 +60,7 @@ Next, go back to Firebot and hit the actions dropdown. Click the "Import" option
 ### Editing Buttons in Firebot
 The next step is going through each of these buttons and telling Firebot what you'd like it to do when each of these buttons is clicked. Above each button you'll see a small edit pencil icon. Click that to open up the settings for that specific button.
 
-Once the settings are open you'll see some fields are already populated. These don't need to be changed. However, you'll want to set the button type and cooldown entries. Depending on the button type selected you'll be given additional options.
+Once the settings are open you'll see some fields are already populated. These don't need to be changed. However, you'll want to set the [button type](https://github.com/Firebottle/Firebot/wiki/Button-Types) and cooldown entries. Depending on the [button type](https://github.com/Firebottle/Firebot/wiki/Button-Types) selected you'll be given additional options.
 
 Repeat the edit process for each button until Firebot knows what you'd like to do with each of them. 
 
@@ -94,3 +96,10 @@ If everything is good, this should change the status indicators to green and you
 
 ## Global Interactive Toggle
 Firebot has a global hotkey built in so that you can toggle interactive on or off as needed, even from within a game. Simply press Control+Alt+F12 toggle this on or off.
+
+## Updating Firebot
+If your current version of Firebot is working fine for you, there is no need to update. However, if you want the newest features then Firebot will let you know when there is an update available to download. You can go into the Firebot menu and click the "Latest Update" option to view the changes that were made.
+
+To update Firebot you'll first want to make a backup up your user-settings folder. This should never be overwritten in an update, but it's always a good idea to have a backup saved for a few days incase you want to move back to an older version again.
+
+Next, download the latest update and just overwrite all of the files in your current Firebot folder with the new files.
