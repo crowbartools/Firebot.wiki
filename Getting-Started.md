@@ -80,7 +80,7 @@ Now, with your interactive board created in the dev lab it is time to get Firebo
 
 You'll be prompted to enter a code for the board. So, go back to the interactive studio and click the "Code" tab for your board. You'll see a short 5 digit share code. Copy and paste this into Firebot.
 
-![](http://firebottle.tv/Firebot/tutorial/interactive-code.JPG)
+![](http://firebottle.tv/Firebot/tutorial/interactve-code.JPG)
 
 Done! Your board should now load up. Note that you'll never need to do this again now. If you add a new button to that board you can restart Firebot, or just reselect the board in the "Select a board" dropdown to update it.
 
