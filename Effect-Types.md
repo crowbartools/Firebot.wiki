@@ -1,0 +1,25 @@
+There are many different kinds of button types available in Firebot. Here is a quick rundown.
+
+**API Buttons**
+These buttons go to an API on the web, and then pull some information that will be posted into your chat. Most of these are pretty silly such as pulling a random pokemon from the pokemon database or posting cat facts.
+
+**Change Groups**
+This button will move the person who clicked it into a different group. This means that you could separate game control buttons from soundboard buttons or something similar.
+
+**Chat**
+The chat effects allows you to send any text you want into chat. You can even whisper to people! A variable $(user) has been added so you can add the name of the user who pressed the button into your commands. Remember, you can whisper commands to your bot with this to control things like Scorpbot and Scottybot!
+
+**Cooldown**
+This allows you to put any other button on cooldown when this button is clicked.
+
+**Celebration**
+This button type provides special effects for your stream. For example, you could have people click a button that shoots fireworks all over your screen as the national anthem plays. You will need to load up the overlay file located in the main Firebot folder for this to work. (/firebot/overlay/firebot.html)
+
+**Game Controls**
+Game control buttons simulate mouse and keyboard movements on the machine that Firebot is running on. Joystick and Mouse movements are automatically covered in this if they are on the interactive board. Please note that different programs handle keypresses differently so this might not work for everything. Test before streaming, and also try the two emulators provided in the settings menu.
+
+**Play Sound**
+The play sound button allows you to trigger a sound effect when the button is pressed. This sound is played through the Firebot app itself and not the overlay file. You can also set the volume here so you don't need to do any sound editing.
+
+**Show Image**
+The show image effect allows you to show images on your stream. You do this by loading up the overlay file located in the main Firebot folder (/firebot/overlay/firebot.html). 
