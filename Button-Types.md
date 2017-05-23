@@ -15,5 +15,8 @@ This button type will post a custom line of text into chat. You have the option 
 **Celebration**
 This button type provides special effects for your stream. For example, you could have people click a button that shoots fireworks all over your screen as the national anthem plays.
 
-**Nothing**
-The nothing type... does nothing. It is for "buttons" that you'd like to use as headers on your dev board. For example, you could make a button with the text "Fun Stuff", and then group API buttons under it. The label would then be the "nothing" type because it's just a section label.
+**Change Groups**
+This button will move the person who clicked it into a different group. This means that you could separate game control buttons from soundboard buttons or something similar.
+
+**Cooldown**
+This allows you to put any other button on cooldown when this button is clicked.
