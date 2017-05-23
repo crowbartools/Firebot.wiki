@@ -4,8 +4,11 @@ Firebot is an app that is focused on providing Beam.pro users with a large varie
 ### Getting Started Steps
 1. [Opening The App](https://github.com/Firebottle/Firebot/wiki/Getting-Started#opening-the-app)
 2. [Logging In](https://github.com/Firebottle/Firebot/wiki/Getting-Started#logging-in)
-3. [Interactive Studio Creation](https://github.com/Firebottle/Firebot/wiki/Getting-Started)
-
+3. [Interactive Studio Creation](https://github.com/Firebottle/Firebot/wiki/Getting-Started#creating-a-new-interactive-board-in-the-studio)
+4. [Interactive Studio Editing](https://github.com/Firebottle/Firebot/wiki/Getting-Started#editing-an-interactive-board-in-the-dev-lab)
+5. [Loading Into Firebot](https://github.com/Firebottle/Firebot/wiki/Getting-Started#creating-a-new-board)
+6. [Editing in Firebot](https://github.com/Firebottle/Firebot/wiki/Getting-Started#editing-interactive-in-firebot)
+7. [Starting Interactive](https://github.com/Firebottle/Firebot/wiki/Getting-Started#starting-firebot)
 
 ### Other Instructions and Optional Settings
 * [Interactive Toggle Hotkey](https://github.com/Firebottle/Firebot/wiki/Getting-Started#global-interactive-toggle)
@@ -34,7 +37,7 @@ Once you're at the interactive studio, just hit the big plus button next to "You
 
 You'll be taken to the settings for your new board right away. You do not need to fill out anything on the "Info" tab. Just hit the build button at the top to start building.
 
-### Editing an Interactive Board in the Dev Lab
+### Editing an Interactive Board in the Interactive Studio
 Now, time to build your board! 
 
 **Scenes:**
