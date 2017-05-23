@@ -4,18 +4,12 @@ Firebot is an app that is focused on providing Beam.pro users with a large varie
 ### Getting Started Steps
 1. [Opening The App](https://github.com/Firebottle/Firebot/wiki/Getting-Started#opening-the-app)
 2. [Logging In](https://github.com/Firebottle/Firebot/wiki/Getting-Started#logging-in)
-3. [Creating an Interactive Board in the Dev Lab](https://github.com/Firebottle/Firebot/wiki/Getting-Started#creating-a-new-interactive-board-in-the-dev-lab)
-4. [Editing an Interactive Board in the Dev Lab](https://github.com/Firebottle/Firebot/wiki/Getting-Started#editing-an-interactive-board-in-the-dev-lab)
-5. [Creating a New Board in Firebot](https://github.com/Firebottle/Firebot/wiki/Getting-Started#creating-a-new-board)
-6. [Importing Dev Lab Settings into Firebot](https://github.com/Firebottle/Firebot/wiki/Getting-Started#importing-dev-lab-settings)
-7. [Editing Buttons in Firebot](https://github.com/Firebottle/Firebot/wiki/Getting-Started#editing-buttons-in-firebot)
-8. [Launching Interactive](https://github.com/Firebottle/Firebot/wiki/Getting-Started#launching-interactive)
+3. [Interactive Studio Creation](https://github.com/Firebottle/Firebot/wiki/Getting-Started)
+
 
 ### Other Instructions and Optional Settings
 * [Interactive Toggle Hotkey](https://github.com/Firebottle/Firebot/wiki/Getting-Started#global-interactive-toggle)
 * [Updating Firebot](https://github.com/Firebottle/Firebot/wiki/Getting-Started#updating-firebot)
-* [Image and Sound Attachments](https://github.com/Firebottle/Firebot/wiki/Getting-Started#optional-image-and-sound-attachment)
-* [Cooldown Groups](https://github.com/Firebottle/Firebot/wiki/Getting-Started#optional-cooldown-groups)
 
 ## Opening the App
 To get started, simply visit the [releases](https://github.com/Firebottle/Firebot/releases) page and download the zip file for the newest version. In general, Beta versions are still in testing and may have bugs, while full releases are stable releases.
@@ -23,119 +17,82 @@ To get started, simply visit the [releases](https://github.com/Firebottle/Firebo
 Once downloaded, you'll simply need to unzip it into whatever directory you'd like to keep Firebot in. I also recommend creating a shortcut of Firebot.exe and placing it on your desktop for easy use.
 
 ## Logging In
-Once you've opened Firebot you'll want to hit the Get Started button to open the main menu. Here you'll see a "Login" link. Click that to open up the login page where you'll be presented with two options, Streamer and Bot.
+Firebot will open on the login screen. You'll see a login button for a streamer account and a bot account. At minimum you will need to login with your streaming account, but if you have a separate bot account you'll have more interactive options available to you if you login with your bot.
 
-At minimum you will need to login with your streaming account, but if you have a separate bot account you'll have more interactive options available to you.
+Just click the login button to begin the process of logging into the app. Note, you'll be logging in as whatever account you're currently logged into Beam with at the time. So if you need to switch to your bot account do that before hitting the login button.
 
-Just click the login button to begin the process of logging into the app. 
-
-![](http://firebottle.tv/Firebot/tutorial/login-page.JPG)
+After hitting the login button you'll be given a 5 digit code. Simple click that code and then copy/paste it into the Beam window that opens up. Approve the app to access your account and you're done!
 
 Please note that the app does not store or have access to your username, password, or 2factor code. None of that is stored. This app uses OAuth to safely log you into the app without revealing any type of personal information. With that said, never share your user-settings/auth.json file with other people. This will allow them to run interactive on your channel.
 
-Once your profile picture shows and name shows up on the page, you're logged in and ready to go!
+## Beam Interactive Studio
 
-## Beam Dev Lab
+### Creating a New Interactive Board in the Studio
+The first step to creating an interactive board is building it in the interactive studio. Doing this allows you to customize all of the scenes, button names, spark costs, and placement. To find this area, just log into beam and visit [ this link.](https://beam.pro/i/studio)
 
-### Creating a New Interactive Board in the Dev Lab
-The first step to creating an interactive board is building it in the dev lab. Doing this allows you to customize all of the button names, spark costs, and placement. To find this area, just log into beam and visit [ this link.](https://beam.pro/lab/games)
+Once you're at the interactive studio, just hit the big plus button next to "Your Projects" to create a new board. Give your new board a name and hit save. 
 
-Once you're at the dev lab, just hit the big plus button next to "My Games" to create a new board. Give your new board a name and hit save. You'll see your new board appear on the page. Hit the bright blue "Control Editor" button next to your game to start editing that board.
-
-![](http://firebottle.tv/Firebot/tutorial/devlab-new-game.JPG)
+You'll be taken to the settings for your new board right away. You do not need to fill out anything on the "Info" tab. Just hit the build button at the top to start building.
 
 ### Editing an Interactive Board in the Dev Lab
-The page to edit your interactive board is divided into two major parts. The left side shows several different size grids. These are your interactive boards at desktop, tablet, and mobile sizes. The right side shows the controls you currently have ready for this board.
+Now, time to build your board! 
 
-Adding a button to your board is fairly straightforward. On the right side you'll want to hit the blue "New" link next to the "Buttons" paragraph. This will add in a new entry for button #0 that says "not placed". Click the down arrow on this line to open up the detailed settings for this button.
+**Scenes:**
+On the far left you'll see a column that holds all of your scenes. "default" is the scene that everyone will see when they first join. But, you can add more scenes and show those only to certain people. For example, you could have the default scene be soundboard buttons, and then an "Images" scene that shows images in your overlay. At minimum you just need the default scene.
 
-![](http://firebottle.tv/Firebot/tutorial/devlab-new-button.JPG)
+To add a scene just click the plus sign next to "Scenes" in the top left.
 
-You have several options presented now. "Holding" means that this button can be held down. This is used for things like movement keys in games. "Press Frequency" means that this button will just be pressed like a key tap. 95% of your buttons will simply need Press Frequency checked. **You'll never have both of these checked at the same time while using Firebot.**
+**Controls:**
+This is where you add buttons to your currently selected scene! Click the plus sign next to "Controls" to add a new button. When you do that you'll be asked to give the button a unique name, and you can choose to make it a button or a joystick. Firebot supports both types.
 
-Now, with one of those checked, scroll down to the data area. "Keyboard Trigger" is the button that users can press on their keyboard to trigger this button. Useful for things like game controls. "Button Text" is what shows on the actual button to users. "Help Text" is what shows when someone hovers over the button. "Spark Cost" is how much this button will cost people to click. **"Cooldown" can be ignored for the purpose of using Firebot, as cooldowns are set in the app itself.**
+Once you name the button you'll see that it shows up as a horizontal bar. Click the arrow on that bar will let you edit the button text that users see and the spark cost. Fill out that information and you're done! Just repeat this process for all of the buttons you'd like to add.
 
-None of these fields are required, but I recommend Button Text at minimum so people know what they're clicking.
+**Adding Buttons to the Scene:**
+Adding a button to the currently selected scene is easy. Click on the double line next to the button you want, and then drag it over to the grid in the far right column. If you have problems positioning the button, try aiming for the top left of the grid square you'd like for the button to fall into. Now that the button is placed you can resize it by clicking the edges and dragging.
 
-![](http://firebottle.tv/Firebot/tutorial/devlab-new-button2.JPG)
-
-Once you have the button settings set, you can drag this button from the right side onto the left side grid. Just click and drag the entry from the right to the left. Congrats! The button is now on your board. Resize and arrange how you want, and then repeat this process until you're happy with your buttons.
-
-![](http://firebottle.tv/Firebot/tutorial/devlab-button-to-board.JPG)
-
-Hit the save button in the top right of the page to save your board.
+An important thing to note is the small icons on the grid. These stand for phone, tablet, and desktop. If you click one you'll get a different sized board. You'll need to place buttons on all three of these sizes so that people on all devices and resolutions can participate.
 
 ## Loading Buttons into Firebot
 
 ### Creating a New Board
-Now, with your interactive board created in the dev lab it is time to get Firebot ready. The first thing you want to do is navigate to the "Boards" tab in Firebot.
+Now, with your interactive board created in the dev lab it is time to get Firebot ready. So, navigate to the "Interactive Boards" tab of Firebot. You'll see a blank screen with a dropdown in the top right. Hit the dropdown and click the "Add Board" button.
 
-Once there, look for the "actions" dropdown in the upper right side of the app. Then hit the new board button. You'll be asked to enter a name for your board, and then hit save. 
+You'll be prompted to enter a code for the board. So, go back to the interactive studio and click the "Code" tab for your board. You'll see a short 5 digit share code. Copy and paste this into Firebot.
 
-![](http://firebottle.tv/Firebot/tutorial/firebot-add-and-import.JPG)
+Done! Your board should now load up. Note that you'll never need to do this again now. If you add a new button to that board you can restart Firebot, or just reselect the board in the "Select a board" dropdown to update it.
 
-That's it! You now have a new board to start working with. Later on you can create more boards and swap between them as needed.
+### Editing Interactive in Firebot
+Now the fun starts. You get to go through all of your scenes and buttons to choose how Firebot will handle everything when someone interacts with it. On the very first tab of every board you make you'll find a "Settings" tab. These settings only affect this one board. The other tabs are your scenes which have all of your buttons.
 
-### Importing Dev Lab Settings
-The quickest way to get started from a blank board is to import your board settings from the Beam Dev Lab. 
+So, lets go over how to edit each...
 
-You can do this buy going to your board in the dev lab, as if you were going to edit it. In the top right you'll see a "View JSON" link. Click that to open a popup window. Scroll to the very bottom of the popup window and hit the "Copy to Clipboard" button.
+**Scene Defaults:**
+The first row on the "Settings" tab is going to be where you set the default scenes for certain groups. This is a bit complicated, but only because it is a brand new feature in Interactive 2. This area allows you to, for example, set one of your scenes to be accessible only by your moderators.
 
-![](http://firebottle.tv/Firebot/tutorial/devlab-viewjson.JPG)
-![](http://firebottle.tv/Firebot/tutorial/devlab-copy-json.JPG)
+Going along with our example, you would click the edit pencil for the scene you wanted to set as moderators only and then select moderators from the list in the popup window. Now, when moderators join your channel they'll see this scene while everyone else will see the "default" scene. 
 
-Next, go back to Firebot and hit the actions dropdown. Click the "Import" option. This will open up a menu where you can paste in all of the JSON you just copied. Hit the save button and watch as your board is populated with all of your new buttons.
+**Cooldown Groups:**
+The second row on the "Settings" page is carried over from Firebot v2. These are cooldown groups. Here you can group any buttons together and when any of those buttons are clicked they will all cool down for the same amount of time together. To add a new cooldown group, just click the add button and select the buttons you'd like to cool down. This option allows you to quickly manage the cooldowns for a large amount of buttons.
 
-![](http://firebottle.tv/Firebot/tutorial/firebot-import-json.JPG)
 
-### Editing Buttons in Firebot
-The next step is going through each of these buttons and telling Firebot what you'd like it to do when each of these buttons is clicked. Above each button you'll see a small edit pencil icon. Click that to open up the settings for that specific button.
+**Editing Buttons:**
+To edit buttons you will need to click on one of the scene tabs. Once you do that you'll see a list of all buttons in that scene. On each button you'll find a big edit icon. Simply click that to start editing that button behavior.
 
-![](http://firebottle.tv/Firebot/tutorial/firebot-edit-button.JPG)
+On the popup you'll find all kinds of settings. Button ID, Cooldown, Button Text, etc... You can edit the information here however you would like. To add an effect to a button, for example playing a sound, click the "Add Effect" button. This will add an effect that will occur when someone clicks the button. You can chain as many of these together as you want to create some really unique experiences.
 
-Once the settings are open you'll see some fields are already populated. These don't need to be changed. However, you'll want to set the [button type](https://github.com/Firebottle/Firebot/wiki/Button-Types) and cooldown entries. Depending on the [button type](https://github.com/Firebottle/Firebot/wiki/Button-Types) selected you'll be given additional options.
-
-![](http://firebottle.tv/Firebot/tutorial/firebot-edit-button-settings.JPG)
-
-Repeat the edit process for each button until Firebot knows what you'd like to do with each of them. 
-
-### Optional Image and Sound Attachment
-Firebot allows you to attach image popups and sounds to any button you create. However, this is 100% optional. If you'd like to use it simply click the "attach media" option on the button you'd like to apply these options to.
-
-For image popups, you'll need to load a Firebot.html overlay into OBS/Xsplit. This can be found in the Overlay folder of Firebot.
-
-### Optional Cooldown Groups
-Firebot has a unique option that allows you to group multiple buttons together so that if any of them are clicked they will all cooldown for the same amount of time. This is called a "cooldown group" and can be added by using the "actions" menu and clicking "add cooldown group".
-
-Once added you'll see a new section on the board page. You can can drag and buttons you want into this new section to group them together. Once grouped, the buttons no longer follow their individual cooldowns, but will instead follow the cooldown of the group. All buttons in the group will go on cooldown together.
-
-![](http://firebottle.tv/Firebot/tutorial/firebot-cooldown-group.JPG)
-
-To edit the cooldown for the group, click the edit pencil in the top left of the cooldown section.
+If you'd like to know what the different effects do, please visit the "Button Effects" part of the wiki.
 
 ## Launching Interactive
 
-### Applying a Board to your Beam Page
-The first step to launching interactive is telling Beam which board you'd like to launch. You can do this by going to your Beam page and clicking the "Go Interactive" button. This will open up a popup menu with several games listed. Select the one you built and hit start game!
-
-![](http://firebottle.tv/Firebot/tutorial/go-interactive.JPG)
-
-Once done your Beam page will show the name of the game below your stream window and it should say "waiting for app to connect". That app, of course, is Firebot!
-
-![](http://firebottle.tv/Firebot/tutorial/interactive-connect.JPG)
-
 ### Starting Firebot
-If all has gone well, you should now have a board in the dev lab that matches the board located in Firebot. They should have the same number of buttons and the button ID numbers will match up.
+So, you've edited all of your buttons and have given them purpose. You've probably also checked the main "Settings" tab in Firebot to make sure everything is good there as well. (You did that didn't you?)
 
-You can start interactive in one of three ways.
+Good! Now it's time to launch interactive! You can start interactive in one of two ways.
 
-1. Go to the actions menu and hit Launch Interactive.
-2. Click the red "interactive" status indicator in the top right of Firebot
-3. Press Control+Alt+F12. This is the global hotkey to start or stop interactive and it works even from within a game.
+1. Click the connection button in the bottom right of the app.
+2. Press Control+Alt+F12. This is the global hotkey to start or stop interactive and it works even from within a game.
 
 If everything is good, this should change the status indicators to green and your buttons should show up on your Beam page. If not, you should get errors that tell you what is wrong.
-
-![](http://firebottle.tv/Firebot/tutorial/firebot-launch-interactive.JPG)
 
 ## Global Interactive Toggle
 Firebot has a global hotkey built in so that you can toggle interactive on or off as needed, even from within a game. Simply press Control+Alt+F12 toggle this on or off.
