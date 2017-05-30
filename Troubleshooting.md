@@ -10,5 +10,5 @@ So, you've run into a problem and just can't get Firebot to work right? I'm sorr
 7. Make sure that you do not have emoji in a button name in the interactive studio. Restart Firebot.
 8. Try giving every button in the interactive studio button text and spark cost. Restart Firebot.
 
-**I'm still having issues!**
+**I'm still having issues:**
 If none of this works, please go to the issues page [at this link](https://github.com/Firebottle/Firebot/issues) and create a new issue. Be sure to attach your controls file for the board you're having problems with if it's board specific. To get this go to /firebot/user-settings/controls/boardname.json.
