@@ -4,7 +4,10 @@ There are many different kinds of button types available in Firebot. Here is a q
 These buttons go to an API on the web, and then pull some information that will be posted into your chat. Most of these are pretty silly such as pulling a random pokemon from the pokemon database or posting cat facts.
 
 **Change Groups**
-This button will move the person who clicked it into a different group. This means that you could separate game control buttons from soundboard buttons or something similar.
+This button will move the person who clicked it into a different group. This is useful for showing a single person a different set of controls.
+
+**Change Scenes**
+When this button is clicked a user will change the scene for all members of a specific group. Using the reset setting will change all groups back to their original scene.
 
 **Chat**
 The chat effects allows you to send any text you want into chat. You can even whisper to people! A variable $(user) has been added so you can add the name of the user who pressed the button into your commands. Remember, you can whisper commands to your bot with this to control things like Scorpbot and Scottybot!
