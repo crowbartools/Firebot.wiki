@@ -3,6 +3,7 @@
 * eBiggz
 * ebrayton
 * Kateract
+* ThePerry
 
 ## Interactive v1 Version:
 * Firebottle
