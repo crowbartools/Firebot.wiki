@@ -25,7 +25,7 @@ This button will roll some dice and output results to chat. You can roll anythin
 Game control buttons simulate mouse and keyboard movements on the machine that Firebot is running on. Joystick and Mouse movements are automatically covered in this if they are on the interactive board. Please note that different programs handle keypresses differently so this might not work for everything. Test before streaming, and also try the two emulators provided in the settings menu.
 
 **HTML**
-This button will output some HTML to the overlay. Create a single div and put everything you want inside of that div. No need for doctypes or headers or any other structure. It's just a single div. Whatever goes in that div will be appended to the overlay with JS.
+This button will output some HTML to the overlay. Create a single div and put everything you want inside of that div. No need for doctypes or headers or any other structure. It's just a single div. Whatever goes in that div will be appended to the overlay with JS. Note that local filepaths should be like this: "file:///F:/Downloads/old/ROARRRRR.mp4"
 
 **Play Sound**
 The play sound button allows you to trigger a sound effect when the button is pressed. This sound is played through the Firebot app itself and not the overlay file. You can also set the volume here so you don't need to do any sound editing.
