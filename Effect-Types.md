@@ -18,8 +18,14 @@ This allows you to put any other button on cooldown when this button is clicked.
 **Celebration**
 This button type provides special effects for your stream. For example, you could have people click a button that shoots fireworks all over your screen as the national anthem plays. You will need to load up the overlay file located in the main Firebot folder for this to work. (/firebot/overlay/firebot.html)
 
+**Dice**
+This button will roll some dice and output results to chat. You can roll anything you want. For example "2d20+5" would roll two 20 sided dice and then add 5. "2d20+1d12" would roll a d20 and a d12.
+
 **Game Controls**
 Game control buttons simulate mouse and keyboard movements on the machine that Firebot is running on. Joystick and Mouse movements are automatically covered in this if they are on the interactive board. Please note that different programs handle keypresses differently so this might not work for everything. Test before streaming, and also try the two emulators provided in the settings menu.
+
+**HTML**
+This button will output some HTML to the overlay. Create a single div and put everything you want inside of that div. No need for doctypes or headers or any other structure. It's just a single div. Whatever goes in that div will be appended to the overlay with JS.
 
 **Play Sound**
 The play sound button allows you to trigger a sound effect when the button is pressed. This sound is played through the Firebot app itself and not the overlay file. You can also set the volume here so you don't need to do any sound editing.
