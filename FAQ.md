@@ -10,3 +10,6 @@ Since we are emulating keyboard and mouse movements the game controls might not 
 
 ## Will I get banned from my game for using game controls?
 I've gotten no reports of any bans. However, it is technically using outside scripts to run a game. This could be considered botting by some games. Use at your own risk.
+
+## My HTML button isn't outputting HTML! 
+It's likely that you're using a local filepath that is not formatted correctly. Try changing the filepath to match this: "file:///F:/Downloads/old/ROARRRRR.mp4". 
