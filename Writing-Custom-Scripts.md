@@ -8,14 +8,15 @@ Firebot allows you to fire off custom scripts when a button is pressed. This ena
 
 ### Simple script
 There are only two requirements for a valid bare-bones custom script:
-* a function that takes in two arguments: 
+* a function that takes in three arguments: 
   * the id of the button that was clicked
   * the username of the viewer who clicked the button.
+  * a modules object that contains Node modules passed over from Firebot.
 * that function is exported under the name "run" so it's visible to Node (and therefore Firebot).
 
 Example:
 ```javascript
-function run(buttonId, username) {
+function run(buttonId, username, modules) {
     // Do some stuff
 }
 
@@ -28,7 +29,7 @@ If you want to call back to Firebot to make it chat, you must return a `Promise`
 
 Example:
 ```javascript
-function run(buttonId, username) {
+function run(buttonId, username, modules) {
   // Return a Promise object
   return new Promise((resolve, reject) => {
 
@@ -54,13 +55,12 @@ exports.run = run;
 ```
 
 ### Mixer API Example
-Here is an example of getting information from the Mixer API about a user who pushed the button, and then broadcasting that to chat. In this case we get a user's level, sparks, and experience. Note that I am requiring the request package. I can require any package that is already in use by Firebot.
+Here is an example of getting information from the Mixer API about a user who pushed the button, and then broadcasting that to chat. In this case we get a user's level, sparks, and experience. Note that I am using the 'request' module. This is accessible via the modules argument. Currently, Firebot only passes over the 'request' package at this time.
 
 Example:
 ```javascript
-const request = require('request');
-
-function run(buttonId, username) {
+function run(buttonId, username, modules) {
+  const request = modules.request;
   // Return a Promise object
   return new Promise((resolve, reject) => {
         var url = 'https://mixer.com/api/v1/channels/'+username;
