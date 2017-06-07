@@ -2,7 +2,7 @@
 
 Firebot allows you to fire off custom scripts when a button is pressed. This enables users to extend Firebot's capabilities beyond the base app. Firebot also supports callbacks that will allow custom scripts to make Firebot chat to the stream or whisper to the user that pressed the button. Custom scripts must be written in JavaScript and are treated as a Node module, so at least a basic understanding of JavaScript will be required.
 > # DISCLAIMER: USE THIS AT YOUR OWN RISK
-> Using custom scripts within Firebot can pose a risk to your system and 
+> Using custom scripts from unknown sources within Firebot can pose a risk to your system and 
 > potentially the ecosystem of whatever web services you call within your 
 > script.  Use with discretion.
 
