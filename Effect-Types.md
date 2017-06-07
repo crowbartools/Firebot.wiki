@@ -3,6 +3,9 @@ There are many different kinds of button types available in Firebot. Here is a q
 **API Buttons**
 These buttons go to an API on the web, and then pull some information that will be posted into your chat. Most of these are pretty silly such as pulling a random pokemon from the pokemon database or posting cat facts.
 
+**Celebration**
+This button type provides special effects for your stream. For example, you could have people click a button that shoots fireworks all over your screen as the national anthem plays. You will need to load up the overlay file located in the main Firebot folder for this to work. (/firebot/overlay/firebot.html)
+
 **Change Groups**
 This button will move the person who clicked it into a different group. This is useful for showing a single person a different set of controls.
 
@@ -15,8 +18,8 @@ The chat effects allows you to send any text you want into chat. You can even wh
 **Cooldown**
 This allows you to put any other button on cooldown when this button is clicked.
 
-**Celebration**
-This button type provides special effects for your stream. For example, you could have people click a button that shoots fireworks all over your screen as the national anthem plays. You will need to load up the overlay file located in the main Firebot folder for this to work. (/firebot/overlay/firebot.html)
+**Custom Script**
+The custom script button effect allows you to write your own javascript node module and run it through Firebot. **THIS IS SUPER DANGEROUS UNLESS YOU KNOW WHAT YOU'RE DOING.** Running a script from an unknown source could damage Firebot, your Mixer account, or worse. Use at your own risk. To learn more visit the [custom scripts wiki page](https://github.com/Firebottle/Firebot/wiki/Writing-Custom-Scripts) for examples.
 
 **Dice**
 This button will roll some dice and output results to chat. You can roll anything you want. For example "2d20+5" would roll two 20 sided dice and then add 5. "2d20+1d12" would roll a d20 and a d12.
