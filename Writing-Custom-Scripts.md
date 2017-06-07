@@ -59,8 +59,7 @@ const request = require('request');
 function run(buttonId, username) {
   // Return a Promise object
   return new Promise((resolve, reject) => {
-
-    var url = 'https://mixer.com/api/v1/channels/'+username;
+        var url = 'https://mixer.com/api/v1/channels/'+username;
 
 	request(url, function (error, response, data) {
 	  if (!error && response.statusCode == 200) {
@@ -95,8 +94,8 @@ function run(buttonId, username) {
             chatAs: "streamer",                     
             whisper: true                           
         }
-	  }
-	})
+       }
+     })
   });
 }
 
