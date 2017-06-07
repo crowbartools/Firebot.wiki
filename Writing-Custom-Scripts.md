@@ -1,0 +1,50 @@
+# Writing Custom Scripts (Coming soon!)
+
+Firebot allows you to fire off custom scripts when a button is pressed. This enables users to extend Firebot's capabilities beyond the base app. Firebot also supports callbacks that will allow custom scripts to make Firebot chat to the stream or whisper to the user that pressed the button. Custom scripts must be written in JavaScript and are treated as a Node module, so at least a basic understanding of JavaScript will be required.
+
+### Simple script
+There are only two requirements for a valid bare-bones custom script:
+* a function that takes in two arguments: 
+  * the id of the button that was clicked
+  * the username of the viewer who clicked the button.
+* that function is exported under the name "run" so it's visible to Node (and therefore Firebot).
+
+Example:
+```javascript
+function run(buttonId, username) {
+    // Do some stuff
+}
+
+// Export 'run' function so it is visible to Node
+exports.run = run;
+```
+
+### Advanced script
+If you want to call back to Firebot to make it chat, you must return a `Promise` object and resolve with response object. This will allow you to run asynchronous code without stalling Firebot.
+
+Example:
+```javascript
+function run(buttonId, username) {
+  // Return a Promise object
+  return new Promise((resolve, reject) => {
+
+    // Do some stuff
+
+    // Create a response 
+    var response = {
+      success: true,                           // If you return false, the message string will show up as a popup in Firebot. You can use this for rudimentary debugging.
+      message: "Yay, we ran a custom script!", // The text that is sent as chat (or as the error message)
+      chatAs: "streamer",                      // Who to chat as. Can be "streamer" or "bot".
+      whisper: true                            // Whether or not you want to whisper to the button presser instead of chatting to everyone. This defaults to false.
+    }
+
+    // Resolve Promise with the response object
+    resolve(response);
+
+    // Note: We currently aren't acting upon the 'reject' call so don't be surprised when nothing happens if you try to use that.
+  });
+}
+
+// Export 'run' function so it is visible to Node
+exports.run = run;
+```
