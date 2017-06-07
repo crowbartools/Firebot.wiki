@@ -90,9 +90,7 @@ function run(buttonId, username) {
         // Create a response 
         var response = {
             success: false,
-            message: 'There was an error retrieving data from the Mixer API.',                       
-            chatAs: "streamer",                     
-            whisper: true                           
+            message: 'There was an error retrieving data from the Mixer API.'                         
         }
        }
      })
