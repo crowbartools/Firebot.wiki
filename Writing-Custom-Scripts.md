@@ -85,14 +85,14 @@ function run(buttonId, username) {
             // Resolve Promise with the response object
             resolve(response);
 	  } else {
-        // We had an error with the mixer request. So, create an error popup in Firebot.
+            // We had an error with the mixer request. So, create an error popup in Firebot.
 
-        // Create a response 
-        var response = {
-            success: false,
-            message: 'There was an error retrieving data from the Mixer API.'                         
-        }
-       }
+            // Create a response 
+            var response = {
+              success: false,
+              message: 'There was an error retrieving data from the Mixer API.'                         
+            }
+         }
      })
   });
 }
