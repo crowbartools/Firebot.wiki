@@ -64,8 +64,9 @@ function run(buttonId, username, modules) {
   // Return a Promise object
   return new Promise((resolve, reject) => {
         var url = 'https://mixer.com/api/v1/channels/'+username;
-
+      
 	request(url, function (error, response, data) {
+          var response = {};
 	  if (!error && response.statusCode == 200) {
             // Got response from Mixer.
             var data = JSON.parse(data);
@@ -79,24 +80,23 @@ function run(buttonId, username, modules) {
             var message = username+" || Level: "+level+" || Sparks: "+sparks+" || Exp: "+exp;
 
             // Create a response 
-            var response = {
+            response = {
                 success: true,
                 message: message,                       
                 chatAs: "streamer",                     
                 whisper: false                     
             }
-
-            // Resolve Promise with the response object
-            resolve(response);
 	  } else {
             // We had an error with the mixer request. So, create an error popup in Firebot.
 
             // Create a response 
-            var response = {
+            response = {
               success: false,
               message: 'There was an error retrieving data from the Mixer API.'                         
             }
          }
+         // Resolve Promise with the response object
+         resolve(response);
      })
   });
 }
