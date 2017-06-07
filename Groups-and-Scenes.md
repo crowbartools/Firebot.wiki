@@ -1,22 +1,31 @@
-## What are groups?
-Groups are a unique feature added with Interactive 2. Groups are essentially groups of users, and each group has an interactive scene assigned to it. So, as long as that user is in that group they'll see that specific scene. If they move to a different group they'll get a different set of buttons.
+### What are groups?
+Groups are just groups of viewers. This can be groups of moderators, subscribers, staff members, etc. Each group has a scene assigned to it.
 
-## Firebot Auto Grouping
-Firebot has a unique feature in which it will automatically group your users into several key groups if they're in use. For example, if you want one scene to only show for moderators you can do that! Just go to the general settings tab for your board and edit one of the scenes to show for moderators. Firebot will take care of the rest.
+### What is a scene?
+A scene is a collection of interactive buttons that viewers can press. 
 
-### What are the technical details of Auto Grouping?
-Firebot will auto group viewers at 10 viewers per second. This means that if you launch interactive with 60 people in your channel, it will take 6 seconds before everyone is in their appropriate groups. So yes, there is some delay as Firebot makes the api calls needed to find viewer roles for each person.
+### This is confusing. Can you give me an example?
+Sure. Imagine that you're in front of a classroom teaching. You show your students a dry erase board with some information on it. In this case, the students are your "group" and the dry erase board is your "scene".
 
-Beam limits Firebot to 1000 requests per 60 seconds. So if you've got a BUNCH of viewers (or a good amount of people refreshing), it may take awhile to group them initially.
+Now, you decide those show the kids something else. So, you put the dry erase board down, and then pick up a new one with different information. You show this new dry erase board to the class.
 
-Each time a new person joins they'll be put on the 'default' scene until their group is processed. So, if a moderator refreshes, for example, they'll be re-queued until Firebot can process them again.
+Congrats, you just changed the scene for the group!
 
-## Custom Groups
-You can also manually create custom groups. This is done via the Groups tab in Firebot. Firebot will always look to see if a user is in a custom group before adding them to any place else.
+### Firebot Auto Grouping
+Firebot tries to make your life easier by automatically creating some key groups for you. After importing your interactive controls into Firebot you'll be given a settings tab for the controls. On this tab you'll see "Group Settings" with your scenes listed below.
 
-So, for example, if you add a Moderator to a "Super Cool Group", they will be placed there instead of being auto grouped into "Moderators".
+To use auto grouping just hit the edit pencil on one of these scenes and select the groups you'd like to use. Any groups you select will see this scene by default when they first connect to interactive. 
 
-Creating custom groups means you can give specific people special interactive features that no one else can see or use.
+Technical details are that Firebot will check users in your channel at 10 users per second. It will then make an API call to get their roles and sort them into groups. So, it could take a bit to sort everyone on large channels. Rate limits are 1000 calls per minute. So, if it makes more than 1000 calls it will store user names to sort until it has more calls available.
 
-## Anything else I should know?
-Yes, do not create custom groups named after Beam roles. (Staff, Pro, Moderators, Subscribers, etc...) All of these groups are handled automatically by Firebot. 
+### Custom Grouping
+You can also manually create user groups for things such as Gamewisp subscribers. Just click the group tab at the top of the app and create a new user group. This group will then be selectable on the settings tab on any interactive board you import.
+
+### How does the group process work?
+Firebot groups users with the following workflow:
+1. Check if user is banned. If so, sort them into a banned group that has no buttons.
+2. Check if user is in any custom groups. If so, sort them into that custom group.
+3. Make an API call to get user roles in the streamer's channel. 
+4. Check to see if the main role for the user matches one of the active auto groups, and if it does sort them into it.
+5. If user is still not grouped then they'll be placed in the default group.
+
