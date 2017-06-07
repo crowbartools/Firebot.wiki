@@ -27,5 +27,5 @@ Firebot groups users with the following workflow:
 4. Check to see if the main role for the user matches one of the active auto groups, and if it does sort them into it.
 5. If user is still not grouped then they'll be placed in the default group.
 
-### what are the technical details of Auto Grouping?
+### What are the technical details of Auto Grouping?
 Firebot will check users in your channel at 10 users per second. It will then make an API call to get their roles and sort them into groups. So, it could take a bit to sort everyone on large channels. Rate limits are 1000 calls per minute. So, if it makes more than 1000 calls it will store user names to sort until it has more calls available. If a user refreshes they will be re-added to the queue to be processed again.
