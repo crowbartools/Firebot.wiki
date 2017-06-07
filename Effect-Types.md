@@ -19,7 +19,9 @@ The chat effects allows you to send any text you want into chat. You can even wh
 This allows you to put any other button on cooldown when this button is clicked.
 
 **Custom Script**
-The custom script button effect allows you to write your own javascript node module and run it through Firebot. **THIS IS SUPER DANGEROUS UNLESS YOU KNOW WHAT YOU'RE DOING.** Running a script from an unknown source could damage Firebot, your Mixer account, or worse. To learn more visit the [custom scripts wiki page](https://github.com/Firebottle/Firebot/wiki/Writing-Custom-Scripts) for examples. **Use at your own risk. The Firebot devs take no responsibility for anything that happens when using this option.**
+The custom script button effect allows you to write your own javascript node module and run it through Firebot. **THIS IS SUPER DANGEROUS UNLESS YOU KNOW WHAT YOU'RE DOING.** Running a script from an unknown source could damage Firebot, your Mixer account, or worse. Because of this the option must be enabled in the settings tab of Firebot. To learn more visit the [custom scripts wiki page](https://github.com/Firebottle/Firebot/wiki/Writing-Custom-Scripts) for examples. 
+
+Use at your own risk. The Firebot devs take no responsibility for anything that happens when using this option.
 
 **Dice**
 This button will roll some dice and output results to chat. You can roll anything you want. For example "2d20+5" would roll two 20 sided dice and then add 5. "2d20+1d12" would roll a d20 and a d12.
@@ -35,6 +37,3 @@ The play sound button allows you to trigger a sound effect when the button is pr
 
 **Show Image**
 The show image effect allows you to show images on your stream. You do this by loading up the overlay file located in the main Firebot folder (/firebot/overlay/firebot.html). 
-
-**Custom Script (coming soon)**
-The custom script effect allows you to run custom scripts on a button press. Simply place a script the "scripts" folder (Found in the same folder as Firebot.exe) and refresh the dropdown list. Before you can use this feature, you must turn it on in the Settings tab. _Only_ run scripts from sources you trust! If you want to write your own custom script, go here to learn how.
