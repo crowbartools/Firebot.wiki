@@ -32,3 +32,6 @@ The play sound button allows you to trigger a sound effect when the button is pr
 
 **Show Image**
 The show image effect allows you to show images on your stream. You do this by loading up the overlay file located in the main Firebot folder (/firebot/overlay/firebot.html). 
+
+**Custom Script (coming soon)**
+The custom script effect allows you to run custom scripts on a button press. Simply place a script the "scripts" folder (Found in the same folder as Firebot.exe) and you'll see it in the dropdown list (You may have to reopen the Edit Button popup). Before you can use this feature, you must turn it on in the Settings tab. _Only_ run scripts from sources you trust! If you want to write your own custom script, go here to learn how.
