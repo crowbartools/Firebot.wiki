@@ -66,7 +66,9 @@ function run(buttonId, username, modules) {
         var url = 'https://mixer.com/api/v1/channels/'+username;
       
 	request(url, function (error, response, data) {
+
           var response = {};
+
 	  if (!error && response.statusCode == 200) {
             // Got response from Mixer.
             var data = JSON.parse(data);
