@@ -50,7 +50,11 @@ exports.run = run;
 ```
 
 ### Mixer API Example
-`const request = require('request');
+Here is an example of getting information from the Mixer API about a user who pushed the button, and then broadcasting that to chat. In this case we get a user's level, sparks, and experience. Note that I am requiring the request package. I can require any package that is already in use by Firebot.
+
+Example:
+```
+const request = require('request');
 
 function run(buttonId, username) {
   // Return a Promise object
@@ -97,4 +101,5 @@ function run(buttonId, username) {
 }
 
 // Export 'run' function so it is visible to Node
-exports.run = run;`
+exports.run = run;
+```
