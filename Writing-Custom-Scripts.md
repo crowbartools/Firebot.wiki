@@ -53,7 +53,7 @@ exports.run = run;
 Here is an example of getting information from the Mixer API about a user who pushed the button, and then broadcasting that to chat. In this case we get a user's level, sparks, and experience. Note that I am requiring the request package. I can require any package that is already in use by Firebot.
 
 Example:
-```
+```javascript
 const request = require('request');
 
 function run(buttonId, username) {
