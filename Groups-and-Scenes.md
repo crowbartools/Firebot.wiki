@@ -16,8 +16,6 @@ Firebot tries to make your life easier by automatically creating some key groups
 
 To use auto grouping just hit the edit pencil on one of these scenes and select the groups you'd like to use. Any groups you select will see this scene by default when they first connect to interactive. 
 
-Technical details are that Firebot will check users in your channel at 10 users per second. It will then make an API call to get their roles and sort them into groups. So, it could take a bit to sort everyone on large channels. Rate limits are 1000 calls per minute. So, if it makes more than 1000 calls it will store user names to sort until it has more calls available.
-
 ### Custom Grouping
 You can also manually create user groups for things such as Gamewisp subscribers. Just click the group tab at the top of the app and create a new user group. This group will then be selectable on the settings tab on any interactive board you import.
 
@@ -29,3 +27,5 @@ Firebot groups users with the following workflow:
 4. Check to see if the main role for the user matches one of the active auto groups, and if it does sort them into it.
 5. If user is still not grouped then they'll be placed in the default group.
 
+### what are the technical details of Auto Grouping?
+Firebot will check users in your channel at 10 users per second. It will then make an API call to get their roles and sort them into groups. So, it could take a bit to sort everyone on large channels. Rate limits are 1000 calls per minute. So, if it makes more than 1000 calls it will store user names to sort until it has more calls available. If a user refreshes they will be re-added to the queue to be processed again.
