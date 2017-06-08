@@ -11,7 +11,7 @@ There are only two requirements for a valid bare-bones custom script:
 * a function that takes in three arguments: 
   * the id of the button that was clicked
   * the username of the viewer who clicked the button.
-  * a modules object that contains Node modules passed over from Firebot.
+  * a modules object that contains some Node modules passed over from Firebot for easy access.
 * that function is exported under the name "run" so it's visible to Node (and therefore Firebot).
 
 Example:
