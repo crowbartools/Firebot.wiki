@@ -61,15 +61,16 @@ Example:
 ```javascript
 function run(buttonId, username, modules) {
   const request = modules.request;
+
   // Return a Promise object
   return new Promise((resolve, reject) => {
-        var url = 'https://mixer.com/api/v1/channels/'+username;
+    var url = 'https://mixer.com/api/v1/channels/'+username;
       
 	request(url, function (error, response, data) {
 
           var response = {};
 
-	  if (!error && response.statusCode == 200) {
+	  if (!error) {
             // Got response from Mixer.
             var data = JSON.parse(data);
 
