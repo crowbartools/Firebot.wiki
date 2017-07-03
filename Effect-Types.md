@@ -35,3 +35,6 @@ The play sound button allows you to trigger a sound effect when the button is pr
 
 **Show Image**
 The show image effect allows you to show images on your stream. You do this by loading up the overlay file located in the main Firebot folder (/firebot/overlay/firebot.html). 
+
+**Show Video**
+This will load up a video in the Firebot overlay. You can also choose to load a video directly from youtube. Remember that you'll need the firebot overlay loaded into your streaming software to see the effect. (/firebot/overlay/firebot.html)
