@@ -1,5 +1,5 @@
 ## Intro
-Firebot is an app for Mixer.com streamers to allow for easy interactive setup on every channel. This app is a general purpose app meant to help add a large variety of interactivity to all Mixer channels with the hopes that more variety means more unique experiences. **Firebot is not a chat bot, it is a bot created for handling interactive controls.**
+Firebot is an app for Mixer.com streamers to allow for easy interactive setup on every channel. This app is a general purpose app meant to help add a large variety of interactivity to all Mixer channels with the hopes that more variety means more unique experiences.
 
 ### Table of Contents
 - [Getting Started Guide with Video](https://github.com/Firebottle/Firebot/wiki/Getting-Started)
