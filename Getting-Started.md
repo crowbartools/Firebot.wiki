@@ -24,18 +24,18 @@ Once downloaded, you'll simply need to unzip it into whatever directory you'd li
 ## Logging In
 Firebot will open on the login screen. You'll see a login button for a streamer account and a bot account. At minimum you will need to login with your streaming account, but if you have a separate bot account you'll have more interactive options available to you if you login with your bot.
 
-Just click the login button to begin the process of logging into the app. Note, you'll be logging in as whatever account you're currently logged into Beam with at the time. So if you need to switch to your bot account do that before hitting the login button.
+Just click the login button to begin the process of logging into the app. Note, you'll be logging in as whatever account you're currently logged into Mixer with at the time. So if you need to switch to your bot account do that before hitting the login button.
 
-After hitting the login button you'll be given a 5 digit code. Simple click that code and then copy/paste it into the Beam window that opens up. Approve the app to access your account and you're done!
+After hitting the login button you'll be given a 5 digit code. Simple click that code and then copy/paste it into the Mixer window that opens up. Approve the app to access your account and you're done!
 
 ![](http://firebottle.tv/Firebot/tutorial/login.JPG)
 
 Please note that the app does not store or have access to your username, password, or 2factor code. None of that is stored. This app uses OAuth to safely log you into the app without revealing any type of personal information. With that said, never share your user-settings/auth.json file with other people. This will allow them to run interactive on your channel.
 
-## Beam Interactive Studio
+## Mixer Interactive Studio
 
 ### Creating a New Interactive Board in the Studio
-The first step to creating an interactive board is building it in the interactive studio. Doing this allows you to customize all of the scenes, button names, spark costs, and placement. To find this area, just log into beam and visit [ this link.](https://beam.pro/i/studio)
+The first step to creating an interactive board is building it in the interactive studio. Doing this allows you to customize all of the scenes, button names, spark costs, and placement. To find this area, just log into Mixer and visit [ this link.](https://Mixer.com/i/studio)
 
 Once you're at the interactive studio, just hit the big plus button next to "Your Projects" to create a new board. Give your new board a name and hit save. 
 
