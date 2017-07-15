@@ -1,5 +1,7 @@
 We welcome all community developers who would like to help with Firebot. If you'd like to participate we recommend starting with some "Entry Level" bugs or feature requests on the issues page. After a commit or two you'll be invited to the Firebot developer discord where we discuss everything.
 
+## Before Development
+
 **Adding An Auth Client Id -**
 1. Edit ".env" file in root folder
 2. Insert "CLIENT_ID:your_key" where your_key is your client id. Don't include quotations.
@@ -9,6 +11,8 @@ Note: the .env file is git ignored so it will not be tracked or included in any 
 1. in admin powershell npm install -g windows-build-tools
 2. set PYTHON=D:\Python\bin\Python.exe
 3. Run npm run rebuild
+
+## Compiling a Build
 
 **Preparing for First Build -**
 1. npm install -g grunt-cli
