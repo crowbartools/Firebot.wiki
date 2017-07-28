@@ -19,15 +19,13 @@ Note: the .env file is git ignored so it will not be tracked or included in any 
 2. Go to Gruntfile.js and set the appDirectory to the "Firebot-win32-x64" folder in the dist folder.
 3. Set output directory to anything you want.
 4. Update icon and images paths to match your directory structure.
-5. Install "Resource Hacker".
-6. Go into node modules folder and find kbm-robot. Open up kbm-robot.js.
-7. Edit line 231 to be "var jarPath = path.join("./kbm-java", "robot" + JRE_ver + ".jar")"
+5. Go into node modules folder and find kbm-robot. Open up kbm-robot.js.
+6. Edit line 231 to be "var jarPath = path.join("./kbm-java", "robot" + JRE_ver + ".jar")"
 
 **Compiling a Build -**
 1. Update package.json version.
 2. Cut out user-settings, overlay, and kbm-java folders and place on desktop somewhere.
 3. "npm run build".
 4. When prompted hit "d" twice to copy over overlay and kbm-java via automatic script.
-5. Use the "Resource Hacker" app to edit the Firebot.exe file. Go to Version Info -> 1 :1033. Edit the descriptions from Electron to Firebot.
-6. Run grunt create-windows-installer.
-7. Grunt should output installers to your output folder.
+5. Run grunt create-windows-installer.
+6. Grunt should output installers to your output folder.
