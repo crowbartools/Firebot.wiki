@@ -24,7 +24,7 @@ In CheVolume I've set firebot default output on the Cable Input (VB-Audio Virtua
 
 
 ### VoiceMeeter Banana
-Hardware Input 1: Cable Input (VC-Audio Virtual Cable) Sound plays on A1 and A2, depends on your Output settings in the next step.
+Hardware Input 1: Cable Output (VC-Audio Virtual Cable) Sound plays on A1 and A2, depends on your Output settings in the next step.
 
 Hardware Input 2: Logitech G633 Mic
 
