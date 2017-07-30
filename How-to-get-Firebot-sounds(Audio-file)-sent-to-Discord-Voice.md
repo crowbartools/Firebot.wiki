@@ -8,7 +8,9 @@ I'm using:
 1. OBS Studio Alpha ( Latest Mixer Version of OBS ) - https://github.com/mixer/obs-studio-ftl/releases
 
 ### Windows System Settings
-Default Playback Devices = Deafult Audio Output Device on my computer = VoiceMeeter Input (VB-Audio VoiceMeeter VAIO)
+Default Playback Devices
+
+Deafult Audio Output Device on my computer = VoiceMeeter Input (VB-Audio VoiceMeeter VAIO)
 
 Default Communication/Input Device = VoiceMeeter Output (VB-Audio VoiceMeeter AUX VAIO)
 
@@ -31,11 +33,16 @@ Both of the Inputs are routed to B2 so that the Input Device for Discord picks u
 
 
 For Hardware Outputs I have:
+
 A1: Speakers (Sound Blaster Recon3Di)
+
 A2: Logitech G633 Haming Headset
 
+
 Virtual Inputs:
+
 VoiceMeeter VAIO -> A1 (A2 when streaming so that I don't get sounds from my speakers feeding back into the loop through my mic)
+
 VoiceMeeter VAIO AUX -> A2
 
 ### OBS
