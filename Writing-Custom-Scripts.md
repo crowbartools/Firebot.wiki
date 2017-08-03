@@ -107,3 +107,9 @@ function run(buttonId, username, modules) {
 // Export 'run' function so it is visible to Node
 exports.run = run;
 ```
+
+Note from ThePerry:
+
+I'm currently working on making a custom script for 7 Days to Die: https://gist.github.com/ThePerry-2015/ad60287370400cd810441964b79b0289
+
+It's not adjusted for A16 yet since it relies on Valmod Expansion Pack, and Valmod has had some RL stuff to take care of so he hasn't gotten around to update yet. I'll update it for A16 as soon as Valmod Expansion Pack is released.
