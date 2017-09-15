@@ -1,28 +1,27 @@
-# Writing Custom Scripts
-
 Firebot allows you to fire off custom scripts when a button is pressed. This enables users to extend Firebot's capabilities beyond the base app. As of v4.2, Firebot also supports callbacks that will allow custom scripts to trigger any effect that a button can do. Custom scripts must be written in JavaScript and are treated as a Node module, so at least a basic understanding of JavaScript will be required.
 > ## DISCLAIMER: USE THIS AT YOUR OWN RISK
 > Custom scripts from unknown sources can pose a risk to your system. 
 > Use with discretion. 
 
-## Custom Scripts V2
+# Custom Scripts V2
 As of v4.2, Firebot introduced an updated version of it's custom script feature.
 The original implementation of Custom Scripts V1 is still supported, so if you don't need to take advantage of the new features then you don't have to update anything.
+
 Custom Scripts V2 have the following new features:
 - Scripts can now define parameters that are shown to the user in the Edit Button Modal. The parameters are then passed back at the time of execution.
 - Scripts can now trigger any effect a button can, and can trigger multiple at once.
 - As of Firebot v4.2, the cached version of the script is no longer automatically purged on every button press (this allows things like persistent connections). However you can turn that feature back on in the settings, it's particularly useful while developing the script.
 
-#### How does Firebot detect a V2 Custom Script?
+### How does Firebot detect a V2 Custom Script?
 A script is considered a V2 script if it's main `run` function only accepts 1 argument, instead of 3. 
 
-### Simple script
+## Simple script
 There are only two requirements for a valid bare-bones V2 custom script:
 * a function that takes in **one** argument: 
   * a *runRequest* object which will contain: buttonId, username, parameters, and modules
 * that function is exported under the name `run` so it's visible to Node (and therefore Firebot).
 
-#### Example
+### Example
 ```javascript
 function run(runRequest) {
     var buttonId = runRequest.buttonId;
@@ -35,10 +34,74 @@ function run(runRequest) {
 exports.run = run;
 ```
 
-### Advanced script
+#### runRequest
+Note that the `runRequest` argument will now contain all the properties you might need.
+Currently, `runRequest` will look like this:
+```javascript
+runRequest = {
+    buttonId: string, // The id of the button that was pressed
+    username: string, // The username of the viewer who pressed the button
+    parameters: object or null, // this will contain any parameters the script has defined
+    modules: object // Contains commonly used Node modules. Currently has "request" and "spawn". Using these will allow the script to work on machines that don't have node.js installed separately.
+}
+```
+
+## Advanced Uses
+V2 Custom Scripts can also define parameters that allow users to tweak behavior, or callback to tell Firebot to run any effect a button can.
+
+### Parameters
+Defining parameters allow you to write one script that can be dynamically changed by each button it's attached to. Input UI elements for parameters are automatically generated in the Edit Button modal (where you select what script a button should run). Parameters are then sent back to the scripts `run` function whenever the button is pressed.
+
+To define parameters, you must have a function that returns a `Promise` object that resolves with an object containing parameter objects. That function must be exported to node as `getDefaultParameters`.
+
+```javascript
+function getDefaultParameters() {
+    return new Promise((resolve, reject) => {
+        resolve({
+            "name": {
+                "type": "string",
+                "description": "What is your name?"
+            },
+            "shouldWhisper": {
+                "type": "boolean",
+                "description": "Whisper button presser",
+                "default": false
+            }
+        });
+    });
+}
+exports.getDefaultParameters = getDefaultParameters;
+
+``` 
+Each parameter must define a *type*. The *type* is what is used to determine what input element to use when generating the UI controls. Here is the list of supported types and their corresponding UI element:
+- string : *text field*
+- number : *text field limited to numbers only*
+- boolean : *checkbox*
+- enum : *dropdown select list*
+- filepath : *text field with 'choose' button that opens up a file picker*
+
+Other things parameters can define:
+- description : *This will be used as the text above the UI element. If no description is proved, the parameter name will be used instead.*
+- default : *The default value to use*
+
+Special cases:
+- The *enum* paramater type must also define an *options* property that is an array of strings that the user can pick from.
+
+A script with all parameter types is showcased below.
+
+### Effects 
 If you want to callback to Firebot to run effects, you must return a `Promise` object and resolve with a response object. This will allow you to run asynchronous code without stalling Firebot.
 
-#### Example
+The response object should look something like this:
+```javascript
+var response = {
+  success: true,
+  errorMessage: "Failed to run the script!", // If 'success' is false, this message is shown as a popup in Firebot.
+  effects: [] // An array of effect objects to run
+}
+```
+
+### Example
 ```javascript
 function run(runRequest) {
   // Return a Promise object
