@@ -6,7 +6,7 @@ Firebot allows you to fire off custom scripts when a button is pressed. This ena
 # Custom Scripts V2
 As of v4.2, Firebot introduced an updated version of it's custom script feature.
 The original implementation of Custom Scripts V1 is still supported, so if you don't need to take advantage of the new features then you don't have to update anything.
-
+![](https://imgur.com/a/Yx4vr)
 Custom Scripts V2 have the following new features:
 - Scripts can now define parameters that are shown to the user in the Edit Button Modal. The parameters are then passed back at the time of execution.
 - Scripts can now trigger any effect a button can, and can trigger multiple at once.
@@ -71,7 +71,20 @@ function getDefaultParameters() {
     });
 }
 exports.getDefaultParameters = getDefaultParameters;
-``` 
+```
+You can access the parameters in your `run` function via the *runRequest* argument.
+
+Assuming your parameters were defined using the example above, you could access them as such:
+```javascript
+function run(runRequest) {
+
+    var name = runRequest.parameters.name;
+    var shouldWhisper = runRequest.parameters.shouldWhisper;
+    
+    // Do something
+}
+```
+ 
 #### Types
 Each parameter must define a *type*. The *type* is what is used to determine what input element to use when generating the UI controls. Here is the list of supported types and their corresponding UI element:
 - string : *text field*
@@ -86,8 +99,6 @@ Each parameter must define a *type*. The *type* is what is used to determine wha
 
 #### Special cases
 - The *enum* paramater type must also define an *options* property that is an array of strings that the user can pick from.
-
-A script with all parameter types is showcased below.
 
 ### Effects 
 If you want to callback to Firebot to run effects, you must return a `Promise` object and resolve with a response object. This will allow you to run asynchronous code without stalling Firebot.
@@ -110,6 +121,11 @@ function run(runRequest) {
               type: EffectType.CHAT,
               message: "Hello chat!",
               chatter: "streamer"
+          },
+          {
+              type: EffectType.PLAY_SOUND,
+              volume: 5,
+              file: "C:\some\file\path"
           }
       ] 
     }
@@ -123,19 +139,20 @@ exports.run = run;
 ```
 
 #### Building Effect Objects
-Each effect object will have a *type* that tells Firebot what kind of effect the object is. We reccomend you use our `EffectType` enum instead of hard coding the type string. You can see the list of all effect types [here](https://github.com/Firebottle/Firebot/blob/master/lib/interactive/EffectType.js).
+Each effect object requires a *type* that tells Firebot what kind of effect the object is. We recommend you use our `EffectType` enum instead of hard coding the type string. You can see the list of all effect types [here](https://github.com/Firebottle/Firebot/blob/master/lib/interactive/EffectType.js).
 
-The rest of the effect object depends on the type. The best way to know what an effect object should look like for a particular effect is to create the effect manually on a button and then view the JSON file for your interactive board.
+The rest of the effect object depends on the type of effect. The best way to know what an effect object should look like for a particular effect is to create the effect manually on a button and then view the JSON file for your interactive board.
 
 You can view your board's JSON file by: 
 **Open Firebot** > **Settings** > **Open Root Folder** > **user-settings** > **controls**
 Then pick the .json file for the board you want.
 
-In the json, look for you button's effects under **firebot/controls/your_button_name/effects*
+In the json, look for your button's effects under **firebot/controls/your_button_name/effects**
 
 For example, if you were to create a "Show Image" effect, you would find this in your JSON: 
+![](https://i.imgur.com/2gELkgf.png)
 
-
+Effects are run in order. If you want a delay between effects, include the "Delay" effect just like you would with a button.
 
 ### Other Examples
 #### Mixer API Example
