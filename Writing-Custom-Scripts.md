@@ -120,7 +120,7 @@ function run(runRequest) {
           {
               type: EffectType.CHAT,
               message: "Hello chat!",
-              chatter: "streamer"
+              chatter: "Streamer"
           },
           {
               type: EffectType.PLAY_SOUND,
@@ -192,7 +192,7 @@ function run(runRequest) {
                     {
                         type: EffectType.CHAT,
                         message: message,
-                        chatter: "streamer"
+                        chatter: "Streamer"
                     }
                 ]                  
             }
