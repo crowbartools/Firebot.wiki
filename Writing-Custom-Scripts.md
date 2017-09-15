@@ -66,10 +66,10 @@ function run(runRequest) {
 exports.run = run;
 ```
 
-### Mixer API Example
+### Other Examples
+#### Mixer API Example
 Here is an example of getting information from the Mixer API about a user who pushed the button, and then broadcasting that to chat. In this case we get a user's level, sparks, and experience. Note that I am using the 'request' module. This is accessible via the modules argument. Currently, Firebot only passes over the 'request' package at this time.
 
-Example:
 ```javascript
 function run(runRequest) {
   var buttonId = runRequest.buttonId;
@@ -126,26 +126,6 @@ function run(runRequest) {
 // Export 'run' function so it is visible to Node
 exports.run = run;
 ```
-
-## Custom Scripts V1
-### Simple script
-There are only two requirements for a valid bare-bones V1 custom script:
-* a function that takes in **three** arguments: 
-  * the id of the button that was clicked
-  * the username of the viewer who clicked the button.
-  * a modules object that contains some Node modules passed over from Firebot for easy access.
-* that function is exported under the name "run" so it's visible to Node (and therefore Firebot).
-
-Example:
-```javascript
-function run(buttonId, username, modules) {
-    // Do some stuff
-}
-
-// Export 'run' function so it is visible to Node
-exports.run = run;
-```
-
 ## Scripts by the Community
 
 ThePerry:
