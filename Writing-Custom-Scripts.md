@@ -71,8 +71,8 @@ function getDefaultParameters() {
     });
 }
 exports.getDefaultParameters = getDefaultParameters;
-
 ``` 
+#### Types
 Each parameter must define a *type*. The *type* is what is used to determine what input element to use when generating the UI controls. Here is the list of supported types and their corresponding UI element:
 - string : *text field*
 - number : *text field limited to numbers only*
@@ -80,11 +80,11 @@ Each parameter must define a *type*. The *type* is what is used to determine wha
 - enum : *dropdown select list*
 - filepath : *text field with 'choose' button that opens up a file picker*
 
-Other things parameters can define:
+#### Other things parameters can define
 - description : *This will be used as the text above the UI element. If no description is proved, the parameter name will be used instead.*
 - default : *The default value to use*
 
-Special cases:
+#### Special cases
 - The *enum* paramater type must also define an *options* property that is an array of strings that the user can pick from.
 
 A script with all parameter types is showcased below.
@@ -92,16 +92,7 @@ A script with all parameter types is showcased below.
 ### Effects 
 If you want to callback to Firebot to run effects, you must return a `Promise` object and resolve with a response object. This will allow you to run asynchronous code without stalling Firebot.
 
-The response object should look something like this:
-```javascript
-var response = {
-  success: true,
-  errorMessage: "Failed to run the script!", // If 'success' is false, this message is shown as a popup in Firebot.
-  effects: [] // An array of effect objects to run
-}
-```
-
-### Example
+#### Response Example
 ```javascript
 function run(runRequest) {
   // Return a Promise object
@@ -113,20 +104,38 @@ function run(runRequest) {
     // Create a response 
     var response = {
       success: true,
-      errorMessage: "Failed to run the script!", // If the above 'success' is false, this message is shown as a popup in Firebot.
-      effects: [] // An array of effect objects to run
+      errorMessage: "Failed to run the script!", // If 'success' is false, this message is shown in a Firebot popup.
+      effects: [ // An array of effect objects to run
+          {
+              type: EffectType.CHAT,
+              message: "Hello chat!",
+              chatter: "streamer"
+          }
+      ] 
     }
 
     // Resolve Promise with the response object
     resolve(response);
-
-    // Note: We currently aren't acting upon the 'reject' call so don't be surprised when nothing happens if you try to use that.
   });
 }
-
 // Export 'run' function so it is visible to Node
 exports.run = run;
 ```
+
+#### Building Effect Objects
+Each effect object will have a *type* that tells Firebot what kind of effect the object is. We reccomend you use our `EffectType` enum instead of hard coding the type string. You can see the list of all effect types [here](https://github.com/Firebottle/Firebot/blob/master/lib/interactive/EffectType.js).
+
+The rest of the effect object depends on the type. The best way to know what an effect object should look like for a particular effect is to create the effect manually on a button and then view the JSON file for your interactive board.
+
+You can view your board's JSON file by: 
+**Open Firebot** > **Settings** > **Open Root Folder** > **user-settings** > **controls**
+Then pick the .json file for the board you want.
+
+In the json, look for you button's effects under **firebot/controls/your_button_name/effects*
+
+For example, if you were to create a "Show Image" effect, you would find this in your JSON: 
+
+
 
 ### Other Examples
 #### Mixer API Example
