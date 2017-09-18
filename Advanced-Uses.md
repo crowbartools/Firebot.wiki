@@ -23,7 +23,7 @@ Now that you've created an instance, you will see your new instance listed along
 
 Now that you have created and set up your instance, you can now direct specific effects to that instance. The three effects that support instances are: **Show Video**, **Show Image**, and **Show HTML**.
 
-Simply click **Edit** on any button that has an effect that you want to update, expand the effect, and look for the new **Overlay Instance* dropdown (typically towards the bottom). Select the instance that you want to use and click **Save**.
+Simply click **Edit** on any button that has an effect that you want to update, expand the effect, and look for the new **Overlay Instance** dropdown (typically towards the bottom). Select the instance that you want to use and click **Save**.
 
 Now the next time this button is triggered, that effect will only show up on that specific overlay instance.
 
