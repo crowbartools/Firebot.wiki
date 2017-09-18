@@ -25,7 +25,7 @@ Now that you have created and set up your instance, you can now direct specific 
 
 Simply click **Edit** on any button that has an effect that you want to update, expand the effect, and look for the new **Overlay Instance** dropdown (typically towards the bottom). Select the instance that you want to use and click **Save**.
 
-Now the next time this button is triggered, that effect will only show up on that specific overlay instance.
+Now when this button is triggered, that effect will only show up on that specific overlay instance.
 
 ### Things To Note
 
