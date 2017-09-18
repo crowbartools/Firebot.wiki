@@ -7,6 +7,7 @@ Firebot is an app for Mixer.com streamers to allow for easy interactive setup on
 - [Troubleshooting](https://github.com/Firebottle/Firebot/wiki/Troubleshooting)
 - [Button Effect Descriptions](https://github.com/Firebottle/Firebot/wiki/Effect-Types)
 - [Handling Groups and Scenes](https://github.com/Firebottle/Firebot/wiki/Groups-and-Scenes)
+- [Advanced Uses](https://github.com/Firebottle/Firebot/wiki/Advanced-Uses)
 - [Custom Scripts](https://github.com/Firebottle/Firebot/wiki/Writing-Custom-Scripts)
 
 ## Bugs and Feature Requests
