@@ -156,7 +156,7 @@ Effects are run in order. If you want a delay between effects, include the "Dela
 
 ### Other Examples
 #### Mixer API Example
-Here is an example of getting information from the Mixer API about a user who pushed the button, and then broadcasting that to chat. In this case we get a user's level, sparks, and experience. Note that I am using the 'request' module. This is accessible via the modules argument. Currently, Firebot only passes over the 'request' package at this time.
+Here is an example of getting information from the Mixer API about a user who pushed the button, and then broadcasting that to chat. In this case we get a user's level, sparks, and experience. Note that I am using the 'request' module. This is accessible via the modules property of the runRequest.
 
 ```javascript
 function run(runRequest) {
