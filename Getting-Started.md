@@ -1,4 +1,5 @@
-This guide is written for versions <4.0.0. In 4.0 we've introduced a "Getting Started" setup process that new users will see when they use the app for the first time.
+> # Warning: This guide is out of date
+> This guide is written for versions <4.0.0. In 4.0 we've introduced a "Getting Started" setup process that new users will see when they use the app for the first time.
 
 ## Introduction
 Firebot is an app that is focused on providing Mixer streamers with a large variety of interactive options. While there are apps out there that focus on a specific area, this app is a jack-of-all-trades type of app. This means that it offers a bit of everything, but does not dive too deep into any one thing. If your channel only focuses on one specific aspect of interactive, you might be better served finding an app that is dedicated to that aspect specifically.
