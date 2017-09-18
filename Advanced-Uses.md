@@ -29,7 +29,7 @@ Now the next time this button is triggered, that effect will only show up on tha
 
 ### Things To Note
 
-If you turn off **Overlay Instances** instances in the settings, all effects will be sent to the default overlay again. If you re-enable the feature, any effects that were previously sent to a different instance will resume being sent there.
+If you turn off **Overlay Instances** in the settings, all effects will be sent to the default overlay again automatically. If you re-enable the feature, any effects that were previously sent to a different instance will resume being sent there.
 
 If you delete an instance, all effects that were using that instance will automatically be sent to the default one again.
 
