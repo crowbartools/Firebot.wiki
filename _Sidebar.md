@@ -2,11 +2,15 @@
 ---
 ## Common
 - [Home](https://github.com/Firebottle/Firebot/wiki)
-- [Getting Started Guide + Video](https://github.com/Firebottle/Firebot/wiki/Getting-Started)
 - [FAQs](https://github.com/Firebottle/Firebot/wiki/FAQ)
+- [Getting Started Guide + Video](https://github.com/Firebottle/Firebot/wiki/Getting-Started)
 - [Button Effect Descriptions](https://github.com/Firebottle/Firebot/wiki/Effect-Types)
 - [Handling Groups and Scenes](https://github.com/Firebottle/Firebot/wiki/Groups-and-Scenes)
+
+## Advanced
 - [Advanced Uses](https://github.com/Firebottle/Firebot/wiki/Advanced-Uses)
+- [Firebot Sounds in Discord](https://github.com/Firebottle/Firebot/wiki/How-to-get-Firebot-sounds(Audio-file)-sent-to-Discord-Voice)
+
 ## Troubleshooting
 - [First Steps](https://github.com/Firebottle/Firebot/wiki/Troubleshooting)
 - [Overlay Issues & OBS](https://github.com/Firebottle/Firebot/wiki/Troubleshooting-Firebot-Overlay-issues-in-OBS-Studio)
