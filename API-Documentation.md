@@ -1,3 +1,4 @@
+## Table Of Contents
 - [Overview](#overview)
 - [Endpoints](#endpoints)
   * [**/status** `GET`](#status-get)
