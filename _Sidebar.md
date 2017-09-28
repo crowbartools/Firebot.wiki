@@ -8,6 +8,6 @@
 - [Handling Groups and Scenes](https://github.com/Firebottle/Firebot/wiki/Groups-and-Scenes)
 - [Advanced Uses](https://github.com/Firebottle/Firebot/wiki/Advanced-Uses)
 
-# Developers
+## Developers
 - [Custom Scripts](https://github.com/Firebottle/Firebot/wiki/Writing-Custom-Scripts)
 - [API](https://github.com/Firebottle/Firebot/wiki/API-Documentation)
