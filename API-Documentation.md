@@ -106,8 +106,8 @@ Get a list of Firebot effects
 None
 #### Query
 * **trigger=[triggerType]** - Filter to effects that support the given trigger
-* **dependency=[dependencyType]** - Filter to effects that require the given dependency*
-* **onlynames=true** - Return an array of effect names instead of the full effect objects*
+* **dependency=[dependencyType]** - Filter to effects that require the given dependency
+* **onlynames=true** - Return an array of effect names instead of the full effect objects
 ### Example Response
 > Note: Example only contains one effect in the list to keep it short. Actual response has a longer list.
 ```json
