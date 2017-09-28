@@ -4,10 +4,14 @@
 - [Home](https://github.com/Firebottle/Firebot/wiki)
 - [Getting Started Guide + Video](https://github.com/Firebottle/Firebot/wiki/Getting-Started)
 - [FAQs](https://github.com/Firebottle/Firebot/wiki/FAQ)
-- [Troubleshooting](https://github.com/Firebottle/Firebot/wiki/Troubleshooting)
 - [Button Effect Descriptions](https://github.com/Firebottle/Firebot/wiki/Effect-Types)
 - [Handling Groups and Scenes](https://github.com/Firebottle/Firebot/wiki/Groups-and-Scenes)
 - [Advanced Uses](https://github.com/Firebottle/Firebot/wiki/Advanced-Uses)
+## Troubleshooting
+- [First Steps](https://github.com/Firebottle/Firebot/wiki/Troubleshooting)
+- [Overlay Issues & OBS](https://github.com/Firebottle/Firebot/wiki/Troubleshooting-Firebot-Overlay-issues-in-OBS-Studio)
+- [New Computer/Fresh OS Install](https://github.com/Firebottle/Firebot/wiki/Going-to-get-a-new-computer-or-doing-a-fresh-reinstall-of-Windows-on-your-current-computer%3F)
+
 
 ## Developers
 - [Custom Scripts](https://github.com/Firebottle/Firebot/wiki/Writing-Custom-Scripts)
