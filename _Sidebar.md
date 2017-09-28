@@ -1,7 +1,8 @@
 <img src="https://raw.githubusercontent.com/Firebottle/Firebot/master/gui/images/logo_transparent.png" width="20" height="20" /> Firebot Wiki
 ---
 ## Common
-- [Getting Started Guide with Video](https://github.com/Firebottle/Firebot/wiki/Getting-Started)
+- [Home](https://github.com/Firebottle/Firebot/wiki)
+- [Getting Started Guide + Video](https://github.com/Firebottle/Firebot/wiki/Getting-Started)
 - [FAQs](https://github.com/Firebottle/Firebot/wiki/FAQ)
 - [Troubleshooting](https://github.com/Firebottle/Firebot/wiki/Troubleshooting)
 - [Button Effect Descriptions](https://github.com/Firebottle/Firebot/wiki/Effect-Types)
