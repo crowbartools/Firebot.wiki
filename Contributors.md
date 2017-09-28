@@ -4,6 +4,8 @@
 * ebrayton
 * Kateract
 * ThePerry
+* Nitrocell
+* Skriglitz
 
 ## Interactive v1 Version:
 * Firebottle
