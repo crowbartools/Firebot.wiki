@@ -78,7 +78,7 @@ None
 ```json
 {
     "groupName": "Test Group",
-    users": [
+    "users": [
         "ebiggz"
     ]
 }
@@ -99,11 +99,110 @@ None
 ]
 ``` 
 ## **/effects** `GET`
+### Description
+Get a list of Firebot effects
+### Params
+#### URL
+None
+#### Query
+* **trigger=[triggerType]** - Filter to effects that support the given trigger
+* **dependency=[dependencyType]** - Filter to effects that require the given dependency*
+* **onlynames=true** - Return an array of effect names instead of the full effect objects*
+### Example Response
+> Note: Example only contains one effect in the list to keep it short. Actual response has a longer list.
+```json
+[  
+    {  
+        "id":"API_BUTTON",
+        "name":"API Button",
+        "triggers":[  
+            "interactive",
+            "custom_script",
+            "api"
+        ],
+        "dependencies":[  
+            "chat"
+        ]
+    }
+]
+```
 
 ## **/effects/:effect** `GET`
-
+### Description
+Get info on a particular effect.
+### Params
+#### URL
+* **effect** - Either the effect name or id.
+#### Query
+None
+### Example Response
+```json
+{  
+    "id":"API_BUTTON",
+    "name":"API Button",
+    "triggers":[  
+        "interactive",         
+        "custom_script",
+        "api"
+    ],
+    "dependencies":[  
+        "chat"
+    ]
+}
+``` 
 ## **/effects/:effect/triggers** `GET`
-
+### Description
+Get the accepted triggers for an effect
+### Params
+#### URL
+* **effect** - Either the effect name or id.
+#### Query
+None
+### Example Response
+```json
+[  
+    "interactive",         
+    "custom_script",
+    "api"
+]
+```
 ## **/effects/:effect/dependencies** `GET`
-
+### Description
+Get the dependencies for an effect
+### Params
+#### URL
+* **effect** - Either the effect name or id.
+#### Query
+None
+### Example Response
+```json
+[  
+    "chat"
+]
+```
 ## **/effects** `POST`
+### Description
+Run a list of effects
+> Note: Currently, it is required that Interactive is connected to run any effects. This will eventually change to take into account effect dependencies.
+### Params
+#### URL
+None
+#### Query
+None
+### Body
+```javascript
+{
+    "effects": []
+    "username": "",
+    "participant": {}
+}
+```
+* **effects** - List of effect objects that you want Firebot to run.
+* **username** - *Optional* A string identifier that will be used for certain effects (such as Chat)
+* **perticipant** - *Optional* A participant object. If this isn't passed in, certain effects (such as group and scene change) will not work. You can retrieve Participants from Mixer's API.
+### Example Response
+```json
+{
+    "status": "success"
+}
+```
