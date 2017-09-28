@@ -66,10 +66,38 @@ None
 ]
 ```
 
-## **/groups/:groupName** `GET` 
+## **/groups/:groupName** `GET`
+### Description
+Get info on a particular group.
+### Params
+#### URL
+* **groupName** - The name of the group
+#### Query
+None
+### Example Response
+```json
+{
+    "groupName": "Test Group",
+    users": [
+        "ebiggz"
+    ]
+}
+``` 
 
 ## **/groups/:groupName/users** `GET` 
-
+### Description
+Get the users in a particular group
+### Params
+#### URL
+* **groupName** - The name of the group
+#### Query
+None
+### Example Response
+```json
+[
+    "ebiggz"
+]
+``` 
 ## **/effects** `GET`
 
 ## **/effects/:effect** `GET`
