@@ -12,7 +12,9 @@
 - [Overlay Issues & OBS](https://github.com/Firebottle/Firebot/wiki/Troubleshooting-Firebot-Overlay-issues-in-OBS-Studio)
 - [New Computer/Fresh OS Install](https://github.com/Firebottle/Firebot/wiki/Going-to-get-a-new-computer-or-doing-a-fresh-reinstall-of-Windows-on-your-current-computer%3F)
 
-
 ## Developers
 - [Custom Scripts](https://github.com/Firebottle/Firebot/wiki/Writing-Custom-Scripts)
 - [API](https://github.com/Firebottle/Firebot/wiki/API-Documentation)
+- [Dev Environment Setup](https://github.com/Firebottle/Firebot/wiki/Developers)
+
+
