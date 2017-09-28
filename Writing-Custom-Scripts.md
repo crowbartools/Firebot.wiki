@@ -1,9 +1,24 @@
+# Table Of Contents
+- [Overview](#overview)
+- [How does Firebot detect a V2 Custom Script?](#how-does-firebot-detect-a-v2-custom-script-)
+- [Simple script](#simple-script)
+- [Advanced Uses](#advanced-uses)
+- [Parameters](#parameters)
+  * [Types](#types)
+  * [Other things parameters can define](#other-things-parameters-can-define)
+  * [Special cases](#special-cases)
+- [Effects](#effects)
+  * [Response Example](#response-example)
+  * [Building Effect Objects](#building-effect-objects)
+- [Other Examples](#other-examples)
+  * [Mixer API Example](#mixer-api-example)
+- [Scripts by the Community](#scripts-by-the-community)
+# Overview
 Firebot allows you to fire off custom scripts when a button is pressed. This enables users to extend Firebot's capabilities beyond the base app. As of v4.2, Firebot also supports callbacks that will allow custom scripts to trigger any effect that a button can do. Custom scripts must be written in JavaScript and are treated as a Node module, so at least a basic understanding of JavaScript will be required.
 > ## DISCLAIMER: USE THIS AT YOUR OWN RISK
 > Custom scripts from unknown sources can pose a risk to your system. 
 > Use with discretion. 
 
-# Custom Scripts V2
 As of v4.2, Firebot introduced an updated version of it's custom script feature.
 The original implementation of Custom Scripts V1 is still supported, so if you don't need to take advantage of the new features then you don't have to update anything.
 ![](https://imgur.com/a/Yx4vr)
