@@ -1,13 +1,24 @@
+- [Overview](#overview)
+- [Endpoints](#endpoints)
+  * [**/status** `GET`](#status-get)
+  * [**/groups** `GET`](#groups-get)
+  * [**/groups/:groupName** `GET`](#groupsgroupname-get)
+  * [**/groups/:groupName/users** `GET`](#groupsgroupnameusers-get)
+  * [**/effects** `GET`](#effects-get)
+  * [**/effects/:effect** `GET`](#effectseffect-get)
+  * [**/effects/:effect/triggers** `GET`](#effectseffecttriggers-get)
+  * [**/effects/:effect/dependencies** `GET`](#effectseffectdependencies-get)
+  * [**/effects** `POST`](#effects-post)
+
 # Overview
 As of v4.3, Firebot hosts a local API that developers can use to get data from Firebot or tell it to run effects.
-
-# Endpoints
-
 > Note: The API is hosted on port **7473**. All endpoints have the root **http://localhost:7473/api/v1**
 > 
 > All responses are in JSON.
 >
 > Don't forget that Firebot must be running for the API to be available.
+
+# Endpoints
 
 ## **/status** `GET` 
 ### Description
@@ -59,5 +70,11 @@ None
 ## **/groups/:groupName/users** `GET` 
 
 ## **/effects** `GET`
+
+## **/effects/:effect** `GET`
+
+## **/effects/:effect/triggers** `GET`
+
+## **/effects/:effect/dependencies** `GET`
 
 ## **/effects** `POST`
