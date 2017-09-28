@@ -1,5 +1,11 @@
-This page details how to take advantage of various advanced uses and features of Firebot.
-
+> This page details how to take advantage of various advanced uses and features of Firebot.
+## Table Of Contents
+- [Overlay Instances](#overlay-instances)
+  * [Enabling Overlay Instances](#enabling-overlay-instances)
+  * [Creating An Instance](#creating-an-instance)
+  * [Getting The New URL](#getting-the-new-url)
+  * [Updating Effects](#updating-effects)
+  * [Things To Note](#things-to-note) 
 ## Overlay Instances
 By default, all effects that use the overlay (videos, images, etc) show up in the same overlay. However there are some cases where you might want to have certain effects go to separate overlays. 
 
