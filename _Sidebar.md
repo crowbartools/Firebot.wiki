@@ -15,7 +15,7 @@
 - [First Steps](https://github.com/Firebottle/Firebot/wiki/Troubleshooting)
 - [Overlay Issues & OBS](https://github.com/Firebottle/Firebot/wiki/Troubleshooting-Firebot-Overlay-issues-in-OBS-Studio)
 - [New Computer/Fresh OS Install](https://github.com/Firebottle/Firebot/wiki/Going-to-get-a-new-computer-or-doing-a-fresh-reinstall-of-Windows-on-your-current-computer%3F)
-> Still need help? Come chat with us in the *#firebot* channel of our [Discord server](https://discord.gg/fmz2KWu).
+> Still need help? Come chat with us in the *#firebot-help* channel of our [Discord server](https://discord.gg/tTmMbrG).
 ## Developers
 - [Custom Scripts](https://github.com/Firebottle/Firebot/wiki/Writing-Custom-Scripts)
 - [API Documentation](https://github.com/Firebottle/Firebot/wiki/API-Documentation)
