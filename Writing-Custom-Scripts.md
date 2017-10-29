@@ -154,7 +154,7 @@ exports.run = run;
 ```
 
 #### Building Effect Objects
-Each effect object requires a *type* that tells Firebot what kind of effect the object is. We recommend you use our `EffectType` enum instead of hard coding the type string. You can see the list of all effect types [here](https://github.com/Firebottle/Firebot/blob/master/lib/interactive/EffectType.js).
+Each effect object requires a *type* that tells Firebot what kind of effect the object is. We recommend you use our `EffectType` enum instead of hard coding the type string. You can see the list of all effect types [here](https://github.com/Firebottle/Firebot/blob/master/lib/common/EffectType.js).
 
 The rest of the effect object depends on the type of effect. The best way to know what an effect object should look like for a particular effect is to create the effect manually on a button and then view the JSON file for your interactive board.
 
