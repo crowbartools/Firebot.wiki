@@ -3,7 +3,7 @@
 ## Common
 - [Home](https://github.com/Firebottle/Firebot/wiki)
 - [FAQs](https://github.com/Firebottle/Firebot/wiki/FAQ)
-- [Getting Started Guide + Video](https://github.com/Firebottle/Firebot/wiki/Getting-Started)
+- [Getting Started](https://github.com/Firebottle/Firebot/wiki/Getting-Started)
 - [Button Effect Descriptions](https://github.com/Firebottle/Firebot/wiki/Effect-Types)
 - [Handling Groups and Scenes](https://github.com/Firebottle/Firebot/wiki/Groups-and-Scenes)
 
