@@ -2,11 +2,6 @@ We welcome all community developers who would like to help with Firebot. If you'
 
 ## Before Development
 
-**Adding An Auth Client Id**
-1. Edit ".env" file in root folder
-2. Insert "CLIENT_ID:your_key" where your_key is your client id. Don't include quotations.
-Note: the .env file is git ignored so it will not be tracked or included in any commits.
-
 **Rebuild Robotjs**
 1. in admin powershell npm install -g windows-build-tools
 2. set PYTHON=D:\Python\bin\Python.exe
