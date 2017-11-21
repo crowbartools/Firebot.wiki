@@ -2,6 +2,8 @@ We welcome all community developers who would like to help with Firebot. If you'
 
 ## Before Development
 
+Check that you are using at least Node version 8.x and NPM version 5.x. If not you might encounter issues getting the node-gyp package built correctly.
+
 **Rebuild Robotjs**
 1. in admin powershell npm install -g windows-build-tools
 2. set PYTHON=D:\Python\bin\Python.exe
