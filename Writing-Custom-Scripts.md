@@ -172,6 +172,31 @@ For example, if you were to create a "Show Image" effect, you would find this in
 
 Effects are run in order. If you want a delay between effects, include the "Delay" effect just like you would with a button.
 
+#### Script Only Effects
+There are some effects that aren't visible in the UI and only triggerable by scripts. Here are example models for those:
+
+Run Command - *Runs the given command (active or inactive)*
+```javascript
+{
+    type: EffectType.RUN_COMMAND,
+    id: "someCommandId",
+    args: ["someArg2", "someArg2"],  //optional, used if you have a command that triggers a chat effect that uses $(arg#) replacements
+    sender: "someUserName" //optional, who you want to make it look like sent the command, also for chat effect purposes. If you dont supply this, it uses the button pressers name.
+}
+```
+
+### All Response Object Options
+Here is a response object example using every available field.
+```javascript
+    var response = {
+      success: true,
+      errorMessage: "Failed to run the script!", // If 'success' is false, this message is shown in a Firebot popup.
+      effects: [], // An array of effect objects to run
+      commands: ["someCommandId", "anotherCommandId"], // Array of command Ids to run
+      callback: (type) => { } // call back function that gets called when effects or commands are finished running. type will = "effects" or "commands"
+    }
+```
+
 ### Script Manifest
 As of v4.5, scripts can now define a manifest. These fields all get displayed in the UI.
 ```javascript
