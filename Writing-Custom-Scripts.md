@@ -110,6 +110,7 @@ Each parameter must define a *type*. The *type* is what is used to determine wha
 
 #### Other things parameters can define
 - description : *This will be used as the text above the UI element. If no description is proved, the parameter name will be used instead.*
+- secondaryDescription: *This is put under the description in slightly muted text. Think of it as a sub title.*
 - default : *The default value to use*
 - showBottomHr : *This will add a horizontal rule below the parameter, giving some extra padding. Good for visually grouping parameters.*
 
