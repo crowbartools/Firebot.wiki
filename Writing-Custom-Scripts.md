@@ -9,6 +9,7 @@
   - [Effects](#effects)
     * [Response Example](#response-example)
     * [Building Effect Objects](#building-effect-objects)
+  - [Script Manifest](#script-manifest)
 - [Other Examples](#other-examples)
   * [Mixer API Example](#mixer-api-example)
 - [Scripts by the Community](#scripts-by-the-community)
