@@ -170,8 +170,25 @@ For example, if you were to create a "Show Image" effect, you would find this in
 
 Effects are run in order. If you want a delay between effects, include the "Delay" effect just like you would with a button.
 
-### Other Examples
-#### Mixer API Example
+### Script Manifest
+As of v4.5, scripts can now define a manifest. These fields all get displayed in the UI.
+```javascript
+exports.getScriptManifest = function() {
+	return {
+		name: "Random Pictures",
+		description: "Selects a random picture from a folder of pictures.",
+		author: "ebiggz",
+		version: "1.4",
+		website: "https://twitter.com/ItsEbiggz"
+	}
+}
+```
+Would show up as:
+
+![](https://i.imgur.com/rlIWMst.png)
+
+## Other Examples
+### Mixer API Example
 Here is an example of getting information from the Mixer API about a user who pushed the button, and then broadcasting that to chat. In this case we get a user's level, sparks, and experience. Note that I am using the 'request' module. This is accessible via the modules property of the runRequest.
 
 ```javascript
