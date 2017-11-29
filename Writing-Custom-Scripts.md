@@ -110,9 +110,11 @@ Each parameter must define a *type*. The *type* is what is used to determine wha
 #### Other things parameters can define
 - description : *This will be used as the text above the UI element. If no description is proved, the parameter name will be used instead.*
 - default : *The default value to use*
+- showBottomHr : *This will add a horizontal rule below the parameter, giving some extra padding. Good for visually grouping parameters.*
 
 #### Special cases
 - The *enum* paramater type must also define an *options* property that is an array of strings that the user can pick from.
+- The *string* parameter type can optionally include `useTextArea: true` to use a multiline text area instead of a text field.
 
 ### Effects 
 If you want to callback to Firebot to run effects, you must return a `Promise` object and resolve with a response object. This will allow you to run asynchronous code without stalling Firebot.
