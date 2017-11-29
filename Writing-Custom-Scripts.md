@@ -19,19 +19,8 @@ Firebot allows you to fire off custom scripts when a button is pressed. This ena
 > Custom scripts from unknown sources can pose a risk to your system. 
 > Use with discretion. 
 
-As of v4.2, Firebot introduced an updated version of it's custom script feature.
-The original implementation of Custom Scripts V1 is still supported, so if you don't need to take advantage of the new features then you don't have to update anything.
-![](https://imgur.com/a/Yx4vr)
-Custom Scripts V2 have the following new features:
-- Scripts can now define parameters that are shown to the user in the Edit Button Modal. The parameters are then passed back at the time of execution.
-- Scripts can now trigger any effect a button can, and can trigger multiple at once.
-- As of Firebot v4.2, the cached version of the script is no longer automatically purged on every button press (this allows things like persistent connections). However you can turn that feature back on in the settings, it's particularly useful while developing the script.
-
-### How does Firebot detect a V2 Custom Script?
-A script is considered a V2 script if it's main `run` function only accepts 1 argument, instead of 3. 
-
 ## Simple script
-There are only two requirements for a valid bare-bones V2 custom script:
+There are only two requirements for a valid bare-bones custom script:
 * a function that takes in **one** argument: 
   * a *runRequest* object which will contain: buttonId, username, parameters, and modules
 * that function is exported under the name `run` so it's visible to Node (and therefore Firebot).
@@ -73,7 +62,7 @@ runRequest = {
 ```
 
 ## Advanced Uses
-V2 Custom Scripts can also define parameters that allow users to tweak behavior, or callback to tell Firebot to run any effect a button can.
+Custom Scripts can also define parameters that allow users to tweak behavior, or callback to tell Firebot to run any effect a button can.
 
 ### Parameters
 Defining parameters allow you to write one script that can be dynamically changed by each button it's attached to. Input UI elements for parameters are automatically generated in the Edit Button modal (where you select what script a button should run). Parameters are then sent back to the scripts `run` function whenever the button is pressed.
@@ -186,8 +175,8 @@ Here is an example of getting information from the Mixer API about a user who pu
 
 ```javascript
 function run(runRequest) {
-  var buttonId = runRequest.buttonId;
-  var username = runRequest.username;
+  var buttonId = runRequest.button.name;
+  var username = runRequest.user.name;
 
   const request = runRequest.modules.request;
 
