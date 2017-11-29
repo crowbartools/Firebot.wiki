@@ -39,8 +39,8 @@ There are only two requirements for a valid bare-bones V2 custom script:
 ### Example
 ```javascript
 function run(runRequest) {
-    var buttonId = runRequest.buttonId;
-    var username = runRequest.username;
+    var buttonId = runRequest.button.name;
+    var username = runRequest.user.name;
 
     // Do some stuff
 }
@@ -54,10 +54,21 @@ Note that the `runRequest` argument will now contain all the properties you migh
 Currently, `runRequest` will look like this:
 ```javascript
 runRequest = {
-    buttonId: string, // The id of the button that was pressed
-    username: string, // The username of the viewer who pressed the button
-    parameters: object or null, // this will contain any parameters the script has defined
-    modules: object // Contains commonly used Node modules. Currently has "request" and "spawn". Using these will allow the script to work on machines that don't have node.js installed separately.
+    parameters: object or null,   // this will contain any parameters the script has defined 
+    user: {
+        name: string,             // The username of the viewer who pressed the button/issued command
+        roles: array              // List of mixer roles the user is in (aka mod, sub, etc)    
+    },
+    triggerType: string,         // how the script was triggered. Options: interactive, command, custom_script, api
+    button: {                    // null if triggerType != interactive
+        name: string,            // The id of the button that was pressed
+        meta: object or null     // any meta data saved in the mixer dev lab
+    },
+    command: {             // null if triggerType != command
+        trigger: string,   // the command trigger
+        args: array        // an array of args that user inputted
+    }, 
+    modules: object        // Contains commonly used Node modules. Options: request, spawn, fs, path
 }
 ```
 
