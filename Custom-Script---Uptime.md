@@ -1,5 +1,5 @@
 This is a Custom Uptime Script for Firebot. Simply save this text to a file and name it `uptime.js`. Place that file into Firebots script folder and add the script to any button or command with the Custom Script effect:
-```
+```javascript
 exports.getDefaultParameters = function() {
 	return new Promise((resolve, reject) => {
 		resolve({
