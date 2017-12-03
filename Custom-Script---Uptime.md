@@ -1,44 +1,77 @@
-This is a Custom Uptime Script for Firebot, you have to install moment (npm i moment) before this works:
+This is a Custom Uptime Script for Firebot. Simply save this text to a file and name it `uptime.js`. Place that file into Firebots script folder and add the script to any button or command with the Custom Script effect:
 ```
-function run(runRequest) {
-	const moment = require('moment');
-	var buttonId = runRequest.button.name;
-	var username = runRequest.user.name;
-	var channelID = 58717;
-	
-	const request = runRequest.modules.request;
-	
+exports.getDefaultParameters = function() {
+	return new Promise((resolve, reject) => {
+		resolve({
+			onlineMessageTemplate: {
+				type: "string",
+				description: "Online Message Template",
+				secondaryDescription: "The message to show in chat when you're streaming.",
+				default: "${streamerName} been streaming for ${time}"				
+			},
+			offlineMessageTemplate: {
+				type: "string",
+				description: "Offline Message Template",
+				secondaryDescription: "The message to show in chat when you aren't streaming.",
+				default: "${streamerName} doesn't appear to be streaming right now."				
+			},
+			chatter: {
+				type: "enum",
+				options: ["Streamer", "Bot"],
+				default: "Streamer",
+				description: "Send From",
+				secondaryDescription: "Which account to send the messages from."
+			}
+		});		
+	});
+}
+
+exports.getScriptManifest = function() {
+	return {
+		name: "Uptime",
+		description: "Allows you to display the streams uptime in chat.",
+		author: "ThePerry & ebiggz",
+		version: "1.0"	
+	}
+}
+
+exports.run = function(runRequest) {
 	// Return a Promise object
 	return new Promise((resolve, reject) => {
-		var url = 'https://mixer.com/api/v1/channels/'+channelID+'/manifest.light2';
+				
+		let onlineMsgTemplate = runRequest.parameters.onlineMessageTemplate;
+		let offlineMsgTemplate = runRequest.parameters.offlineMessageTemplate;	
 		
-		request(url, function (error, response, data) {
+		const fs = runRequest.modules.fs;	
+		const authFile = JSON.parse(fs.readFileSync(SCRIPTS_DIR + "../auth.json", 'utf8'));
+		
+		const channelId = authFile.streamer.channelId;
+	
+		let url = 'https://mixer.com/api/v1/channels/'+channelId+'/manifest.light2';
+		
+		const request = runRequest.modules.request;
+		request(url, function (error, response1, data) {
 			var response = {};
 			if (!error) {
 				// Got response from Mixer.
 				var data = JSON.parse(data);
-				
-				// Find the data we want in the Mixer json.
-				var start = data.startedAt;
-				var now = data.now;
-				var uptime = data.startedAt - data.now;
-				
-				///
-				var now = moment.utc().utcOffset("2013-01-01T00:00:00+01:00");
-				var then = moment.utc((data.startedAt));
 
-				var ms = moment(now).diff(moment(then));
-				var d = moment.duration(ms);
-				var s = doubleDigit(Math.floor(d.asHours())) + moment.utc(ms).format(":mm:ss");
+				let streamerName = authFile.streamer.username;
 				
-				if (then < now) {
-					uptime = s;
+				let message;
+				if (data.statusCode === 404) {				
+					message = offlineMsgTemplate.replace("${streamerName}", streamerName);
+				} else {
+					
+					let start = new Date(data.startedAt);
+					let now = new Date(data.now);
+					
+					let diffInMills = now - start;
+					
+					message = onlineMsgTemplate
+							.replace("${time}", getUptimeString(diffInMills))
+							.replace("${streamerName}", streamerName);
 				}
-				
-				
-				// Build our message.
-				// var message = "Stream started at " + start + ", now it's " + now + "! :" + uptime;
-				var message = "Stream uptime is " + uptime;
 				
 				// Create a success response 
 				response = {
@@ -47,7 +80,7 @@ function run(runRequest) {
 						{
 							type: EffectType.CHAT,
 							message: message,
-							chatter: "Streamer"
+							chatter: runRequest.parameters.chatter
 						}
 					]
 				}
@@ -59,16 +92,53 @@ function run(runRequest) {
 					errorMessage: 'There was an error retrieving data from the Mixer API.'
 				}
 			}
-		// Resolve Promise with the response object
-		resolve(response);
+			// Resolve Promise with the response object
+			resolve(response);
 		})
 	});
 }
 
-function doubleDigit(n){
-    return n > 9 ? "" + n: "0" + n;
-}
+function getUptimeString(diffInMills) {
+	let allSecs = diffInMills/1000;
 
-// Export 'run' function so it is visible to Node
-exports.run = run;
+    allSecs = Math.round(allSecs);
+    let hours = Math.floor(allSecs / (60 * 60));
+
+    let divisor_for_minutes = allSecs % (60 * 60);
+    let minutes = Math.floor(divisor_for_minutes / 60);
+
+    let divisor_for_seconds = divisor_for_minutes % 60;
+    let seconds = Math.ceil(divisor_for_seconds);
+
+	let hasHours = hours > 0, hasMins = minutes > 0, hasSecs = seconds > 0;
+
+	let uptimeStr = "";
+	
+	if(hasHours) {
+		uptimeStr = hours + " hour";
+		if(hours > 0) {
+			uptimeStr = uptimeStr + "s";
+		}
+	}
+	if(hasMins) {
+		if(hasHours) {
+			uptimeStr = uptimeStr + ",";
+		}
+		uptimeStr = uptimeStr + " " + minutes + " minute";
+		if(minutes > 0) {
+			uptimeStr = uptimeStr + "s";
+		}
+	}
+	if(hasSecs) {
+		if(hasHours || hasMins) {
+			uptimeStr = uptimeStr + ",";
+		}
+		uptimeStr = uptimeStr + " " + seconds + " second";
+		if(seconds > 0) {
+			uptimeStr = uptimeStr + "s";
+		}
+	}
+	
+    return uptimeStr;
+}
 ```
