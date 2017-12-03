@@ -30,7 +30,6 @@ function run(runRequest) {
 				var ms = moment(now).diff(moment(then));
 				var d = moment.duration(ms);
 				var s = doubleDigit(Math.floor(d.asHours())) + moment.utc(ms).format(":mm:ss");
-				console.log('ms: '+ ms + ', d: '+ d + ', s: '+ s);
 				
 				if (then < now) {
 					uptime = s;
