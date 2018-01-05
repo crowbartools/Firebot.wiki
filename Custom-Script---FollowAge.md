@@ -21,12 +21,7 @@ exports.getDefaultParameters = function() {
 				description: "Not a follower Message template",
 				secondaryDescription: "This message show in chat when someone that isn't following uses the command/button.",
 				default: "${user}, you are not following this channel!"
-			},
-            "shouldWhisper": {
-                "type": "boolean",
-                "description": "Whisper button presser",
-                "default": false
-            }
+			}
 		});
 	});
 }
