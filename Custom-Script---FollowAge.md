@@ -15,7 +15,7 @@ exports.getDefaultParameters = function() {
 			followerAgeMessageTemplate: {
 				type: "string",
 				description: "Follower message template",
-				secondaryDescription: "The follower age message to show in chat. Here are some variables you can use in this message: ${user},${datestring}, ${days}, ${day},${month},${year}",
+				secondaryDescription: "The follower age message to show in chat. Here are some variables you can use in this message: ${user}, ${datestring}, ${days}, ${day}, ${month}, ${year}",
 				default: "${user} have been following this channel since ${datestring} which is ${days} days ago."
 			},
 			followerAgeNotFollowingMessageTemplate: {
@@ -31,7 +31,7 @@ exports.getDefaultParameters = function() {
 exports.getScriptManifest = function() {
 	return {
 		name: "FollowAge",
-		description: "Allows you to display followage of a user chat.",
+		description: "Allows you to display followage of a user in chat.",
 		author: "ThePerry",
 		version: "0.1"	
 	}
