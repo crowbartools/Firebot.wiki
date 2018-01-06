@@ -116,3 +116,25 @@ function followAge (date1, date2) {
 // Export 'run' function so it is visible to Node
 exports.run = run;
 ```
+## Configuration:
+I've added some variables so you can change the way how the messages is shown in the chat:
+
+* ${user} - Gives the username of the one pushing the button or using the chat command.
+* ${days} - Gives the difference in days between the date the user followed you and today.
+* ${datestring} - Gives the entire date string directly from the API, year-month-day (US).
+* ${timestring} - Gives the Zulu time for when the user followed the channel.
+* ${month} - Shows the month, numeric.
+* ${day} - Shows the day, numeric.
+* ${year} - Shows the year.
+
+Pr default the chat followage message is:
+
+"${user} have been following this channel since ${datestring} which is ${days} days ago."
+
+You can easily change that into:
+
+"${user} have been following this channel since ${day}-${month}-${year} which is ${days} days ago."
+
+"${user} followed ${days} ago."
+
+"${user} became rawesome at ${datestring} which is ${days} days ago. Thank you for the support.";
