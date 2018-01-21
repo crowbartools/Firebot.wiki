@@ -2,7 +2,7 @@ Hi Scavengers!
 
 I'm part of Team Crowbar, we build community tools for Mixer including Firebot Interactive which lets streamers create and manage interactive buttons on their stream. 
 
-We've getting reports from streamers attempting to run Firebot and the Darwin Project at the same time. Since the game only uses Interactive briefly for voting at various times, many streamers are hoping to have Firebot run in between those times so viewers can still trigger sounds or effects, etc. As you might already be aware however, the Interactive platform does not allow two different clients to handle interactive for a channel at the same time so streamers are left with no choice but to only run the game and leave Firebot off.
+We've been getting reports from streamers attempting to run Firebot and the Darwin Project at the same time. Since the game only uses Interactive briefly for voting at various times, many streamers are hoping to have Firebot run in between those times so viewers can still trigger sounds or effects, etc. As you might already be aware however, the Interactive platform does not allow two different clients to handle interactive for a channel at the same time so streamers are left with no choice but to only run the game and leave Firebot off.
 
 We spoke with our main contact at Mixer (Richard Fox/ProbablePrime) to see if Mixer itself had plans to support this kind of Interactive use, as that would be the ideal solution, but unfortunately it's only something they are considering at the moment.
 
