@@ -31,7 +31,6 @@ A future possibility
 3. Update icon and images paths to match your directory structure.
 
 ### Compiling
-1. Update the `version` value in package.json
-2. Compile SCSS.
-3. `npm run package`
-4. Grunt should output installers to your output folder.
+1. Update the `version` value in *package.json*.
+2. `npm run package`
+3. Grunt should output installers to your output folder.
