@@ -14,7 +14,7 @@ Congrats, you just changed the scene for the group!
 ### Firebot Auto Grouping
 Firebot tries to make your life easier by automatically creating some key groups for you. After importing your interactive controls into Firebot you'll be given a settings tab for the controls. On this tab you'll see "Group Settings" with your scenes listed below.
 
-To use auto grouping just hit the edit pencil on one of these scenes and select the groups you'd like to use. Any groups you select will see this scene by default when they first connect to interactive. 
+To use auto grouping just hit the settings Cog next to the board name and select the groups you'd like to use for each scene. Any groups you select will see this scene by default when they first connect to interactive. 
 
 ### Custom Grouping
 You can also manually create user groups for things such as Gamewisp subscribers. Just click the group tab at the top of the app and create a new user group. This group will then be selectable on the settings tab on any interactive board you import.
