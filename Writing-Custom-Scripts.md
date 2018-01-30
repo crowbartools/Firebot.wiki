@@ -103,6 +103,7 @@ function run(runRequest) {
 #### Types
 Each parameter must define a *type*. The *type* is what is used to determine what input element to use when generating the UI controls. Here is the list of supported types and their corresponding UI element:
 - string : *text field*
+- password: *text field that hides input*
 - number : *text field limited to numbers only*
 - boolean : *checkbox*
 - enum : *dropdown select list*
