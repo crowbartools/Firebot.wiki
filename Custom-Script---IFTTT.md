@@ -29,7 +29,7 @@ exports.getDefaultParameters = function() {
             chatMessageTemplate: {
                 type: "string",
                 description: "Chat action message",
-                secondaryDescription: "This message is show in chat when someone uses the command/button.",
+                secondaryDescription: "This message is shown in chat when someone uses the command/button.",
                 default: "$(user) just flipped the switch!"
             },
             chatter: {
