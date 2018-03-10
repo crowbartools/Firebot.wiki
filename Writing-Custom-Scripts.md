@@ -118,6 +118,15 @@ Each parameter must define a *type*. The *type* is what is used to determine wha
 #### Special cases
 - The *enum* paramater type must also define an *options* property that is an array of strings that the user can pick from.
 - The *string* parameter type can optionally include `useTextArea: true` to use a multiline text area instead of a text field.
+- The *filepath* parameter type can optionally include a `fileOptions` object that can be used to modify the file picker. Example:
+```javascript
+fileOptions: {
+    directoryOnly: false, //set this to true if you want the user to only be able to select folders
+    filters: [{name: "Audio", extensions: ["mp3", "ogg", "wav", "flac"]}],
+    title: "Please Select A Sound",
+    buttonLabel: "Select Sound"
+}
+```
 
 ### Effects 
 If you want to callback to Firebot to run effects, you must return a `Promise` object and resolve with a response object. This will allow you to run asynchronous code without stalling Firebot.
