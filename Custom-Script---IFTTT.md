@@ -2,7 +2,7 @@ Here is the first version of IFTTT-Connection Custom Script for Firebot 4.9.0.
 
 Save this as `ifttt-connection.js` inside `%appdata%\firebot\firebot-data\user-settings\scripts`.
 
-The IFTTT Connection script should now be available in the Custom Script effect, if you don't see the Custom Script effect please make sure that you have turned in on in Settings -> Interactive -> Custom Script Buttons, see more here: https://github.com/Firebottle/Firebot/wiki/Writing-Custom-Scripts
+The IFTTT Connection script should now be available in the Custom Script effect, if you don't see the Custom Script effect please make sure that you have turned in on in Settings -> Advanced-> Custom Script Effects, see more here: https://github.com/Firebottle/Firebot/wiki/Writing-Custom-Scripts
 
 ```JavaScript
 exports.getDefaultParameters = function() {
