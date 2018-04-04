@@ -230,7 +230,6 @@ Here is an example of getting information from the Mixer API about a user who pu
 
 ```javascript
 function run(runRequest) {
-  var buttonId = runRequest.button.name;
   var username = runRequest.user.name;
 
   const request = runRequest.modules.request;
