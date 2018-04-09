@@ -13,3 +13,6 @@ I've gotten no reports of any bans. However, it is technically using outside scr
 
 ## My HTML button isn't outputting HTML! 
 It's likely that you're using a local filepath that is not formatted correctly. Try changing the filepath to match this: "file:///F:/Downloads/old/ROARRRRR.mp4". 
+
+## Can I use this when streaming from my Xbox or Phone?
+Firebot is designed to be used with a PC and broadcasting software (Xplit or OBS).  The overlays and audio need to be picked up by broadcasting software and integrated into your stream at the source.  Therefore, this will not work when streaming directly from the Xbox or phone.
