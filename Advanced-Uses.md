@@ -5,7 +5,9 @@
   * [Creating An Instance](#creating-an-instance)
   * [Getting The New URL](#getting-the-new-url)
   * [Updating Effects](#updating-effects)
-  * [Things To Note](#things-to-note) 
+  * [Things To Note](#things-to-note)
+- [Advanced Replace Variables](#advanced-replace-variables)
+   * [readApi](#readapi)
 ## Overlay Instances
 By default, all effects that use the overlay (videos, images, etc) show up in the same overlay. However there are some cases where you might want to have certain effects go to separate overlays. 
 
@@ -38,4 +40,8 @@ Now when this button is triggered, that effect will only show up on that specifi
 If you turn off **Overlay Instances** in the settings, all effects will be sent to the default overlay again automatically. If you re-enable the feature, any effects that were previously sent to a different instance will resume being sent there.
 
 If you delete an instance, all effects that were using that instance will automatically be sent to the default one again.
+
+## Advanced Replace Variables
+### readApi
+The `readApi` replace variable allows you to call out to an api and put the response in the message.
 
