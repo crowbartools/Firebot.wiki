@@ -43,5 +43,11 @@ If you delete an instance, all effects that were using that instance will automa
 
 ## Advanced Replace Variables
 ### readApi
-The `readApi` replace variable allows you to call out to an api and put the response in the message.
+The `$(readApi[url])` replace variable allows you to call out to an api and put the response in a Chat Effect, Write-to-File effect, etc. If the response is plain text, the variable will get replaced with the returned text. If the response is JSON, you can tell Firebot how to navigate through the JSON to get to the property you want (requires a basic understanding of JSON objects).
+
+It's easiest to show in an example. Let's say you wanted to get the sparks for a user using Mixer's API.\
+First, insert the URL in the variable:\
+`$(readApi[https://mixer.com/api/v1/channels/ebiggz])`\
+Then you can drill down to the "sparks" property in the "user" object like so:\
+`$(readApi[https://mixer.com/api/v1/channels/ebiggz]user;sparks)`\
 
