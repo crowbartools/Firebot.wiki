@@ -108,6 +108,7 @@ Each parameter must define a *type*. The *type* is what is used to determine wha
 - boolean : *checkbox*
 - enum : *dropdown select list*
 - filepath : *text field with 'choose' button that opens up a file picker*
+- effectlist: *the gui for adding effects just like on buttons or commands*
 
 #### Other things parameters can define
 - description : *This will be used as the text above the UI element. If no description is proved, the parameter name will be used instead.*
