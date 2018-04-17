@@ -15,8 +15,8 @@ exports.getDefaultParameters = function() {
 			followerAgeMessageTemplate: {
 				type: "string",
 				description: "Follower message template",
-				secondaryDescription: "The follower age message to show in chat. Here are some variables you can use in this message: ${user}, ${datestring}, ${days}, ${day}, ${month}, ${year}",
-				default: "${user} have been following this channel since ${datestring} which is ${days} days ago."
+				secondaryDescription: "The follower age message to show in chat. Here are some variables you can use in this message: ${user}, ${datestring}, ${days}, ${day}, ${month}, ${year}, ${period}",
+				default: "${user} have been following this channel since ${datestring} which is ${days} days ago, or {period}."
 			},
 			followerAgeNotFollowingMessageTemplate: {
 				type: "string",
@@ -33,7 +33,7 @@ exports.getScriptManifest = function() {
 		name: "FollowAge",
 		description: "Allows you to display followage of a user in chat.",
 		author: "ThePerry",
-		version: "0.1"	
+		version: "0.2"	
 	}
 }
 
@@ -49,6 +49,7 @@ function run(runRequest) {
 	// Return a Promise object
 	return new Promise((resolve, reject) => {
 		var url = "https://mixer.com/api/v1/channels/"+ channelId +"/follow?where=username:eq:" + username;
+		// console.log(url);
 		let followerAgeMsgTemplate = runRequest.parameters.followerAgeMessageTemplate;
 		let followerAgeNotFollowingMsgTemplate = runRequest.parameters.followerAgeNotFollowingMessageTemplate;
 		
@@ -56,7 +57,9 @@ function run(runRequest) {
 			var response = {};
 			if (!error) {
 				// Got response from Mixer.
+				console.log("We are here...");
 				var data = JSON.parse(data);
+				// console.log(data);
 				let message;
 				if (data[0] == undefined) {
 					message = followerAgeNotFollowingMsgTemplate.replace("${user}", username);
@@ -73,10 +76,12 @@ function run(runRequest) {
 					var followedDay = dateString[2];
 					// Calculating the difference between Now and then
 					var difference = followAge(Date.UTC(followedYear, followedMonth-1, followedDay), Date.now());
+					var periodDays = periodOfDays(followAge(Date.UTC(followedYear, followedMonth-1, followedDay), Date.now()));
 
 					message = followerAgeMsgTemplate
 						.replace("${user}", username)
 						.replace("${days}", difference)
+						.replace("${period}", periodDays)
 						.replace("${datestring}", dataString[0])
 						.replace("${timestring}", dataString[1])
 						.replace("${month}", followedMonth)
@@ -111,6 +116,16 @@ function run(runRequest) {
 
 function followAge (date1, date2) {
 	return (new Date(date2) - new Date(date1))/(1000*3600*24) | 0;
+}
+
+function periodOfDays (days) {
+	var years = parseInt(days/365);
+	days = days - years * 365;
+	var months = parseInt(days / 30);
+	days = days - months * 30;
+	var weeks = parseInt(days / 7);
+	days = days - weeks * 7;
+	return (years > 0 ? years + " year" + (years > 1 ? "s, " : ", ") : "") + (months > 0 ? months + " month" + (months > 1 ? "s, " : ", ") : "") + (weeks > 0 ? weeks + " week" + (weeks > 1 ? "s, " : ", ") : "") + (days > 0 ? days + " day" + (days > 1 ? "s" : "") : "");
 }
 
 // Export 'run' function so it is visible to Node
