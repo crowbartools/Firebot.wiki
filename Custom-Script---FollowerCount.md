@@ -44,7 +44,6 @@ function run(runRequest) {
 	// Return a Promise object
 	return new Promise((resolve, reject) => {
 		var url = "https://mixer.com/api/v1/channels/"+ channelId +"?fields=numFollowers";
-		console.log(url);
 		let followerCountMsgTemplate = runRequest.parameters.followerCountMessageTemplate;
 		
 		request(url, function (error, response, data) {
@@ -52,11 +51,8 @@ function run(runRequest) {
 			if (!error) {
 				// Got response from Mixer.
 				var data = JSON.parse(data);
-				console.log("numFollowers: ");
-				console.log(data.numFollowers);
 				let message;
 				if (data.numFollowers == undefined) {
-					console.log("Error?");
 					message = "An error occured...";
 					
 				}else{
