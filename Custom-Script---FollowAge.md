@@ -49,7 +49,6 @@ function run(runRequest) {
 	// Return a Promise object
 	return new Promise((resolve, reject) => {
 		var url = "https://mixer.com/api/v1/channels/"+ channelId +"/follow?where=username:eq:" + username;
-		// console.log(url);
 		let followerAgeMsgTemplate = runRequest.parameters.followerAgeMessageTemplate;
 		let followerAgeNotFollowingMsgTemplate = runRequest.parameters.followerAgeNotFollowingMessageTemplate;
 		
@@ -57,9 +56,7 @@ function run(runRequest) {
 			var response = {};
 			if (!error) {
 				// Got response from Mixer.
-				console.log("We are here...");
 				var data = JSON.parse(data);
-				// console.log(data);
 				let message;
 				if (data[0] == undefined) {
 					message = followerAgeNotFollowingMsgTemplate.replace("${user}", username);
