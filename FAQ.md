@@ -16,3 +16,7 @@ It's likely that you're using a local filepath that is not formatted correctly. 
 
 ## Can I use this when streaming from my Xbox or Phone?
 Firebot is designed to be used with a PC and broadcasting software (Xplit or OBS).  The overlays and audio need to be picked up by broadcasting software and integrated into your stream at the source.  Therefore, this will not work when streaming directly from the Xbox or phone.
+
+## My cooldowns are all weird! It should be 30 seconds but ends up at 10 minutes!
+Firebot uses your computer clock to send timestamps to Mixer to set the cooldown period. If your clock is out of sync you will get issues like this.
+[Read here for how to fix](https://github.com/Firebottle/Firebot/issues/610#issuecomment-386206563)
