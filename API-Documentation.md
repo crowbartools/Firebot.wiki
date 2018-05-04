@@ -192,7 +192,13 @@ None
 ### Body
 ```javascript
 {
-    "effects": []
+    "effects": [
+        {
+            "type": "Chat",
+            "chatter": "Streamer",
+            "message": "Test chat message"
+        }
+    ]
     "username": "",
     "participant": {}
 }
