@@ -89,6 +89,9 @@ exports.run = run;
 
 Add this as a Custom Effect on a Host Event, remember to turn on Custom Scripts in Settings if you haven't done so already.
 
+Keep in mind that this viewer count will most likely not be 100% right if the hoster has viewers that have been hosted from another channel, these viewers will not be sent along on the host unless they join your channel on their own after the host has been done. This is a limitation of how Mixer works in regards of hosts which we can't bypass.
+
+
 Future plans:
 
 * Make filter options so you can choose when to trigger, like only trigger if the count of the hosted viewers are higher than 1.
