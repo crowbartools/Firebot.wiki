@@ -141,7 +141,7 @@ I've added some variables so you can change the way how the messages is shown in
 
 Pr default the chat followage message is:
 
-"${user} have been following this channel since ${datestring} which is ${days} days ago."
+"${user} have been following this channel since ${datestring} which is ${days} days ago, or ${period}."
 
 You can easily change that into:
 
