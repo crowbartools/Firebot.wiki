@@ -16,7 +16,7 @@ exports.getDefaultParameters = function() {
 				type: "string",
 				description: "Follower message template",
 				secondaryDescription: "The follower age message to show in chat. Here are some variables you can use in this message: ${user}, ${datestring}, ${days}, ${day}, ${month}, ${year}, ${period}",
-				default: "${user} have been following this channel since ${datestring} which is ${days} days ago, or {period}."
+				default: "${user} have been following this channel since ${datestring} which is ${days} days ago, or ${period}."
 			},
 			followerAgeNotFollowingMessageTemplate: {
 				type: "string",
