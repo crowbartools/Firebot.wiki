@@ -287,6 +287,5 @@ exports.run = run;
 ## Scripts by the Community
 
 ThePerry:
-I'm currently working on making a custom script for 7 Days to Die: https://gist.github.com/ThePerry-2015/ad60287370400cd810441964b79b0289
-
-It's not adjusted for A16 yet since it relies on Valmod Expansion Pack, and Valmod has had some RL stuff to take care of so he hasn't gotten around to update yet. I'll update it for A16 as soon as Valmod Expansion Pack is released.
+I made a custom script for 7 Days to Die: https://gist.github.com/ThePerry-2015/ad60287370400cd810441964b79b0289
+_This script is written for the previous way that custom scripts worked, it still works, but it requires a lot of manual work and changes to work for YOUR setup. Updating it for the newer custom scripts makes it more tedious to setup and configure._
