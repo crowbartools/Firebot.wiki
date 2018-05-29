@@ -18,7 +18,7 @@ First some definitions:
 
 It's important to understand that Viewers are *not* tied directly to Scenes.
 Instead, Viewers are assigned to Groups. And Groups are assigned to Scenes. 
-The only way for a Viewer to see a new Scene is to either move them to a new Group (Change Group effect) or assign the Group they are currently in to a new Scene (Change Scene effect).
+The only way for a Viewer to see a new Scene is to either move them to a new Group (Change Group effect) or assign the Group they are currently in to a new Scene (Change Scene effect). This is why the Change Scene effect moves everyone to a new scene, because it's assigning that new scene for the group which affects all the viewers within it.
 
 #### Setting Up Change Group in Firebot
 Now that we are armed with the knowledge of how Interactive works, lets put it to use in Firebot.\
