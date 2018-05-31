@@ -49,5 +49,6 @@ It's easiest to show in an example. Let's say you wanted to get the sparks for a
 First, insert the URL in the variable:\
 `$(readApi[https://mixer.com/api/v1/channels/ebiggz])`\
 Then you can drill down to the "sparks" property in the "user" object like so:\
-`$(readApi[https://mixer.com/api/v1/channels/ebiggz]user;sparks)`
-
+`$(readApi[https://mixer.com/api/v1/channels/ebiggz]user;sparks)`\
+Or make a chat effect that shows you the follower number in a Follow Event:\
+`$(user) just followed the channel, current follower count: $(readApi[https://mixer.com/api/v1/channels/ebiggz]numFollowers)`
