@@ -15,7 +15,7 @@ exports.getDefaultParameters = function() {
             someOption: {
                 type: "string",
                 description: "Option Title",
-				secondaryDescription: "Extra Option Info",
+		secondaryDescription: "Extra Option Info",
                 default: ''
             }
         });
