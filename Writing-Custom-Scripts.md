@@ -1,5 +1,6 @@
 # Table Of Contents
 - [Overview](#overview)
+- [Template](#Template-script)
 - [Simple script](#simple-script)
 - [Advanced Uses](#advanced-uses)
   - [Parameters](#parameters)
@@ -18,6 +19,10 @@ Firebot allows you to fire off custom scripts when a button is pressed. This ena
 > ## DISCLAIMER: USE THIS AT YOUR OWN RISK
 > Custom scripts from unknown sources can pose a risk to your system. 
 > Use with discretion. 
+
+## Template Script
+Want to jump right into it? 
+You can find a template script [here](https://github.com/crowbartools/Firebot/wiki/Custom-Script-Template).
 
 ## Simple script
 There are only two requirements for a valid bare-bones custom script:
