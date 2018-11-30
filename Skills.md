@@ -1,0 +1,47 @@
+Skills is a new feature introduced by Mixer for Season 2. They add fun new ways for viewers to spend sparks and interact with the stream. 
+
+Here is the current known list of Skill names (this may not be fully correct as Skills are constantly being added/removed):
+  - Lots of stars
+  - Good Game
+  - SubHype
+  - Pizza
+  - Sunglasses
+  - Hype Bot
+  - Pumpkin Pie
+  - Turkey Dinner
+  - Fallen Leaves
+  - Rock
+  - Mermaid Corgi
+  - Astronaut Corgi
+  - Cool Corgi
+  - Firework
+  - Turkey
+  - Mecha Dolce
+  - Taco
+  - Paper
+  - Hug Bot
+  - Space Whale
+  - Avocado toast
+  - Spark Bot
+  - Scissors
+  - Panda
+  - Dev Bot
+  - Send a GIF
+  - Ghost whale pod
+  - Rock
+  - Dumpling
+  - Bork Bot
+  - Wizard
+  - Pineapple
+  - Firework show
+  - Salt
+  - Cat Bot
+  - Poop
+  - Fan
+  - Thinking troll
+  - Beach Ball
+  - Blueberry
+  - Rad Bot
+  - Space unicorn
+  - Matt Salsa Portrait
+  - Money suit
