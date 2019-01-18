@@ -11,6 +11,8 @@
     * [Response Example](#response-example)
     * [Building Effect Objects](#building-effect-objects)
   - [Script Manifest](#script-manifest)
+  - [Logging to the Dev Tools Console](#logging-to-the-dev-tools-console)
+  - [Variables](#variables)
 - [Other Examples](#other-examples)
   * [Mixer API Example](#mixer-api-example)
 - [Scripts by the Community](#scripts-by-the-community)
@@ -230,6 +232,27 @@ Would show up as:
 
 ![](https://i.imgur.com/rlIWMst.png)
 
+## Variables
+Here is a list over some of the variables that you might want to pull into your script:
+```javascript
+runRequest.user.name; // Name of the user(participant) issuing the command or pushing the button, triggering the event.
+runRequest.button.name; // ID of button the participant used 
+runRequest.firebot.accounts.streamer.channelId; // ID for the current channel. 
+```
+
+## Logging to the Dev Tools Console
+If you need some sort of output in the Dev Tools console you can load the logger into your script like this:
+```javascript
+let logger = runRequest.modules.logger;
+```
+
+And then to output information to your console you can use these:
+```javascript
+logger.debug("Outputs a DEBUG tagged message for the dev tools console!");
+logger.info("Outputs an INFO tagged message for the dev tools console!");
+logger.error("Outputs an ERROR tagged message for the dev tools console!");
+```
+
 ## Other Examples
 ### Mixer API Example
 Here is an example of getting information from the Mixer API about a user who pushed the button, and then broadcasting that to chat. In this case we get a user's level, sparks, and experience. Note that I am using the 'request' module. This is accessible via the modules property of the runRequest.
@@ -289,6 +312,7 @@ function run(runRequest) {
 // Export 'run' function so it is visible to Node
 exports.run = run;
 ```
+
 ## Scripts by the Community
 
 ThePerry:
