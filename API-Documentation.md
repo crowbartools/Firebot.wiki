@@ -183,7 +183,7 @@ None
 ## **/effects** `POST`
 ### Description
 Run a list of effects
-> Note: Currently, it is required that Interactive is connected to run any effects. This will eventually change to take into account effect dependencies.
+> Note: Currently, it is required that Interactive is connected to run any effects. This will eventually change to take into account effect dependencies 
 ### Params
 #### URL
 None
@@ -205,7 +205,7 @@ None
 ```
 * **effects** - List of effect objects that you want Firebot to run.
 * **username** - *Optional* A string identifier that will be used for certain effects (such as Chat)
-* **perticipant** - *Optional* A participant object. If this isn't passed in, certain effects (such as group and scene change) will not work. You can retrieve Participants from Mixer's API.
+* **participant** - *Optional* A participant object. If this isn't passed in, certain effects (such as change group) will not work. You can retrieve Participants from Mixer's API.
 ### Example Response
 ```json
 {
