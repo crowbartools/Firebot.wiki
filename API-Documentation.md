@@ -13,11 +13,9 @@
 
 # Overview
 As of v4.3, Firebot hosts a local API that developers can use to get data from Firebot or tell it to run effects.
-> Note: The API is hosted on port **7473**. All endpoints have the root **http://localhost:7473/api/v1**
-> 
-> All responses are in JSON.
->
-> Don't forget that Firebot must be running for the API to be available.
+* The API is hosted on port **7473**. All endpoints have the root **http://localhost:7473/api/v1**
+* All responses are in JSON.
+* Don't forget that Firebot must be running for the API to be available.
 
 # Endpoints
 
@@ -189,7 +187,7 @@ Run a list of effects
 None
 #### Query
 None
-### Body
+### Body (application/json data type)
 ```javascript
 {
     "effects": [
@@ -199,8 +197,6 @@ None
             "message": "Test chat message"
         }
     ]
-    "username": "",
-    "participant": {}
 }
 ```
 * **effects** - List of effect objects that you want Firebot to run.
