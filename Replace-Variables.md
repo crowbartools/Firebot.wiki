@@ -1,7 +1,7 @@
 List of text replace variables currently available in Firebot.
 
 ### General
-These variables can be use anywhere (Mixplay, commands, events, etc).
+These variables can be used anywhere (Mixplay, commands, events, etc).
 
 | Variable | Description |
 | --- | --- |
