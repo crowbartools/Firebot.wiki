@@ -7,7 +7,7 @@ To debug the main process, simply go to the Debug tab and click on the green pla
 
 <img src="https://user-images.githubusercontent.com/3515161/60704819-5f362380-9eba-11e9-8832-2924f49de3e0.png" width="400">
 
-Firebot should run and debug controls will become available in the top middle of VS Code. That's it! Now you can set breakpoints, inspect variables, and step through code.
+Firebot will start and debug controls will become available. That's it! You can set breakpoints, inspect variables, and step through code.
 
 <img src="https://user-images.githubusercontent.com/3515161/60698545-b3360d80-9ea4-11e9-99ac-73307deed2ac.png" width="700">
 
