@@ -1,4 +1,4 @@
-Firebot is built with Electron which runs two separate Node processes. The first is the "Main process", which is where the app is started and ran from. The second is the "Renderer process" which is what hosts the Chromium instance that displays the web views. From a web dev point of view, we treat the main process as the "back end" and the renderer process as the "front end". Debugging is handled differently for each process, this article details how.
+Firebot is built with Electron which runs two separate Node processes. The first is the "Main" process, which is where the app is started and ran from. The second is the "Renderer" process which is what hosts the Chromium instance that displays the web views. From a web dev point of view, we treat the main process as the "back end" and the renderer process as the "front end". Debugging is handled differently for each process, this article details how.
 
 ### Debugging the Main Process (via VS Code)
 Main process code is largely located in the */lib* directory.
