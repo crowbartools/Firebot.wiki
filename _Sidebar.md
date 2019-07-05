@@ -24,5 +24,6 @@
 - [Custom Scripts](https://github.com/Firebottle/Firebot/wiki/Writing-Custom-Scripts)
 - [API Documentation](https://github.com/Firebottle/Firebot/wiki/API-Documentation)
 - [Dev Environment Setup](https://github.com/Firebottle/Firebot/wiki/Developers)
+- [Debugging Firebot](https://github.com/crowbartools/Firebot/wiki/Debugging-Firebot)
 
 
