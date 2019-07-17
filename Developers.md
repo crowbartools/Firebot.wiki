@@ -17,7 +17,7 @@ For Firebot to execute properly in a development environment, Robotjs will need 
 1. Open PowerShell or cmd.exe with administrator privileges.
 2. Enter the following command `npm install -g windows-build-tools`
 
-### Setting up repo
+### Setting up the repo
 1. Clone the Firebot repo to your computer. 
 2. Using a shell of your preference (powershell, cmd, git bash), `cd` to the newly cloned repo directory (ie `cd C:\some\path\GitHub\Firebot\`) and 
 3. Run `npm run setup`
