@@ -31,15 +31,8 @@ A future possibility
 ### Linux
 A future possibility
 
+## Packaging A Firebot Installer
 
-## Building Firebot
-
-### Prep
-1. Go to Gruntfile.js and set the appDirectory to the "Firebot-win32-x64" folder in the dist folder.  
-2. Set output directory to anything you want.  
-3. Update icon and images paths to match your directory structure.
-
-### Compiling
 1. Update the `version` value in *package.json*.
 2. `npm run package`
-3. Grunt should output installers to your output folder.
+3. Grunt should output installers to the `/dist` folder.
