@@ -19,11 +19,10 @@ For Firebot to execute properly in a development environment, Robotjs will need 
 
 ### Setting up repo
 1. Clone the Firebot repo to your computer. 
-2. Using a shell of your preference (powershell, cmd, git bash), `cd` to the newly cloned repo directory (ie `cd C:\some\path\GitHub\Firebot\`) and run the following command: 
-`npm run setup`
-3. After the setup command completes (may take awhile), run:
- `npm start`
-4. After it is done building, Firebot should automatically start!
+2. Using a shell of your preference (powershell, cmd, git bash), `cd` to the newly cloned repo directory (ie `cd C:\some\path\GitHub\Firebot\`) and 
+3. Run `npm run setup`
+4. After the setup command completes (may take awhile), run `npm start`
+6. Once it is done building, Firebot should automatically start.
 
 ### Mac  
 A future possibility
