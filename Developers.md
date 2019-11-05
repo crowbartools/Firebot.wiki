@@ -5,18 +5,16 @@ We highly recommend you use Visual Studio Code, but you are welcome to use whate
 
 ## Prerequisites
 * Nodejs v8 or later  
-* Npm v5 or later(`npm install -g npm`)  
+* Npm v5 or later
+
+**Required packages**:\
+(run with admin privs)
+* grunt-cli (`npm install -g grunt-cli`)
 * node-gyp(`npm install -g node-gyp`)  
-* grunt-cli (`npm install -g grunt-cli`)  
+* windows-build-tools (`npm install -g windows-build-tools`)  
 
 
 ## Windows
-
-### Installing Windows Build Tools
-For Firebot to execute properly in a development environment, Robotjs will need to be (re)built for your computer. To do this, you'll need windows-build-tools.
-1. Open PowerShell or cmd.exe with administrator privileges.
-2. Enter the following command `npm install -g windows-build-tools`
-
 ### Setting up the repo
 1. Clone the Firebot repo to your computer. 
 2. Using a shell of your preference (powershell, cmd, git bash), `cd` to the newly cloned repo directory (ie `cd C:\some\path\GitHub\Firebot\`)
