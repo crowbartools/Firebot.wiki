@@ -13,7 +13,14 @@ We highly recommend you use Visual Studio Code, but you are welcome to use whate
 * node-gyp(`npm install -g node-gyp`)  
 * windows-build-tools (`npm install -g windows-build-tools`)  
 
-
+> EBIGGZ V5 1/17/2020 Install Notes
+> * Install latest stable Node (v.12.14.1) 
+> * Install latest NPM (v6.13.4) (comes with Node typically)
+> * Run in powershell:\
+> `npm install --global node-gyp@latest`  
+> `npm prefix -g | % {npm config set node_gyp "$_\node_modules\node-gyp\bin\node-gyp.js"}`
+> * Pull latest from v5 branch
+> * Run `npm run setup` in root folder of Firebot repo 
 ## Windows
 ### Setting up the repo
 1. Clone the Firebot repo to your computer. 
