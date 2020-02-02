@@ -1,3 +1,5 @@
+## v5 was released, so there are some things in this wiki that will be out of date. We'll work to get everything in a good spot asap.
+
 ## Intro
 Firebot is an app for Mixer.com streamers to allow for easy interactive setup on every channel. This app is a general purpose app meant to help add a large variety of interactivity to all Mixer channels with the hopes that more variety means more unique experiences.
 
