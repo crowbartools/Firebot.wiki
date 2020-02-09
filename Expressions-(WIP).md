@@ -44,7 +44,6 @@ See [Escape Tokens](#escape-tokens) if you need a literal double-quote in your o
 | `"\"text"`       | `"text`  | Literal `"` followed by `text` |
 | `"c:\$f"`        | `c:\$f`  | Neither the `\` nor `$` needed to be escaped |
 | `"text\\"`       | `text\`  | `text` followed by a literal `\` |
-| `$var[" text "]` |          | The first argument passed to `$var` will have one leading and one trailing space |
 
 
 # Variables
