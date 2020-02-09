@@ -37,20 +37,20 @@ If quoted text is started but a closing `"` is not found, an error will occur.
 See [Escape Tokens](#escape-tokens) if you need a literal double-quote in your output.
 
 ### Examples
-| Expression       | Result        | Notes |
-| -----------------|---------------|-------|
-| `"text"`         | `text`        ||
-| `"$text"`        | `$text`       | Literal `$` followed by `text` |
-| `"\"text"`       | `"text`       | Literal `"` followed by `text` |
-| `"c:\$f"`        | `c:\$f`       | Neither the `\` nor `$` needed to be escaped |
-| `"text\\"`       | `text\`       | `text` followed by a literal `\` |
-| `$var[" text "]` |               | The first argument passed to `$var` will have one leading and one trailing space |
+| Expression       | Result   | Notes |
+| -----------------|----------|-------|
+| `"text"`         | `text`   ||
+| `"$text"`        | `$text`  | Literal `$` followed by `text` |
+| `"\"text"`       | `"text`  | Literal `"` followed by `text` |
+| `"c:\$f"`        | `c:\$f`  | Neither the `\` nor `$` needed to be escaped |
+| `"text\\"`       | `text\`  | `text` followed by a literal `\` |
+| `$var[" text "]` |          | The first argument passed to `$var` will have one leading and one trailing space |
 
 
 # Variables
 Variables are tokens within the expression that return a result which replaces the variable token.  
 
-Variables begin with a `$` followed by alphanumeric characters. If the variable accepts arguments(parameters), the token is followed by an `[`, 0 or more comma-separated arguments, then a `]`. Each argument can consist of [Escape Tokens](#escape-tokens), [Text](#text), [Quoted Text](#quoted-text], variables or a combination there of.
+Variables begin with a `$` followed by alphanumeric characters. If the variable accepts arguments(parameters), the token is followed by an `[`, 0 or more comma-separated arguments, then a `]`. Each argument can consist of [Escape Tokens](#escape-tokens), [Text](#text), [Quoted Text](#quoted-text), variables or a combination there of.
 
 Within a variable's arguments block, white space directly after the `[` is ignored, white space directly before and after a comma separator is ignore and white space before the `]` is ignored.
 
