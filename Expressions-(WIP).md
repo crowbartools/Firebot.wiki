@@ -6,7 +6,9 @@ Within expressions any text including white space that is not [quoted text](#quo
 
 
 # Quoted Text
-Quoted text is replaced with the content within the quotes. Quoted text begins and ends with a `"`. Within quoted text escape sequences are processed but all other text is treat as is. This means that functions will not be processed within quoted text.
+Quoted text is replaced with the content within the quotes.  
+
+Quoted text begins and ends with a `"`. Within quoted text escape sequences are processed but all other text is treat as is. This means that functions will not be processed within quoted text.
 
 If quoted text is started but a closing `"` is not found, an error will occur.
 
@@ -14,7 +16,9 @@ See Escape Tokens if you need a literal double-quote in your output.
 
 
 # Functions
-Functions are tokens that return a result that replaces the token. Functions begin with a `$` followed by alphanumeric characters. If the function accepts arguments(parameters), the token is followed by an `[`, 0 or more comma-separated arguments, then a `]`. Each argument can consist of text tokens, quoted tokens, escape tokens, functions or a combination there of.
+Functions are tokens within the expression that return a result which replaces the function token.  
+
+Functions begin with a `$` followed by alphanumeric characters. If the function accepts arguments(parameters), the token is followed by an `[`, 0 or more comma-separated arguments, then a `]`. Each argument can consist of text tokens, quoted tokens, escape tokens, functions or a combination there of.
 
 Within a function's arguments block, white space directly after the `[` is ignored, white space directly before and after a comma separator is ignore and white space before the `]` is ignored: `$var[ a , b ]` is treated as `$var[a,b]`. If you wish to preserve said white space use quoted text: `$var[" a "," b "]`
 
