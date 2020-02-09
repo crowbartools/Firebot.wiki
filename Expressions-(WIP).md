@@ -1,9 +1,31 @@
-Expressions are plain-text entered into Firebot that may or may not have special text-sequences that get replaced. Expressions are comprised of text, quoted text, escape tokens and functions that are explained in detail below
+Expressions are plain-text entered into Firebot that may or may not have special text-sequences that get replaced. Expressions are comprised of [escape tokens](#escape-tokens) [text](#text), [quoted text](#quoted-text), and [functions](#functions) that are explained in detail below
+
+TODO: \[Current List of Supported Functions\]()
+
+
+# Escape Tokens
+Escape tokens are sequences of characters that get replaced with an underlying value.
+
+| Sequence | Result | Notes |
+|----------|--------|-------|
+| `\\`     | `\` | only needed to be escaped if followed by `$`, `"`, `[`, `]` |
+| `\$`     | `$` | Use to escape what would otherwise be treated as a function start in text |
+| `\"`     | `"` | Use to specify a literal double-quote in text and quoted text |
+| `\[`     | `[` | Use just after a function to include a literal opening bracket |
+| `\]`     | `]` | Use within a function's argument to insert a literal closing bracket |
 
 
 # Text
-Within expressions any text including white space that is not [quoted text](#quoted-text), an [escape token](#escape-tokens), or part of a [function](#functions) is treated as literal text("as is").
+Within expressions any text that is not an [escape token](#escape-tokens), [quoted text](#quoted-text), or part of a [function](#functions) is treated as literal text("as is").
 
+### Examples
+| Expression | Result   | Notes |
+|------------|----------|------ |
+| `text`     | `text`   ||
+| `\"text`   | `"text`  | literal `"` followed by `text` |
+| `\$text`   | `$text`  | literal `$` followed by `text` |
+| `\text`    | `\text`  | literal `\` followed by `text` |
+| `\\text`   | `\\text` | literal `\` followed by `text`. This is a poor example as the backslash may but does not need to be escaped in this case |
 
 # Quoted Text
 Quoted text is replaced with the content within the quotes.  
@@ -12,7 +34,17 @@ Quoted text begins and ends with a `"`. Within quoted text escape sequences are 
 
 If quoted text is started but a closing `"` is not found, an error will occur.
 
-See Escape Tokens if you need a literal double-quote in your output.
+See [Escape Tokens](#escape-tokens) if you need a literal double-quote in your output.
+
+### Examples
+| Expression       | Result        | Notes |
+| -----------------|---------------|-------|
+| `"text"`         | `text`        ||
+| `"$text"`        | `$text`       | Literal `$` followed by `text` |
+| `"\"text"`       | `"text`       | Literal `"` followed by `text` |
+| `"c:\$f"`        | `c:\$f`       | Neither the `\` nor `$` needed to be escaped |
+| `"text\\"`       | `text\`       | `text` followed by a literal `\` |
+| `$var[" text "]` |               | The first argument passed to `$var` will have one leading and one trailing space |
 
 
 # Functions
@@ -24,47 +56,9 @@ Within a function's arguments block, white space directly after the `[` is ignor
 
 The current list of supported functions can be found [here]()
 
-
-# Escape Tokens
-Escape tokens are sequences of characters that get replaced with an underlying value. Unlike functions, they alter how the expression is processed.
-
-| Sequence | Result | Notes |
-|----------|--------|-------|
-| `\\`     | `\` | only needed to be escaped if followed by `$`, `"`, `[`, `]` |
-| `\$`     | `$` | Use to escape what would otherwise be treated as a function start in text |
-| `\"`     | `"` | Use to specify a literal double-quote in text and quoted text |
-| `\[`     | `[` | Use just after a function to include a literal opening bracket |
-| `\]`     | `]` | Use within a function's argument to insert a literal closing bracket |
+### Examples
+To Do
 
 
-# Examples
-
-## Text
-The most basic expression is text. Very little needs to be done to turn text into a valid expression. Simply escape occurrences of `"`, `$`, and `\` within the text.
-
-| Expression | Result   | Notes |
-|------------|----------|------ |
-| `text`     | `text`   ||
-| `\"text`   | `"text`  | literal `"` followed by `text` |
-| `\$text`   | `$text`  | literal `$` followed by `text` |
-| `\text`    | `\text`  | literal `\` followed by `text` |
-| `\\text`   | `\\text` | literal `\` followed by `text`. This is a poor example as the backslash may but does not need to be escaped in this case |
-
-
-## Quoted Text
-If you wish to reduce the characters required to be escaped or need to perseve whitespace in a function's argument, you can use quoted text:
-
-| Expression       | Result        | Notes |
-| -----------------|---------------|-------|
-| `"text"`         | `text`        ||
-| `"c:\$f"`        | `c:\$f`       | neither the `\` nor `$` needed to be escaped |
-| `"$text"`        | `$text`       | Literal `$` followed by `text` |
-| `"\"text"`       | `"text`       | Literal `"` followed by `text` |
-| `"text\\"`       | `text\`       | `text` followed by a literal `\` |
-| `$var[" text "]` |               | The first argument passed to `$var` will have one leading and one trailing space |
-
-## Functions
-Todo
-
-## Concatenation
-Todo 
+# Concatenation
+To Do
