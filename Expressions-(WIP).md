@@ -1,13 +1,15 @@
-Expressions are plain-text entered into Firebot that may or may not have special text-sequences that get replaced. Expressions are comprised of text tokens, quoted tokens, escape tokens and functions that are explained in detail below
+Expressions are plain-text entered into Firebot that may or may not have special text-sequences that get replaced. Expressions are comprised of text, quoted text, escape tokens and functions that are explained in detail below
 
-## Text Tokens
-Within expressions any text including white space that is not a quoted token, escape token, or part of a function is treated as literal text("as is").
+## Text
+Within expressions any text including white space that is not quoted text, an escape token, or part of a function is treated as literal text("as is").
 
 
-## Quoted tokens
-Quoted tokens are replaced with their inner text. Quoted tokens begin and end with a `"`. Within a quoted token escape sequences are processed but all other text is treat as is. This means that functions will not be processed.
+## Quoted Text
+Quoted text is replaced with its inner text. Quoted text begins and ends with a `"`. Within quoted text escape sequences are processed but all other text is treat as is. This means that functions will not be processed within quoted text.
 
-If a quoted token is started but a closing `"` is not found, an error will occur. See Escape Tokens if you need a literal double-quote in your output.
+If quoted text is started but a closing `"` is not found, an error will occur.
+
+See Escape Tokens if you need a literal double-quote in your output.
 
 
 ## Functions
@@ -24,10 +26,10 @@ Escape tokens are sequences of characters that get replaced with an underlying v
 | Sequence | Result | Notes |
 |----------|--------|-------|
 | `\\`     | `\` | |
-| `\$`     | `$` | Use to escape what would otherwise be treated as a function token start within a text token |
-| `\"`     | `"` | Use to specify a literal double-quote within text and quoted tokens |
-| `\[`     | `[` | Use just after a function token to use a literal opening bracket |
-| `\]`     | `]` | Use within a function token's parameter to insert a literal closing bracket |
+| `\$`     | `$` | Use to escape what would otherwise be treated as a function start in text |
+| `\"`     | `"` | Use to specify a literal double-quote in text and quoted text |
+| `\[`     | `[` | Use just after a function to include a literal opening bracket |
+| `\]`     | `]` | Use within a function's argument to insert a literal closing bracket |
 
 
 ## Examples
