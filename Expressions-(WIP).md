@@ -57,14 +57,14 @@ Within a variable's arguments block, white space directly after the `[` is ignor
 The current list of supported variables can be found [here]()
 
 ### Examples
-| Expression | Argument1 | Argument2 | Result | Notes |
-|-|-|-|-|-|
-| `$bot` ||| `Firebot` | The variable does not take arguments |
-| `$lowercase[TEXT]` | `TEXT`|| `text` | The variable takes one argument |
-| `$lowercase[ TEXT ]` | `TEXT` || `text` | The whitespace after `[` and before `]` is removed |
-| `$lowercase[" TEXT "]` | ` TEXT ` || ` text ` | The whitespace is perseved |
-| `$lowercase[$bot]` | `Firebot` || `firebot` | Variables can be nested |
-| todo... |||||
+| Expression             | Arguments | Result    | Notes |
+|------------------------|-----------|-----------|-|
+| `$bot`                 |           | `Firebot` | The variable does not take arguments |
+| `$lowercase[TEXT]`     | `TEXT`    | `text`    | The variable takes one argument |
+| `$lowercase[ TEXT ]`   | `TEXT`    | `text`    | The whitespace after `[` and before `]` is removed |
+| `$lowercase[" TEXT "]` | ` TEXT `  | ` text `  | The whitespace is perseved |
+| `$lowercase[$bot]`     | `Firebot` | `firebot` | Variables can be nested |
+| todo...                |           |           ||
 
 # Concatenation
 To Do
