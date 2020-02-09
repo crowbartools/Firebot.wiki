@@ -1,4 +1,4 @@
-Expressions are plain-text entered into Firebot that may or may not have special text-sequences that get replaced. Expressions are compromised of text tokens, quoted tokens, escape tokens and functions that are explained in detail below
+Expressions are plain-text entered into Firebot that may or may not have special text-sequences that get replaced. Expressions are comprised of text tokens, quoted tokens, escape tokens and functions that are explained in detail below
 
 ## Text Tokens
 Within expressions any text including white space that is not a quoted token, escape token, or part of a function is treated as literal text("as is").
