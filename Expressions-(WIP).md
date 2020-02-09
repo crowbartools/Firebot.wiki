@@ -2,7 +2,7 @@ Expressions are plain-text entered into Firebot that may or may not have special
 
 
 # Text
-Within expressions any text including white space that is not [quoted text](#quoted-text), an [escape token](#escape-token), or part of a [function](#functions) is treated as literal text("as is").
+Within expressions any text including white space that is not [quoted text](#quoted-text), an [escape token](#escape-tokens), or part of a [function](#functions) is treated as literal text("as is").
 
 
 # Quoted Text
@@ -16,7 +16,7 @@ See Escape Tokens if you need a literal double-quote in your output.
 # Functions
 Functions are tokens that return a result that replaces the token. Functions begin with a `$` followed by alphanumeric characters. If the function accepts arguments(parameters), the token is followed by an `[`, 0 or more comma-separated arguments, then a `]`. Each argument can consist of text tokens, quoted tokens, escape tokens, functions or a combination there of.
 
-Within a function's arguments block, white space directly after the `[` is ignored, white space directly before and after a comma separator is ignore and white space before the `]` is ignored: `$var[ a , b ]` is treated as `$var[a,b]`. If you wish to preserve said whitespace, use quoted text: `$var[" a "," b "]`
+Within a function's arguments block, white space directly after the `[` is ignored, white space directly before and after a comma separator is ignore and white space before the `]` is ignored: `$var[ a , b ]` is treated as `$var[a,b]`. If you wish to preserve said white space use quoted text: `$var[" a "," b "]`
 
 The current list of supported functions can be found [here]()
 
