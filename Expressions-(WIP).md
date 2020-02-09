@@ -6,7 +6,7 @@ Within expressions any text including white space that is not [quoted text](#quo
 
 
 # Quoted Text
-Quoted text is replaced with its inner text. Quoted text begins and ends with a `"`. Within quoted text escape sequences are processed but all other text is treat as is. This means that functions will not be processed within quoted text.
+Quoted text is replaced with the content within the quotes. Quoted text begins and ends with a `"`. Within quoted text escape sequences are processed but all other text is treat as is. This means that functions will not be processed within quoted text.
 
 If quoted text is started but a closing `"` is not found, an error will occur.
 
