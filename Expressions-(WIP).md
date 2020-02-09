@@ -57,8 +57,14 @@ Within a function's arguments block, white space directly after the `[` is ignor
 The current list of supported functions can be found [here]()
 
 ### Examples
-To Do
-
+| Expression | Argument1 | Argument2 | Result | Notes |
+|-|-|-|-|-|
+| `$bot` ||| `Firebot` | This function does not take arguments |
+| `$lowercase[TEXT]` | `TEXT`|| `text` | This function takes one argument |
+| `$lowercase[ TEXT ]` | `TEXT` || `text` | The whitespace after `[` and before `]` is removed |
+| `$lowercase[" TEXT "]` | ` TEXT ` || ` text ` | The whitespace is perseved |
+| `$lowercase[$bot]` | `Firebot` || `firebot` | Functions can be nested |
+| todo... |||||
 
 # Concatenation
 To Do
