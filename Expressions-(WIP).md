@@ -2,7 +2,7 @@ Expressions are plain-text entered into Firebot that may or may not have special
 
 
 # Text
-Within expressions any text including white space that is not quoted text, an escape token, or part of a function is treated as literal text("as is").
+Within expressions any text including white space that is not [quoted text](#quoted-text), an [escape token](#escape-token), or part of a [function](#functions) is treated as literal text("as is").
 
 
 # Quoted Text
