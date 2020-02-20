@@ -29,11 +29,30 @@ We highly recommend you use Visual Studio Code, but you are welcome to use whate
 4. After the setup command completes (may take awhile), run `npm start`
 6. Once it is done building, Firebot should automatically start.
 
+
+### Linux
+Preparing development environment on Debian 10.x or newer & Ubuntu 18.04 or newer.
+
+`apt install nodejs npm libx11-dev libxtst-dev libpng-dev`
+
+The last three packages are needed to compile robot.js / node-gyp.
+
+#### Installing necessary global NodeJS packages
+`npm install -g grunt-cli`
+`npm install -g node-gyp`
+
+#### Getting the repository
+`git clone https://github.com/crowbartools/Firebot.git`
+#### Making sure everything Firebot needs to run gets installed
+`npm run setup`
+
+#### Starting Firebot
+`npm start`
+
+
 ### Mac  
 A future possibility
 
-### Linux
-A future possibility
 
 ## Packaging A Firebot Installer
 
