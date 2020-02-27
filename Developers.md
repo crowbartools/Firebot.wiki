@@ -21,6 +21,7 @@ We highly recommend you use Visual Studio Code, but you are welcome to use whate
 > `npm prefix -g | % {npm config set node_gyp "$_\node_modules\node-gyp\bin\node-gyp.js"}`
 > * Pull latest from v5 branch
 > * Run `npm run setup` in root folder of Firebot repo 
+
 ## Windows
 ### Setting up the repo
 1. Clone the Firebot repo to your computer. 
@@ -29,8 +30,7 @@ We highly recommend you use Visual Studio Code, but you are welcome to use whate
 4. After the setup command completes (may take awhile), run `npm start`
 6. Once it is done building, Firebot should automatically start.
 
-
-### Linux
+## Linux
 Preparing development environment on Debian 10.x or newer & Ubuntu 18.04 or newer.
 
 `apt install nodejs npm libx11-dev libxtst-dev libpng-dev`
@@ -49,9 +49,27 @@ The last three packages are needed to compile robot.js / node-gyp.
 #### Starting Firebot
 `npm start`
 
+## Mac  
 
-### Mac  
-A future possibility
+#### Prepare your macOS for Firebot Development
+`brew install node`
+
+#### Install global packages needed for working with and packaging Firebot
+`npm install --global --production grunt-cli node-gyp`
+
+#### Clone the Firebot repository
+`git clone https://github.com/crowbartools/Firebot.git`
+
+#### Install and compile all needed Node packages and resources needed to get Firebot running
+`npm run setup`
+
+##### Compile SCSS manually due to missing platform detection for macOS(Darwin) in current Grunt setup
+`grun scss --platform=linux`
+
+#### Star Firebot 
+(without scss compiling due to same reason as previous step)
+
+`npm run start:noscss`
 
 
 ## Packaging A Firebot Installer
