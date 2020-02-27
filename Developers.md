@@ -37,40 +37,39 @@ Preparing development environment on Debian 10.x or newer & Ubuntu 18.04 or newe
 
 The last three packages are needed to compile robot.js / node-gyp.
 
-#### Installing necessary global NodeJS packages
+### Installing necessary global NodeJS packages
 `npm install -g grunt-cli`
 `npm install -g node-gyp`
 
-#### Getting the repository
+### Getting the repository
 `git clone https://github.com/crowbartools/Firebot.git`
-#### Making sure everything Firebot needs to run gets installed
+### Making sure everything Firebot needs to run gets installed
 `npm run setup`
 
-#### Starting Firebot
+### Starting Firebot
 `npm start`
 
 ## Mac  
 
-#### Prepare your macOS for Firebot Development
+### Prepare your macOS for Firebot Development
 `brew install node`
 
-#### Install global packages needed for working with and packaging Firebot
+### Install global packages needed for working with and packaging Firebot
 `npm install --global --production grunt-cli node-gyp`
 
-#### Clone the Firebot repository
+### Clone the Firebot repository
 `git clone https://github.com/crowbartools/Firebot.git`
 
-#### Install and compile all needed Node packages and resources needed to get Firebot running
+### Install and compile all needed Node packages and resources needed to get Firebot running
 `npm run setup`
 
-##### Compile SCSS manually due to missing platform detection for macOS(Darwin) in current Grunt setup
+#### Compile SCSS manually due to missing platform detection for macOS(Darwin) in current Grunt setup
 `grun scss --platform=linux`
 
-#### Star Firebot 
+### Start Firebot 
 (without scss compiling due to same reason as previous step)
 
 `npm run start:noscss`
-
 
 ## Packaging A Firebot Installer
 
