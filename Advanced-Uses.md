@@ -14,7 +14,7 @@ By default, all effects that use the overlay (videos, images, etc) show up in th
 The biggest use for this is if you have some videos that require a chroma key (greenscreen) filter in your broadcasting software, but you don't want to also apply that filter to everything else that shows up in the overlay. In this case, it would be useful to have a second instance of the overlay that only the chroma key videos would be sent to. This way you could apply the chroma key filter to just that overlay and leave the other one untouched.
 
 ### Enabling Overlay Instances
-To enable overlay instances, in Firebot go to **Settings** > **Advanced** > and set **Overlay Instances** to **On**.
+To enable overlay instances, in Firebot go to **Settings** > **Overlay** > and set **Overlay Instances** to **On**.
 
 ### Creating An Instance
 Once overlay instances are enabled, an **Edit Instances** button will appear next to the setting dropdown. Clicking on that button will open the Edit Instances screen.
@@ -29,7 +29,7 @@ Now that you've created an instance, you will see your new instance listed along
 
 ### Updating Effects
 
-Now that you have created and set up your instance, you can now direct specific effects to that instance. The three effects that support instances are: **Show Video**, **Show Image**, and **Show HTML**.
+Now that you have created and set up your instance, you can now direct specific effects to that instance. The three effects that support instances are: **Play Video**, **Show Image**, and **Show HTML**.
 
 Simply click **Edit** on any button that has an effect that you want to update, expand the effect, and look for the new **Overlay Instance** dropdown (typically towards the bottom). Select the instance that you want to use and click **Save**.
 
@@ -43,12 +43,12 @@ If you delete an instance, all effects that were using that instance will automa
 
 ## Advanced Replace Variables
 ### readApi
-The `$(readApi[url])` replace variable allows you to call out to an api and put the response in a Chat Effect, Write-to-File effect, etc. If the response is plain text, the variable will get replaced with the returned text. If the response is JSON, you can tell Firebot how to navigate through the JSON to get to the property you want (requires a basic understanding of JSON objects).
+The `$readApi[url]` replace variable allows you to call out to an api and put the response in a Chat Effect, Write-to-File effect, etc. If the response is plain text, the variable will get replaced with the returned text. If the response is JSON, you can tell Firebot how to navigate through the JSON to get to the property you want (requires a basic understanding of JSON objects).
 
 It's easiest to show in an example. Let's say you wanted to get the sparks for a user using Mixer's API.\
 First, insert the URL in the variable:\
-`$(readApi[https://mixer.com/api/v1/channels/ebiggz])`\
+`$readApi[https://mixer.com/api/v1/channels/ebiggz]`\
 Then you can drill down to the "sparks" property in the "user" object like so:\
-`$(readApi[https://mixer.com/api/v1/channels/ebiggz]user;sparks)`\
-Or make a chat effect that shows you the follower number in a Follow Event:\
-`$(user) just followed the channel, current follower count: $(readApi[https://mixer.com/api/v1/channels/ebiggz]numFollowers)`
+`$readApi[https://mixer.com/api/v1/channels/ebiggz, user.sparks]`\
+Or make a chat effect that shows your follower number in a Follow Event:\
+`$user just followed the channel, current follower count: $readApi[https://mixer.com/api/v1/channels/$streamer, numFollowers]`
