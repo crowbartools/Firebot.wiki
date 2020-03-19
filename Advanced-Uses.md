@@ -118,12 +118,10 @@ _Replace existing array with another array:_
 | ------------- |---------------|
 | anotherArray  | n/a |
 
-_Get element in array:_
-
+_Get element in array:_\
 `$customVariable[example, indexNumber]`
 
-_Get arrays length:_
-
+_Get arrays length:_\
 `$arrayLength[$customVariable[example]]`
 
 
