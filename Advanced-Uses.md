@@ -52,3 +52,9 @@ Then you can drill down to the "sparks" property in the "user" object like so:\
 `$readApi[https://mixer.com/api/v1/channels/ebiggz, user.sparks]`\
 Or make a chat effect that shows your follower number in a Follow Event:\
 `$user just followed the channel, current follower count: $readApi[https://mixer.com/api/v1/channels/$streamer, numFollowers]`
+
+## Custom Variable effect
+The custom variable effect allows you to store data and reference it multiple times or reference it outside of the context of the originating effect list.
+### JSON handling
+If the data provided for the custom variable is a valid JSON string, it will parse be parsed into an object/array before being stored (instead of just being stored as a string of text like before). 
+
