@@ -8,6 +8,10 @@
   * [Things To Note](#things-to-note)
 - [Advanced Replace Variables](#advanced-replace-variables)
    * [readApi](#readapi)
+- [Custom Variable effect](#custom-variable-effect)
+   * [JSON Handling](#json-handling)
+       - [Objects](#objects)
+       - [Arrays](#arrays)
 ## Overlay Instances
 By default, all effects that use the overlay (videos, images, etc) show up in the same overlay. However there are some cases where you might want to have certain effects go to separate overlays. 
 
@@ -94,6 +98,11 @@ _Initialize empty array:_
 | ------------- |---------------|
 | []            |n/a            | 
 
+_Initialize array from string of text:_
+| Data          | Property Path |
+| ------------- |---------------|
+| `$splitText["test,foo,bar", ","]`|n/a| 
+
 _Push new item to an existing array:_
 | Data          | Property Path |
 | ------------- |---------------|
@@ -102,14 +111,18 @@ _Push new item to an existing array:_
 _Remove item from existing array:_
 | Data          | Property Path |
 | ------------- |---------------|
-| null          |indexNumber    | 
+| null          |indexNumber (ie 0, 1, 2, etc)| 
 
 _Replace existing array with another array:_
 | Data          | Property Path |
 | ------------- |---------------|
 | anotherArray  | n/a |
 
-Note: You can get an arrays length with the $var `$arrayLength`. IE: `$arrayLength[$customVariable[example]]` 
+_Get arrays length:_
+`$arrayLength[$customVariable[example]]`
+
+_Get element in array:_
+$customVariable[example, indexNumber]
 
 
 
