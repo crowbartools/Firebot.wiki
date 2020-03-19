@@ -57,4 +57,60 @@ Or make a chat effect that shows your follower number in a Follow Event:\
 The custom variable effect allows you to store data and reference it multiple times or reference it outside of the context of the originating effect list.
 ### JSON handling
 If the data provided for the custom variable is a valid JSON string, it will parse be parsed into an object/array before being stored (instead of just being stored as a string of text like before). 
+#### Objects
+Say you have a custom variable named `ebiggzinfo` with the data set to:
+```
+$readApi[https://mixer.com/api/v1/channels/ebiggz]
+```
+That would store the JSON response object from the Mixer API call. You could then access various properties in that object like so:
+```
+$customVariable[ebiggzinfo, numFollowers] // gets the number of followers
+$customVariable[ebiggzinfo, user.sparks] // gets spark count
+```
+Note that you can use dot notation to traverse an object. You can also use numbers to represent indexes in an array. We refer to this as the Property Path.
+
+In the Custom Variable effect, you can use the Property Path field to update a specific property within an object.
+Say you have a custom variable called `example` with data previously set to:
+```json
+{ 
+   "name": "ebiggz",
+   "active": true
+}
+```
+You could update the `active` property by setting the Property Path field to "active" and the Data field to "false".
+Doing so would make the custom variable look like this:
+```json
+{ 
+   "name": "ebiggz",
+   "active": false
+}
+```
+
+#### Arrays
+There is some special logic arrays that enables you manipulate them in various ways. Here are some examples details various array manipulation you can do:
+
+_Initialize empty array:_
+| Data          | Property Path |
+| ------------- |---------------|
+| []            |n/a            | 
+
+_Push new item to an existing array:_
+| Data          | Property Path |
+| ------------- |---------------|
+| anything (except for "null" or another array)|n/a| 
+
+_Remove item from existing array:_
+| Data          | Property Path |
+| ------------- |---------------|
+| null          |indexNumber    | 
+
+_Replace existing array with another array:_
+| Data          | Property Path |
+| ------------- |---------------|
+| anotherArray  | n/a |
+
+Note: You can get an arrays length with the $var `$arrayLength`. IE: `$arrayLength[$customVariable[example]]` 
+
+
+
 
