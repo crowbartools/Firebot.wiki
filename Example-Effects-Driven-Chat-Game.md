@@ -1,8 +1,8 @@
 ### Overview
 Using Firebot's effect system, you can build all sorts of complex chat and mixplay games. Here's an example setup of a "spin" gambling game.
 
-## Setup
-1.  Create !spin custom command
+## Example !spin game setup
+1.  Create custom command with trigger: **!spin**
 1.  Effects:
 - **Conditional Effects** _(Verify user issued command correctly and that they have enough currency)_
   - If:
