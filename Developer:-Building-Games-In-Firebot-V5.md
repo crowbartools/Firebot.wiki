@@ -71,7 +71,10 @@ The three game methods (`onLoad`, `onUnload`, and `onSettingsUpdate`) all have a
     settings: {}; // settings object containing all saved setting values
 }
 ```
-You can access setting in the `settings` object by doing: `settings.categoryId.settingsId`
+You can access a setting in the `settings` object like so: 
+```js
+settings.categoryId.settingsId
+```
 For example, to access the `minWager` setting from the example earlier, you would do:
 ```js
 const minWager = gameSettings.settings.currency.minWager;
