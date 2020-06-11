@@ -63,7 +63,7 @@ settingCategories: {
 * `"filepath"` - a file picker, you can include options to limit the type of file that can be picked
 * `"currency-select"` - a specialized dropdown that displays saved currencies
 * `"chatter-select"` - a specialized dropdown that displays available accounts, defaults to bot if its available
-* `"edittable-list"` - a user editable array of strings (this could be upgraded to support only numbers too)
+* `"editable-list"` - a user editable array of strings (this could be upgraded to support only numbers too)
 * `"role-percentages"` - a specialized type that lets the user define percentage value (via a slider) per user role type (ie subs or mods), with a fallback "everyone" value for anyone that doesnt have the other roles
 * `"role-numbers"` - similar to "role-percentages" but instead of a percentage sliders, it's number input fields
 > **Note:** Each type can have various different properties. To know what properties a type has, look at current examples (in slots & heists) to see what those may be or ask ebiggz!
