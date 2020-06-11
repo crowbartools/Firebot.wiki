@@ -80,7 +80,7 @@ The three game methods (`onLoad`, `onUnload`, and `onSettingsUpdate`) all have a
 ```
 You can access a setting in the `settings` object like so: 
 ```js
-settings.categoryId.settingsId
+settings.categoryId.settingId
 ```
 For example, to access the `minWager` setting from the example earlier, you would do:
 ```js
