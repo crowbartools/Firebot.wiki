@@ -56,10 +56,17 @@ settingCategories: {
 ```
 #### Setting Types
 ##### Current Types
-```
-"string", "number", "boolean", "enum", "filepath", "currency-select", "chatter-select", "edittable-list", "role-percentages", "role-numbers"
-```
-- Each type can have various different properties, for now look at current examples (slots & heists) to see what those may be, or ask ebiggz!
+* `"string"` - input field that allows any text 
+* `"number"` - input field that allows only numbers
+* `"boolean"` - checkbox
+* `"enum"` - a dropdown with preset options
+* `"filepath"` - a file picker, you can include options to limit the type of file that can be picked
+* `"currency-select"` - a specialized dropdown that displays saved currencies
+* `"chatter-select"` - a specialized dropdown that displays available accounts, defaults to bot if its available
+* `"edittable-list"` - a user editable array of strings (this could be upgraded to support only numbers too)
+* `"role-percentages"` - a specialized type that lets the user define percentage value (via a slider) per user role type (ie subs or mods), with a fallback "everyone" value for anyone that doesnt have the other roles
+* `"role-numbers"` - similar to "role-percentages" but instead of a percentage sliders, it's number input fields
+> **Note:** Each type can have various different properties. To know what properties a type has, look at current examples (in slots & heists) to see what those may be or ask ebiggz!
 ##### Creating New Types
 If none of the current setting types work for what you need and you want to define a new bespoke type, take a look at `commandOption.js` in the front end to see how to define a new one. Please feel free to ask ebiggz too!
 
