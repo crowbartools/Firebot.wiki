@@ -4,6 +4,9 @@ In Firebot v5.13.0, a new game system was introduced, allowing us to easily defi
 ## The Game definition model
 Here's how to define a game in code:
 ```js
+/**
+ * @type {import('../../game-manager').FirebotGame}
+ */
 module.exports = {
     id: "", // unique id for the game
     name: "", // human readable name for the game
@@ -17,6 +20,13 @@ module.exports = {
 };
 ```
 To register your game with Firebot, simply add it to the `loadGames()` method in `builtin-game-loader.js`
+
+To have IntelliSense for the game definition object within VS Code, simply add the following above your game def object (same as example above). Just make sure the path to `game-manager` is correct.
+```js
+/**
+ * @type {import('../../game-manager').FirebotGame}
+ */
+```
 
 ## `settingCategories`
 ### The Why
