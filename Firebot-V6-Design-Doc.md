@@ -18,7 +18,7 @@
 
 ### Architecture:
 - Circular imports should be avoided
-- Communications between front-end and back-end must be abstracted to conform to a standard model
+- Communications between front-end and back-end must leverage the communication abstract
 - Local data access must be abstracted to conform to a standard model
 - Front end must request all local data from back end
 - Streaming platform(s) must be abstracted to conform to a standard model
