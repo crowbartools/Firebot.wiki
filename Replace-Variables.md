@@ -1,3 +1,7 @@
+> ### WARNING:
+> The variables in this document were for Firebot v4. They do **not** work in Firebot v5. To see available variables for v5, click the blue "$vars" button in bottom right of any relevant text field.
+
+
 List of text replace variables currently available in Firebot.
 
 ### General
