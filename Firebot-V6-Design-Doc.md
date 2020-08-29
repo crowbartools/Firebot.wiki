@@ -7,13 +7,14 @@
 - (Code formatter to be discussed)
 
 ### Contributions:
-- are only accepted through pull requests
-- must be adequately commented
-- must pass linting
-- must include and pass tests
-- must be passed through code formatter
-- must adhere to directory structuring and filename formatting; see below
-- must not have directory names from our exclusion list; see below
+- Must accept contribution agreement
+- Are only accepted through pull requests
+- Must be adequately commented
+- Must pass linting
+- Must include and pass tests
+- Must be passed through code formatter
+- Must adhere to directory structuring and filename formatting; see below
+- Must not have directory names from our exclusion list; see below
 
 ### Architecture:
 - Circular imports should be avoided
