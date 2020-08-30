@@ -1,10 +1,15 @@
+### Preferred IDE
+VS Code
+
 ### Environment:
 - Electronjs (v9+)
 - TypeScript (v3+)
-- React (v?) + MobX(v?) + Blueprintjs (v?)
+- React + MobX + Blueprintjs
 - ESLint (v7+)
-- (Test suit to be decided)
-- (Code formatter to be discussed)
+- Prettier
+- Testing:
+  - Unit: Jest
+  - E2E: Cypress or Puppeteer? Research will be required to determine how these will work in Electron context
 
 ### Contributions:
 - Must accept contribution agreement
