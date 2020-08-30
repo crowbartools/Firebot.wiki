@@ -9,7 +9,7 @@ VS Code
 - Prettier
 - Testing:
   - Unit: Jest
-  - E2E: Cypress or Puppeteer? Research will be required to determine how these will work in Electron context
+  - E2E: Cypress or Puppeteer? (Research will be required to determine how these will work in Electron context)
 
 ### Contributions:
 - Must accept contribution agreement
