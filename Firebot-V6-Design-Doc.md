@@ -1,5 +1,5 @@
 ### Preferred IDE
-VS Code
+- VS Code
 
 ### Environment:
 - Electronjs (v9+)
