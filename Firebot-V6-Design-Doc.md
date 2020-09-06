@@ -4,7 +4,8 @@
 ### Environment:
 - Electronjs (v9+)
 - TypeScript (v3+)
-- React + MobX + Blueprintjs
+- React + MobX
+- Css: Blueprintjs + TailwindCss
 - ESLint (v7+)
 - Prettier
 - Testing:
@@ -30,7 +31,7 @@
 
 ### Directory and File Names:
 - Must use lower-case kebab-style naming
-- Must not be of the following: build, builds, dist, docs, grunt, profile, profiles, resources
+- Must not be of the following: assets, build, builds, configs, dist, docs
 
 ### Considerations during development:
 - 3rd party extension interface should be able to add functionality to firebot but will not be able to modify native functionality
