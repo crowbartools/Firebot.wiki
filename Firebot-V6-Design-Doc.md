@@ -31,6 +31,7 @@
 
 ### Directory and File Names:
 - Must use lower-case kebab-style naming
+  - Exception: React Component .tsx files should be pascal case
 - Must not be of the following: assets, build, builds, configs, dist, docs
 
 ### Considerations during development:
