@@ -2,8 +2,8 @@
 - VS Code
 
 ### Environment:
-- Electronjs (v9+)
-- TypeScript (v3+)
+- Electronjs (v11+)
+- TypeScript (v4+)
 - React + MobX
 - Css: Blueprintjs + TailwindCss
 - ESLint (v7+)
