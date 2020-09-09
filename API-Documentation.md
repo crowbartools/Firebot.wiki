@@ -157,7 +157,7 @@ None
         }
     ],
     "triggerData": {
-            "username": "ebiggz"
+        "username": "ebiggz"
     }
 }
 ```
