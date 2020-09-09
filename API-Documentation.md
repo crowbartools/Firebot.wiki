@@ -156,10 +156,8 @@ None
             "message": "Test chat message"
         }
     ],
-    {
-        "triggerData": {
+    "triggerData": {
             "username": "ebiggz"
-        }
     }
 }
 ```
