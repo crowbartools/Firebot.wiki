@@ -149,19 +149,23 @@ None
 ### Body (application/json data type)
 ```javascript
 {
-    "effects": [
-        {
-            "type": "firebot:chat",
-            "chatter": "Streamer",
-            "message": "Test chat message"
-        }
-    ],
+    "effects": {
+        "queue": null,
+        "list": [
+            {
+                "type": "firebot:chat",
+                "chatter": "Streamer",
+                "message": "Test chat message"
+            }
+        ]
+    },
     "triggerData": {
         "username": "ebiggz"
     }
 }
 ```
-* **effects** - List of effect objects that you want Firebot to run.
+* **effects.list** - A list of effects that you want Firebot to run.
+* **effects.queue** - *Optional* (string | null) The id of the effect queue that these effects should be placed in
 * **triggerData** - *Optional* An object containing trigger data used for certain effects (such as Chat)
 ### Example Response
 ```json
