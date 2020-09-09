@@ -5,7 +5,7 @@
   * [**/effects** `GET`](#effects-get)
   * [**/effects/:effect** `GET`](#effectseffect-get)
   * [**/effects** `POST`](#effects-post)
-  * [**/effects/preset/:presetListId** `POST/GET`](#effects-post-get)
+  * [**/effects/preset/:presetListId** `POST/GET`](#effectspresetpresetlistid-postget)
 
 # Overview
 Firebot hosts a local API that developers can use to get data from Firebot or tell it to run effects.
