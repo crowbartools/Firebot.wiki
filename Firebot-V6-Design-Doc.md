@@ -13,6 +13,8 @@
   - E2E: Cypress or Puppeteer? (Research will be required to determine how these will work in Electron context)
 - Webpack (v4+)
 
+You can find out more about the tech used [here](https://github.com/crowbartools/Firebot/wiki/Firebot-V6-Tech-Explanations)
+
 ### Contributions:
 - Must accept contribution agreement
 - Are only accepted through pull requests
