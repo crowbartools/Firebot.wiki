@@ -1,6 +1,6 @@
 ### Electron
 
-If you understand, even a little, of how nodejs or a web browser works then working within electron will not feel any different. Electron is a fork of nodejs with the chromirum renderer containing all the native functionality you are used to. The only thing you need to understand about is that Electron apps are broken up into two processes:
+If you understand, even a little, of how nodejs or a web browser works then working within electron will not feel any different. Electron is a fork of nodejs with the chromirum renderer containing all the native functionality you are used to. The only thing you need to understand is that Electron apps are broken up into two processes:
 - Main process: this is for the most part a nodejs instance where you have access to all of node's features and modules: fs, net, etc. For those with a webdev background it is in essence the server.
 - Renderer processes: This is a chromium browser window of which you are restricted to functionality and security protocols of a typical browser. It serves as the UI for Firebot, in essence it is the browser or client.
 
