@@ -183,7 +183,14 @@ Run a preset effect list
 #### Query
 None
 ### Body
-None
+```json
+{
+    "args": {
+        "argName1": "argValue1",
+        "argName2": "argValue2"
+    }
+}
+```
 ### Example Response
 ```json
 {
