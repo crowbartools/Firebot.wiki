@@ -4,7 +4,6 @@
 - [Home](https://github.com/Firebottle/Firebot/wiki)
 - [FAQs](https://github.com/Firebottle/Firebot/wiki/FAQ)
 - [Getting Started](https://github.com/Firebottle/Firebot/wiki/Getting-Started)
-- [Handling Groups and Scenes](https://github.com/Firebottle/Firebot/wiki/Groups-and-Scenes)
 - [Replace Variables](https://github.com/crowbartools/Firebot/wiki/Replace-Variables)
 
 ## Advanced
