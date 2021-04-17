@@ -7,13 +7,9 @@
 - [Handling Groups and Scenes](https://github.com/Firebottle/Firebot/wiki/Groups-and-Scenes)
 - [Replace Variables](https://github.com/crowbartools/Firebot/wiki/Replace-Variables)
 
-
 ## Advanced
 - [Advanced Uses](https://github.com/Firebottle/Firebot/wiki/Advanced-Uses)
 - [Firebot Sounds in Discord](https://github.com/Firebottle/Firebot/wiki/How-to-get-Firebot-sounds(Audio-file)-sent-to-Discord-Voice)
-
-## Tutorials
-- [Changing Scenes with Group Change effect](https://github.com/Firebottle/Firebot/wiki/Tutorial:-Changing-Scenes-with-the-Group-Change-effect)
 
 ## Troubleshooting
 - [First Steps](https://github.com/Firebottle/Firebot/wiki/Troubleshooting)
