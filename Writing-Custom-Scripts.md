@@ -48,22 +48,19 @@ exports.run = run;
 #### runRequest
 Note that the `runRequest` argument will now contain all the properties you might need.
 Currently, `runRequest` will look like this:
-```javascript
+```typescript
 runRequest = {
-    parameters: object or null,   // this will contain any parameters the script has defined 
-    user: {
-        name: string,             // The username of the viewer who pressed the button/issued command
-        roles: array              // List of mixer roles the user is in (aka mod, sub, etc)    
+    parameters: object | null;   // this will contain any parameters the script has defined 
+    trigger: {
+      type: string; // how the script was triggered. Options: interactive, command, custom_script, api
+      metadata: {
+        username: string;
+        userCommand?: {
+          trigger: string;
+          args: string[];
+        }
+      }
     },
-    triggerType: string,         // how the script was triggered. Options: interactive, command, custom_script, api
-    button: {                    // null if triggerType != interactive
-        name: string,            // The id of the button that was pressed
-        meta: object or null     // any meta data saved in the mixer dev lab
-    },
-    command: {             // null if triggerType != command
-        trigger: string,   // the command trigger
-        args: array        // an array of args that user inputted
-    }, 
     modules: object        // Contains commonly used Node modules. Options: request, spawn, fs, path
 }
 ```
