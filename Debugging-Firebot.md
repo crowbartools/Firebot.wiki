@@ -1,7 +1,7 @@
 Firebot is built with Electron which runs two separate Node processes. The first is the "Main" process, which is where the app is started and ran from. The second is the "Renderer" process which is what hosts the Chromium instance that displays the web views. From a web dev point of view, you could think of the main process as the "back end" and the renderer process as the "front end". Debugging is handled differently for each process.
 
 ### Debugging the Main Process (via VS Code)
-Main process code is largely located in the */lib* directory.
+Main process code is largely located in the */backend* directory.
 
 To debug the main process, simply go to the Debug tab and click on the green play button to launch a debug session:
 
