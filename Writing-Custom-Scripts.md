@@ -17,10 +17,7 @@
   * [Mixer API Example](#mixer-api-example)
 - [Scripts by the Community](#scripts-by-the-community)
 # Overview
-Firebot allows you to fire off custom scripts when a button is pressed. This enables users to extend Firebot's capabilities beyond the base app. Custom scripts must be written in JavaScript and are treated as a Node module, so at least a basic understanding of JavaScript will be required. We also have a template starter script written in TypeScript available. We highly recommend using this. 
-> ## DISCLAIMER: USE THIS AT YOUR OWN RISK
-> Custom scripts from unknown sources can pose a risk to your system. 
-> Use with discretion. 
+Firebot allows you to fire off custom logic when an effect is triggered. Custom scripts can also define new effect types, event types, $variables, and much much more. This enables developers to extend Firebot's capabilities beyond the base app. Custom scripts must be written in JavaScript (or compiled to JS via TypeScipt) and are treated as a Node module, so at least a basic understanding of JavaScript will be required. We also have a template starter script written in TypeScript available. **We highly recommend using this**. 
 
 ## Template Script
 Want to jump right into it? 
@@ -28,6 +25,8 @@ Want to jump right into it?
 We have a template starter repo built in Typescript [here](https://github.com/crowbartools/firebot-custom-script-starter).
 
 For reference, it uses types that are defined [here](https://github.com/crowbartools/firebot-custom-scripts-types/blob/main/index.d.ts)
+
+**We highly recommend using this for the best developer experience**
 
 ## Simple script
 There are only two requirements for a valid bare-bones custom script:
