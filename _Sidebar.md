@@ -9,6 +9,7 @@
 ## Advanced
 - [Advanced Uses](https://github.com/Firebottle/Firebot/wiki/Advanced-Uses)
 - [Firebot Sounds in Discord](https://github.com/Firebottle/Firebot/wiki/How-to-get-Firebot-sounds(Audio-file)-sent-to-Discord-Voice)
+- [Amazon Polly Integration](https://github.com/crowbartools/Firebot/wiki/Amazon-Polly-Integration)
 
 ## Troubleshooting
 - [First Steps](https://github.com/Firebottle/Firebot/wiki/Troubleshooting)
