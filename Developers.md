@@ -4,7 +4,8 @@ We welcome all community developers who would like to help with Firebot. If you'
 We highly recommend you use Visual Studio Code, but you are welcome to use whatever IDE you prefer.
 
 # Prerequisites
-* Nodejs v8 through v14 (Note that v16 currently does NOT work) 
+* Nodejs v12 through v14 
+> (Note that v16 currently does NOT work) 
 * Npm v5 or later
 
 **Required packages**:\
