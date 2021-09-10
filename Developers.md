@@ -5,7 +5,7 @@ We highly recommend you use Visual Studio Code, but you are welcome to use whate
 
 # Prerequisites
 * Nodejs v12 through v14 
-> (Note that v16 currently does NOT work) 
+> Note that v16 currently does NOT work
 * Npm v5 or later
 
 **Required packages**:\
