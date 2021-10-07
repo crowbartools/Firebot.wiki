@@ -3,64 +3,49 @@ We welcome all community developers who would like to help with Firebot. If you'
 # IDE
 We highly recommend you use Visual Studio Code, but you are welcome to use whatever IDE you prefer.
 
+
+
+# Linux-only Prerequisites
+You will need libx11-dev libxtst-dev libpng-dev installed  
+For Debian distros use:
+```
+apt install libx11-dev libxtst-dev libpng-dev
+````
+
+
+
 # Prerequisites
-* Nodejs v12 through v14 
-> Note that v16 currently does NOT work
-* Npm v5 or later
+* [Git](https://git-scm.com/downloads)
+* [Nodejs](https://nodejs.org/en/download/) v12 through v14 - v15+ does not currently work
+* Npm v5 or later (comes with nodejs)
+* Python 3.7, 3.8, or 3.9 - Installers can be found [here](https://www.python.org/downloads/release/python-391/)
+* Windows Build Tools - If you do **NOT** have Visual Studio Community installed, you can get the stand-alone installer [here](https://www.microsoft.com/en-us/download/details.aspx?id=48159)
 
-**Required packages**:\
-(run with admin privs)
-* grunt-cli (`npm install -g grunt-cli`)
-* node-gyp(`npm install -g node-gyp`)  
-* windows-build-tools (`npm install -g windows-build-tools`) OR make sure Visual Studio Community with build tools package is installed
 
-# Setup
-## Windows
-### Setting up the repo
-1. Clone the Firebot repo to your computer. 
-2. Using a shell of your preference (powershell, cmd, git bash), `cd` to the newly cloned repo directory (ie `cd C:\some\path\GitHub\Firebot\`)
-3. Run `npm run setup` (This will install packages, rebuild robotjs, and build node packages for Electron)
-4. After the setup command completes (may take awhile), run `npm start`
-6. Once it is done building, Firebot should automatically start.
 
-## Linux
-Preparing development environment on Debian 10.x or newer & Ubuntu 18.04 or newer.
+# Install Global Packages - Run from a console/terminal with admin privileges:
+```
+npm install --global --production node-gyp grunt-cli
+```
 
-`apt install nodejs npm libx11-dev libxtst-dev libpng-dev`
 
-The last three packages are needed to compile robot.js / node-gyp.
+# Clone Repo
+Create a new directory/folder
+Open the folder/directory in a console/terminal and run:
+```
+git clone https://github.com/crowbartools/Firebot.git .
+```
 
-### Installing necessary global NodeJS packages
-`npm install -g grunt-cli`
-`npm install -g node-gyp`
 
-### Getting the repository
-`git clone https://github.com/crowbartools/Firebot.git`
-### Making sure everything Firebot needs to run gets installed
-`npm run setup`
 
-### Starting Firebot
-`npm start`
+# Install Dependencies
+Open the folder/directory of Firebot's repo in a console/terminal with admin privileges and run:
+```
+npm run setup
+```
 
-## Mac  
 
-### Prerequisites
-* Node
-* Xcode with additional build tools for c++ 
-
-### Install global packages needed for working with and packaging Firebot
-`npm install --global --production grunt-cli node-gyp`
-
-### Clone the Firebot repository
-`git clone https://github.com/crowbartools/Firebot.git`
-
-### Install and compile all needed Node packages and resources needed to get Firebot running
-`npm run setup`
-
-### Start Firebot 
-`npm start`
-
-# Secrets
+# Create secrets.json
 Before firebot will start, a `secrets.json` file will need to be setup. 
 - At the root level of the project, you will find a `secrets.template.json` file. Rename it to `secrets.json`.
 - In this file are empty strings for oauth client and secret keys for twitch and various 3rd party integrations. The only needed keys for development are the twitch ones (unless you plan to dev features for any of the integrations)
@@ -71,4 +56,5 @@ Before firebot will start, a `secrets.json` file will need to be setup.
 
 
 
-
+# Starting Firebot
+`npm start`
