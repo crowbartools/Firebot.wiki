@@ -24,7 +24,7 @@ apt install libx11-dev libxtst-dev libpng-dev
 
 ### 1. Prerequisites  
 * [Git](https://git-scm.com/downloads)
-* [Nodejs](https://nodejs.org/en/download/) v12 through v14 - v15+ does not currently work
+* [Nodejs](https://nodejs.org/en/download/) v12 through v14; **v15+ does not currently work**
 * Npm v5 or later (comes with nodejs)
 * [Python](https://www.python.org/downloads/release/python-391/) 3.7, 3.8, or 3.9
 
