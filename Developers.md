@@ -38,7 +38,7 @@ npm install --global --production node-gyp grunt-cli
 
 
 ### 3. Clone Repo
-Create a new directory/folder
+Create a new directory/folder  
 Open the folder/directory in a console/terminal and run:
 ```
 git clone https://github.com/crowbartools/Firebot.git .
