@@ -1,7 +1,8 @@
 We welcome all community developers who would like to help with Firebot. If you'd like to participate we recommend starting with some "Entry Level" bugs or feature requests on the issues page. After a commit or two you'll be invited to the Firebot developer discord where we discuss everything.
 
-### IDE
+# IDE
 We highly recommend you use Visual Studio Code, but you are welcome to use whatever IDE you prefer.
+
 
 
 # Installation
