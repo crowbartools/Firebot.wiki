@@ -26,7 +26,7 @@ apt install libx11-dev libxtst-dev libpng-dev
 * [Git](https://git-scm.com/downloads)
 * [Nodejs](https://nodejs.org/en/download/) v12 through v14 - v15+ does not currently work
 * Npm v5 or later (comes with nodejs)
-* Python 3.7, 3.8, or 3.9 - Installers can be found [here](https://www.python.org/downloads/release/python-391/)
+* [Python](https://www.python.org/downloads/release/python-391/) 3.7, 3.8, or 3.9
 
 
 ### 2. Install Global Packages  
