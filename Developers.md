@@ -7,7 +7,7 @@ We highly recommend you use **Visual Studio Code**, but you are welcome to use w
 
 # Installation
 
-## 1. Prerequisites  
+### 1. Prerequisites  
 * [Git](https://git-scm.com/downloads)
 * [Nodejs](https://nodejs.org/en/download/)
 * [Volta](https://docs.volta.sh/guide/getting-started) (Dynamically sets your node/npm version when working in Firebot)
