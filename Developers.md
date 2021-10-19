@@ -1,8 +1,7 @@
-We welcome all community developers who would like to help with Firebot. If you'd like to participate we recommend starting with some "Entry Level" bugs or feature requests on the issues page. After a commit or two you'll be invited to the Firebot developer discord where we discuss everything.
+We welcome all community developers who would like to help with Firebot. If you'd like to participate we recommend starting with some "Entry Level" bugs or feature requests on the issues page. After a commit or two you'll be invited to the Firebot developer channel where we discuss everything.
 
 # IDE
 We highly recommend you use **Visual Studio Code**, but you are welcome to use whatever IDE you prefer.
-
 
 
 # Installation
@@ -13,7 +12,7 @@ We highly recommend you use **Visual Studio Code**, but you are welcome to use w
 * [Volta](https://docs.volta.sh/guide/getting-started) (Dynamically sets your node/npm version when working in Firebot)
 * [Python](https://www.python.org/downloads/release/python-391/) (3.7, 3.8, or 3.9)
 
-#### **Window**
+#### **Windows**
 * [Windows Build Tools](https://www.microsoft.com/en-us/download/details.aspx?id=48159)
 
 *OR*
