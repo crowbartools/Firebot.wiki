@@ -202,8 +202,8 @@ exports.getScriptManifest = function() {
 		author: "ebiggz",
 		version: "1.4",
 		website: "https://twitter.com/ItsEbiggz",
-                startupOnly: false;
-                firebotVersion: "5";
+        startupOnly: false;
+        firebotVersion: "5";
 	}
 }
 ```
