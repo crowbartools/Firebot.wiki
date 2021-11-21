@@ -3,7 +3,7 @@
 | Name | Description | Author |
 | ------------- | ------------- | ------------- |
 | [Obs Control](https://github.com/ebiggz/firebot-script-obs-control/releases)  | Control OBS from Firebot | [ebiggz](https://github.com/ebiggz) |
-
+| [3rd Party Chat](https://github.com/SReject/3rd-party-chat) | React to a 3rd party's chat | [SReject](https://github.com/SReject)
 # Setups
 
 | Name | Description | Author |
