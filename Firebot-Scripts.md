@@ -1,4 +1,6 @@
 # Scripts
 
-**[Obs Control](https://github.com/ebiggz/firebot-script-obs-control/releases)** by [ebiggz](https://github.com/ebiggz)
-\- Control OBS from Firebot
+| Name | Description | Author |
+| ------------- | ------------- | ------------- |
+| [Obs Control](https://github.com/ebiggz/firebot-script-obs-control/releases)  | Control OBS from Firebot | [ebiggz](https://github.com/ebiggz) |
+
