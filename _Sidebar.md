@@ -5,6 +5,7 @@
 - [FAQs](https://github.com/Firebottle/Firebot/wiki/FAQ)
 - [Getting Started](https://github.com/Firebottle/Firebot/wiki/Getting-Started)
 - [Replace Variables](https://github.com/crowbartools/Firebot/wiki/Replace-Variables)
+- [Scripts/Setupts](https://github.com/crowbartools/Firebot/wiki/Firebot-Scripts)
 
 ## Advanced
 - [Advanced Uses](https://github.com/Firebottle/Firebot/wiki/Advanced-Uses)
