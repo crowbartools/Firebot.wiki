@@ -1,11 +1,12 @@
 # Scripts
 
-**[Obs Control](https://github.com/ebiggz/firebot-script-obs-control/releases)** by [ebiggz](https://github.com/ebiggz)
-\- Control OBS from Firebot
+| Name | Description | Author |
+| ------------- | ------------- | ------------- |
+| [Obs Control](https://github.com/ebiggz/firebot-script-obs-control/releases)  | Control OBS from Firebot | [ebiggz](https://github.com/ebiggz) |
 
 # Setups
 
-*none*
+| Name | Description | Author |
+| ------------- | ------------- | ------------- |
+| | | |
 
-# Adding your project to the list
-[Click Here](https://github.com/crowbartools/Firebot/issues/new?title=[Wiki][Script]&labels=wiki) to submit your project for review and addition to the list
