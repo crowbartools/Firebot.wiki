@@ -1,0 +1,2 @@
+### Want to add your Script or Setup to this list?
+[Click Here](https://github.com/crowbartools/Firebot/issues/new?title=[Wiki][Script]&labels=wiki) to submit your project for review and addition to the list
