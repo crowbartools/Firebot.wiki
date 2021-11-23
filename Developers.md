@@ -28,7 +28,7 @@ apt install libx11-dev libxtst-dev libpng-dev
 
 #### **macOS**
 * [Xcode](https://developer.apple.com/xcode/download/)
-  * You also need to install the `XCode Command Line Tools` by running `xcode-select --install`. Alternatively, if you already have the full Xcode installed, you can find them under the menu `Xcode -> Open Developer Tool -> More Developer Tools...`. This step will install `clang`, `clang++`, and `make`.
+  * You also need to install the `XCode Command Line Tools` by running `xcode-select --install`. Alternatively, if you already have the full Xcode installed, you can find them under the menu `Xcode -> Open Developer Tool -> More Developer Tools...`.
 
 ### 2. Install Global Packages  
 Run from a console/terminal with admin privileges:
