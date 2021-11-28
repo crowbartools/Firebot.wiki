@@ -12,7 +12,7 @@
 
 | Name | Description | Author |
 | ------------- | ------------- | ------------- |
-| | | |
+| [End Credits](https://github.com/CaveMobster/firebot-setup-end-credits/releases) | Allows you to show end credits on your ending scene. | [CaveMobster](https://github.com/CaveMobster) |
 
 ***
 
