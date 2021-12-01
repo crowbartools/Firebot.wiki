@@ -49,3 +49,4 @@ In order for Firebot to interact with AWS, you must create an IAM user.
 11. At the bottom of the screen, click **Create user**
 12. Take note of both the **Access key ID** and **Secret access key** displayed on this screen.
 13. In Firebot, navigate to **Settings** › **Integrations** › **AWS** and paste the values from step 12 here.
+14. Enjoy! You can now use Polly TTS by adding the **Text-To-Speech (Amazon Polly)** effect (note that it's not the default tts effect) to whatever you like!
