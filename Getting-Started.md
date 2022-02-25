@@ -4,6 +4,6 @@ If you still have questions, feel free to drop into our [Team Crowbar discord ch
 
 There are a couple of guides and videos made available for the Community by community members:
 
-[Firebot Tutorial YouTube Playlist by heyappl](https://www.youtube.com/playlist?list=PLKM4AhNKMRk4ecbLtTpCk1nXtVKhiWSqV)
+[Firebot Tutorial YouTube Playlist by heyaapl](https://www.youtube.com/playlist?list=PLKM4AhNKMRk4ecbLtTpCk1nXtVKhiWSqV)
 
 [Written guides by Tío Mecánico on Google Drive](https://drive.google.com/drive/folders/1jQzl-kfIdeMTlo6yC7gUxWtyBtSDKYpI)
