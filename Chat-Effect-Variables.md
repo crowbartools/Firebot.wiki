@@ -1,3 +1,6 @@
+Keep in mind that the most updated version of this list is available *in* the bot, click on the blue `$vars` button in any input field and you will get a list over variables that are specific for that kind of effect/event/trigger.
+
+
 | Variable | Description |
 | --- | --- |
 | $arg[#] | Grabs the command argument (aka a word after the command !trigger) at the given index. |
