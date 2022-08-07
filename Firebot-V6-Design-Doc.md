@@ -1,3 +1,6 @@
+###
+- [08/2022 Refinement](https://github.com/crowbartools/Firebot/wiki/Firebot-V6-Design-Refinement-(08-2022))
+
 ### Preferred IDE
 - VS Code
 
