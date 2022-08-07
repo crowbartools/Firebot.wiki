@@ -5,7 +5,6 @@
 - [FAQs](https://github.com/Firebottle/Firebot/wiki/FAQ)
 - [Getting Started](https://github.com/Firebottle/Firebot/wiki/Getting-Started)
 - [Chat Variables (v5)](https://github.com/crowbartools/Firebot/wiki/Chat-Effect-Variables)
-- [Replace Variables (Pre v5)](https://github.com/crowbartools/Firebot/wiki/Replace-Variables)
 - [Scripts/Setups](https://github.com/crowbartools/Firebot/wiki/Scripts-&-Setups)
 
 ## Advanced
