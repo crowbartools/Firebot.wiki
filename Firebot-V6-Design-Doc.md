@@ -4,15 +4,19 @@
 ### Environment:
 - Electronjs (v20+)
 - TypeScript (v4+)
-- React + MobX
-- Css: TailwindCSS + HeadlessUI
-- Backend: Nestjs
-- ESLint (v7+)
-- Prettier
+- Frontend:
+  - React
+  - MobX (Global state management)
+  - TailwindCSS + HeadlessUI (styling + UI framework)
+- Backend: 
+  - Nestjs
 - Testing:
   - Unit: Jest
   - E2E: Cypress or Puppeteer? (Research will be required to determine how these will work in Electron context)
-- Webpack (v5+)
+- Tooling:
+  - ESLint (v7+)
+  - Prettier
+  - Webpack (v5+)
 
 You can find out more about the tech used [here](https://github.com/crowbartools/Firebot/wiki/Firebot-V6-Tech-Explanations)
 
