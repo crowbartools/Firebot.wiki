@@ -54,7 +54,7 @@ npm run setup
 
 ### 5. Create secrets.json
 Before Firebot will start, a `secrets.json` file will need to be setup. 
-- At the root level of the project, you will find a `secrets.template.json` file. Duplicate it and rename the copy to `secrets.json`.
+- In the /src directory of the project, you will find a `secrets.template.json` file. Duplicate it and rename the copy to `secrets.json`.
 - In this file are empty strings for OAuth client and secret keys for Twitch and various 3rd party integrations. The **only needed keys for development are the Twitch ones** (unless you plan to dev features for any of the integrations)
 - To create your own OAuth client for Twitch, you can register a Twitch "application" at: https://dev.twitch.tv/console/apps/create
   - Name can be anything, ie `FirebotDev`
