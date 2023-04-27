@@ -34,14 +34,16 @@ There are only two requirements for a valid bare-bones custom script:
 
 ### Example
 ```javascript
-function run(runRequest) {
-    const username = runRequest.trigger.metadata.username;
-
-    // Do some stuff
+exports.run = (runRequest) => {
+    const logger = runRequest.modules.logger;
+    
+    logger.info("Hello world!");
 }
 
-// Export 'run' function so it is visible to Node
-exports.run = run;
+// this just prevents a popup saying the script might not work for v5 but this is not required
+exports.getScriptManifest = () => ({
+    firebotVersion: "5"
+});
 ```
 
 #### runRequest
