@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Firebottle/Firebot/master/gui/images/logo_transparent.png" width="16" height="16" /> Firebot Wiki
+<img src="https://raw.githubusercontent.com/crowbartools/Firebot/master/src/gui/images/logo_transparent.png" width="16" height="16" /> Firebot Wiki
 ---
 ## Common
 - [Home](https://github.com/Firebottle/Firebot/wiki)
