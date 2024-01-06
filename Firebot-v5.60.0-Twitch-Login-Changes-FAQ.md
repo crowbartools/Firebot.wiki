@@ -14,7 +14,7 @@ Yes, because of this change, the existing login data we use to connect to Twitch
 
 ## I heard this might affect my channel rewards I have setup in Firebot. How so?
 
-First, effects that are setup on existing rewards **will continue to work**, EXCEPT for the **Update Channel Reward** effect. Due to the nature of this change, any rewards you wish to edit directly within Firebot (reward details like cost, cooldowns, pausing/disabling, etc.) or via the **Update Channel Reward** effect will need to be recreated in Firebot v5.60.0 or higher. After recreating any affected rewards, you will also need to update all instances of the **Update Channel Reward** effect to reference the newly created rewards.
+First, effects that are setup on existing rewards **will continue to work**, EXCEPT for the **Update Channel Reward** effect. Due to the nature of this change, any rewards you wish to edit directly within Firebot (reward details like cost, cooldowns, pausing/disabling, etc.) or via the **Update Channel Reward** effect will need to be recreated in Firebot v5.60.0 or higher. After recreating any affected rewards, you will also need to update all instances of the **Update Channel Reward** effect to reference the newly created rewards. You will only need to go through this process ONCE after updating to Firebot v5.60.0 or higher.
 
 ## Can I quickly recreate my existing channel rewards in the new version?
 
