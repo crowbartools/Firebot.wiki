@@ -1,6 +1,7 @@
 # Breaking Changes
 
 ### The following variables now return ("raw") instances instead of JSON strings unless otherwise noted
+If you need the JSON string, you can wrap the variable call with a call to `$convertToJSON[]`
 - All `$array*` variables that previously returned JSON strings
 - `$argArray`
 - `$bitsCheeredLeaderboard`
@@ -16,6 +17,7 @@
 - `$userRoles`
 
 ### The following return ("raw") arrays instead of comma seperated lists
+If you need the comma seperated list you can wrap the call with `$arrayJoin[ var , ","]`
 - `$chatMessageAnimatedEmoteUrls`
 - `$chatMessageEmoteNames`
 - `$chatMessageEmoteUrls`
