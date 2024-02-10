@@ -1,9 +1,3 @@
-# Added
-- `$arrayFindWithNull` - Searches akin to $arrayFind but returns actual null instead of string `"null"`
-- `$null` - Useful in comparisons
-- `$true` - Useful in comparisons
-- `$false` - Useful in comparisons
-
 # Breaking Changes
 
 ### The following variables now return ("raw") instances instead of JSON strings unless otherwise noted
