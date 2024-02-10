@@ -9,6 +9,7 @@ If you need the JSON string, you can wrap the variable call with a call to `$con
 - `$objectWalkPath`
 - `$quoteAsObject`
 - `$readApi`
+- `$regexExec`
 - `$regexMatches`
 - `$setObjectProperty`
 - `$subUsers`
