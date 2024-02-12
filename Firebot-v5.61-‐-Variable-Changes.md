@@ -31,7 +31,7 @@ The following variables are deprecated. They will continue function in the fores
 - `$rawBitsCheeredLeaderboard` - use `$bitsCheeredLeaderboard`
 - `$rawCustomRoleUsers` - use `$customRoleUsers`
 - `$rawObjectWalkPath` - use `$objectWalkPath`
-- `$rawQuoteAsObject`
+- `$rawQuoteAsObject` - use `$quoteAsObject`
 - `$rawReadApi` - use `$readApi`
 - `$rawRegexMatches` - use `$regexMatches`
 - `$rawSetObjectProperty` - use `$setObjectProperty`
