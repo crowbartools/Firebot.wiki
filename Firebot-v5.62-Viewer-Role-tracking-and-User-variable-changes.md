@@ -8,7 +8,7 @@ Twitch identifies users by three distinct fields:
 - **Username**: This is the name you login to Twitch with (e.g. `sreject`). Per Twitch rules, this may be changed occasionally.
 - **Display Name**: In most instances, this is the same as your username, but can have different capitalization (e.g. `SReject` vs `sreject`). However, for users of some languages, Twitch offers [localized display names](https://help.twitch.tv/s/article/display-names-on-twitch?language=en_US#localized) that do not directly correlate to their usernames.
 
-In most cases, Firebot looks up viewers by either their ID or username. Because user IDs never change, Twitch will always return the same user account when the app searches by an ID. When looking up viewers by username in real-time, especially in chat, this usually works fine because viewers don't change usernames often. Apps cannot directly lookup a single user by their display name, but because most users have the same username and display name, sending their display name in as the search criteria for their username works in most instances
+In most cases, Firebot looks up viewers by either their ID or username. Because user IDs never change, Twitch will always return the same user account when the app searches by an ID. When looking up viewers by username in real-time, especially in chat, this usually works fine because viewers don't change usernames often. Apps cannot directly lookup a single user by their display name, but because most users have the same username and display name, sending their display name in as the search criteria for their username works in most instances.
 
 ## How Firebot Tracks Viewer Roles
 
