@@ -26,6 +26,8 @@ As part of updating to v5.62+, Firebot will detect a legacy custom role file and
 
 Any viewers in custom roles who have changed their usernames or localized display names **WILL NOT MIGRATE** and you **WILL NEED TO ADD THEM AGAIN**, as they are already broken today and we will not be able to find their user information on Twitch.
 
+For example, let's say the viewer `SRejectsBiggestFan` with a user ID of `1234567` currently has the custom role of `Fan Club`. Prior to v5.62, if the viewer changes their username to `SRejectsHugestFan`, they will not be automatically updated. The streamer will need to manually remove the viewer's old display name from the custom role and then manually add the new name back to the role in order for the viewer to keep that role. In v5.62+, Firebot will know that the user ID associated with that viewer is `1234567`. Because user IDs never change, that viewer will continue to be in that custom role without the streamer needing to change anything, even if they change their Twitch handle a third time to `SRejectsGigaFan`.
+
 ## Changes to User Variables
 
 Prior to v5.62, the `$username` and `$user` variables in Firebot would return back a user's *display name*, not their *actual username*. This caused problems for viewers with localized display names, as those could not directly be translated to their username. We later added `$useridname` to account for this, but this also caused some confusion and does not align with standard naming conventions, including Twitch's.
