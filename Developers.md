@@ -10,14 +10,6 @@ We highly recommend you use **Visual Studio Code**, but you are welcome to use w
 * [Git](https://git-scm.com/downloads)
 * [Nodejs](https://nodejs.org/en/download/)
 * [Volta](https://docs.volta.sh/guide/getting-started) (Dynamically sets your node/npm version when working in Firebot)
-* [Python](https://www.python.org/downloads/release/python-391/) (3.7, 3.8, or 3.9)
-
-#### **Windows**
-* [Windows Build Tools](https://www.microsoft.com/en-us/download/details.aspx?id=48159)
-
-*OR*
-
-* Install Visual Studio Community with C++ package
 
 #### **Linux**
 You will need libx11-dev libxtst-dev libpng-dev installed  
@@ -30,10 +22,11 @@ apt install libx11-dev libxtst-dev libpng-dev
 * [Xcode](https://developer.apple.com/xcode/download/)
   * You also need to install the `XCode Command Line Tools` by running `xcode-select --install`. Alternatively, if you already have the full Xcode installed, you can find them under the menu `Xcode -> Open Developer Tool -> More Developer Tools...`.
 
+
 ### 2. Install Global Packages  
 Run from a console/terminal with admin privileges:
 ```
-npm install --global --production node-gyp grunt-cli
+npm install --global --production grunt-cli
 ```
 
 
@@ -43,7 +36,6 @@ Open the folder/directory in a console/terminal and run:
 ```
 git clone https://github.com/crowbartools/Firebot.git .
 ```
-
 
 
 ### 4. Install Dependencies
@@ -59,8 +51,8 @@ Before Firebot will start, a `secrets.json` file will need to be setup.
 - To create your own OAuth client for Twitch, you can register a Twitch "application" at: https://dev.twitch.tv/console/apps/create
   - Name can be anything, ie `FirebotDev`
   - Set the callback URL to `http://localhost:7472/api/v1/auth/callback`
-- Input your Client ID and Client Secret into the `secrets.json` file.
-
+  - Client Type must be **Public**
+- Input your Client ID into the `secrets.json` file.
 
 
 ### 6. Run Firebot from Dev Environment
