@@ -5,6 +5,7 @@ To be able to troubleshoot issues with the Firebot Overlay inside OBS you need t
       and navigate to http://localhost:PORT/ in your browser. I often use port 9090 for this.
 
 So edit your OBS shortcut `Target` to look something like this: `"C:\Program Files (x86)\OBS Studio - FTL\bin\64bit\obs64.exe" --remote-debugging-port=9090`
+** With OBS 31.x you have to add another argument to the command line to allow connection from localhost to OBS: `--remote-allow-origins=http://localhost:9090`
 
 ![OBS Studio FTL Properties](https://i.gyazo.com/c4389671a33a8fa756a3035f66668c05.png)
 
