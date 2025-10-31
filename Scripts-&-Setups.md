@@ -13,6 +13,7 @@
 | ------------- | ------------- | ------------- |
 | [End Credits](https://github.com/CaveMobster/firebot-setup-end-credits/releases) | Allows you to show end credits on your ending scene | [CaveMobster](https://github.com/CaveMobster) |
 | [Giveaway command](https://github.com/CaveMobster/firebot-setup-giveaway-command/releases) | Adds a giveaway command with sub commands | [CaveMobster](https://github.com/CaveMobster) |
+| [Raffle command](https://github.com/CaveMobster/firebot-setup-raffle-command/releases) | Adds a simple raffle command with sub commands | [CaveMobster](https://github.com/CaveMobster) |
 | [FirebotPolly](https://github.com/Jennissary/FirePolly) | Firebot setup files and instructions for having Amazon Polly TTS voices read Twitch chat | [Jennissary](https://github.com/Jennissary)
 | [Regex Link Protection](https://github.com/mrsnuudles/firebot-regex-link-protection) | Adds link protection to your channel | [MrSnuudles](https://github.com/mrsnuudles)
 
